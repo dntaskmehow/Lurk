@@ -1,0 +1,2874 @@
+# Below is a small piece of what Lurk will find. You're welcome!
+
+╭───────────────────────────────────────────────────────── LURK // @dntaskmehow ──────────────────────────────────────────────────────────╮
+│                                          ╒════╗      ╒════╗ ╒════╗ ╒══════════╗ ╒════╗  ╒═══╗                                           │
+│                                          └┐  ╓╜      └┐  ╓╜ └┐  ╓╜ └┐  ╓───┐  ║ └┐  ╓╜ ╒╛ ╓─╜                                           │
+│                                           │  ║        │  ║   │  ║   │  ║   │  ║  │  ║ ╒╛ ╓╜                                             │
+│                                           │  ║        │  ║   │  ║   │  ╚═══╛  ║  │  ╚═╛  ╚═╗                                            │
+│                                           │  ║        │  ║   │  ║   │  ╓┐  ╓──╜  │  ╓───┐  ║                                            │
+│                                           │  ║   ╒═╗  │  ║   │  ║   │  ║└┐ ╚╗    │  ║   │  ║                                            │
+│                                          ╒╛  ╚═══╛ ║  │  ╚═══╛  ║  ╒╛  ╚╗└┐ ╚═╗ ╒╛  ╚╗ ╒╛  ╚╗                                           │
+│                                          └─────────╜  └─────────╜  └────╜ └───╜ └────╜ └────╜                                           │
+│                                                                                                                                         │
+│                                          @dntaskmehow  build 1.6.0  ·  ARMED  ·  harvest                                                │
+│                                          enumerate · classify · strike · export                                                         │
+│                                          session 2026-12-16 11:47 UTC                                                                   │
+╰──────────────────────────────────────────────────────── neon trace · width 139 ─────────────────────────────────────────────────────────╯
+
+── HARVEST
+── CORPUS 3  Secrets & configuration
+  keyword 'wordpress'  scope (web-wide)
+  keyword-pack wordpress_cms
+  expansion on  ([~]356 corpus terms across 15 packs)
+  engines brave, duckduckgo, bing, yahoo, google, ecosia, qwant, startpage
+
+ngrok API/authtoken (input hidden): 
+[lurk] ngrok power: parallelism=4, proxy=(direct)
+[lurk] launching harvester (600 queries) (HTTP SERP: brave,duckduckgo,bing,yahoo)…
+
+[WP] https://www.disciplina.re/wp-content/plugins/ultimate-post/assets/img/plugins/
+[UPLOAD] https://journal.kilaw.edu.kw/wp-content/uploads/wordpress-popular-posts/
+[UPLOAD] https://www.jsth.org/wordpress/wp-content/uploads/
+[UPLOAD] https://directresearchpublisher.org/wp-content/uploads/?SD
+https://ccfixings.je/wp-content/themes/enfold/framework/php/wordpress-importer/
+http://rcc.cimh.edu.bb/wp-content/themes/enfold/framework/php/wordpress-importer/?C=N;O=D
+https://www.pv.infn.it/wordpress/wp-content/
+https://stackoverflow.com/questions/58355298/how-to-get-wp-content-folder-in-wordpress
+https://developer.wordpress.org/reference/functions/content_url/
+[WP] https://wordpress.stackexchange.com/questions/246530/what-is-wp-json
+[WP] https://en.wpmm.jp/blog/wordpress-rest-api-wp-json-basics/
+https://learn.wordpress.org/tutorial/using-the-wordpress-rest-api/
+https://stackoverflow.com/questions/43352082/getting-all-posts-wordpress-in-json-with-url
+https://developer.wordpress.org/rest-api/extending-the-rest-api/routes-and-endpoints/
+https://gosecure.ai/blog/2021/03/16/6-ways-to-enumerate-wordpress-users/
+https://www.exploit-db.com/ghdb/8418
+https://www.wplounge.nl/beveiligingsrisicos-van-de-json-rest-api-in-wordpress/
+https://webdevstudios.com/2014/10/16/an-overview-of-wordpress-json-api/
+https://github.com/PI-Media/json-api
+[WP] https://www.wineandmore.com/wp-content/plugins/woocommerce/includes/admin/plugin-updates/views/
+[WP] http://www.adsea06.org/wp-content/plugins/
+[WP] http://www.inconed.nl/wp-content/plugins/elementor/includes/
+[WP] https://amchainitiative.org/wp-content/plugins/
+[WP] https://ilfa.ie/wp-content/plugins/?NA
+https://codex.wordpress.org/Determining_Plugin_and_Content_Directories
+https://managexam.com/wp-includes/js/tinymce/plugins/wordpress/
+[DB] https://community.localwp.com/t/where-to-find-the-wp-config-php-in-database-local-adminer/27077
+[CONFIG] https://developer.wordpress.org/apis/wp-config-php/
+[CONFIG] https://stackoverflow.com/questions/34032747/wp-config-php-auto-site-urls
+[CONFIG] https://kinsta.com/blog/wp-config-php/
+[CONFIG] https://stormachtig.nl/kennisbank/wp-config-php/
+[CONFIG] https://melapress.com/what-is-wp-config-php-file/?srsltid=AY6E962K5M_FhtMZfRsAuCHS_-XRutxmo430wT6SPDkqnJr0134J30pC
+[CONFIG] https://git.univ-pau.fr/oithurritze/wp_extension_debugger/-/blob/main/wordpress/wp-admin/setup-config.php
+https://gist.github.com/9639185
+https://artbees.net/blog/configuring-wordpress-in-wpconfig-php-file/
+https://www.exportmagazine.net/wordpress/
+[CONFIG] https://developer.wordpress.org/advanced-administration/wordpress/wp-config/
+[CONFIG] https://lamper-design.nl/wp-config-tips/
+[CONFIG] https://wordpress.stackexchange.com/questions/425305/updating-wp-config-php-but-it-doesnt-seem-to-exist
+[CONFIG] https://andersnoren.se/wordpress-glossary/wp-config-php/
+[CONFIG] https://wphandleiding.nl/nieuws/wp-config-bewerken/
+[CONFIG] https://stackoverflow.com/questions/9178287/how-to-include-wordpress-wp-config-php-to-gain-access-to-the-mysql-db-info
+https://gist.github.com/2624076
+https://www.youtube.com/watch?v=wXcjAYyqHy0
+[WP] https://www.rodekruis.nl/wp-json/
+[WP] https://wordpress.org/support/topic/wp-json-exposing-my-website-content/
+https://context7.com/wp-api/docs
+https://rudrastyh.com/wordpress/rest-api-get-posts.html
+[WP] https://www.fornoise.com/wp-json/
+[WP] https://jmnipb.org.br/wp-json/wp/v2/pages/?SA
+[WP] https://www.fornoise.com/wp-json/oembed/1.0/
+https://helilagon.com/wp-includes/rest-api/
+https://fhu.edu.gh/wp-includes/rest-api/endpoints/
+https://paso.aero/wp-includes/rest-api/
+https://www.acom.edu/wp-includes/
+https://www.pn-muarabungo.go.id/wp-content/languages/
+[UPLOAD] https://www.aipasecretariat.org/wp-content/uploads/
+[UPLOAD] https://statehouse.gov.ng/wp-content/uploads/
+[UPLOAD] https://avsld.com.sg/wp-content/uploads/
+[UPLOAD] https://www.valor.us/wp-content/uploads/
+[UPLOAD] https://learningforward.org/wp-content/uploads/
+[UPLOAD] https://ncspa.org/wp-content/uploads/
+[UPLOAD] https://uk.humaxdigital.com/wp-content/uploads/logs/data/www/wp-content/uploads/
+[UPLOAD] http://angulocaboverde.com/wp-content/uploads/?SA
+[UPLOAD] https://www.prist.ac.in/wp-content/uploads/
+[ADMIN] https://www.liquidweb.com/wordpress/admin/wp-content-uploads/
+https://www.hostinger.com/tutorials/wordpress-content-uploads/
+https://www.bluehost.com/nl-nl/blog/wat-is-wp-content-uploads-en-hoe-bestanden-uploaden-in-wordpress/
+https://elementor.com/blog/wordpress-wp-content-uploads-folder/
+https://advancedfilemanager.com/wp-content-uploads/
+https://blog.hostripples.com/wp-content-uploads-folder-explained-with-step-by-step-upload-methods/
+https://easymcpai.com/blog/wordpress-media-library
+https://www.elegantthemes.com/blog/tips-tricks/wp-content-a-beginners-guide-to-wordpress-most-important-directory
+https://www.wewp.io/wp-content-uploads-best-practices-2025/
+[WP] https://inta.go.cr/wp-content/plugins/wp-file-download/app/admin/forms/
+[WP] https://lemouvementassociatif.org/wp-content/plugins/ultimate-faqs/
+[WP] http://portal.uern.br/wp-content/plugins/
+[WP] http://crie.org.gt/wp/wp-content/plugins/elementor/includes/
+[WP] https://www.hotelclublerisoux.com/wp-content/plugins/contact-form-7/includes/
+https://wordpress.org/plugins/
+https://www.writevoice.io/listicles/best-wordpress-content-automation-plugins/
+https://writerush.ai/ai-content-generation-plugins-for-wordpress/
+https://www.contentpowered.com/wordpress-plugins/
+https://www.wpbeginner.com/showcase/24-must-have-wordpress-plugins-for-business-websites/
+https://wpjournalist.nl/top-60-van-wordpress-plugins-het-complete-overzicht/
+https://wp-rocket.me/blog/best-wordpress-plugins/
+https://research.reading.ac.uk/act/knowledgebase/wordpress-plugins-list/
+https://onthecobblestoneroad.com/free-wordpress-plugins-and-tools/
+https://raidboxes.io/en/blog/wordpress/table-of-contents-plugins/
+https://elementor.com/help/text-editor-widget/
+https://elementor.com/
+https://www.youtube.com/watch?v=1FjX3zH7dzw
+https://nl.wordpress.org/plugins/elementor/
+https://elementor.com/help/heading-widget/
+https://elementor.com/products/website-builder/
+https://www.velvetmade.com/2021/12/15/insert-inline-image-or-graphics-in-text-in-elementor-and-css/
+https://elementor.com/help/videos/how-to-use-the-text-editor-widget/
+https://www.youtube.com/watch?v=1KUVs4g4jTI
+[WP] https://matamanoa.com/wp-content/plugins/elementor-pro/
+https://wordpress.org/plugins/elementor/
+https://elementor.com/help/i-changed-the-url-of-my-website-and-elementor-does-not-work-anymore/
+https://stackoverflow.com/questions/79147124/ways-to-create-fixed-dynamic-url-with-elementor-shortcode-or-url-element
+https://kb.hosting.com/docs/replace-url-in-elementor-wordpress
+https://www.youtube.com/watch?v=btrzA9MXB-A
+https://web2elementor.com/
+https://www.advancedcustomfields.com/resources/local-json/
+https://dev.to/mandrasch/starting-to-work-with-acf-local-json-and-git-1d4m
+https://stackoverflow.com/questions/31949277/advanced-custom-fields-acf-pro-acf-json-workflow
+https://www.awesomeacf.com/guides/how-to-avoid-conflicts-when-using-the-acf-local-json-feature/
+https://www.fysalyaqoob.com/guides/acf-json-sync-not-working
+https://www.youtube.com/watch?v=0outb6oSJW4
+https://support.advancedcustomfields.com/forums/topic/local-json-in-acf-blocks/
+https://wp-kama.com/plugin/acf/local-json-function
+https://developer.wordpress.org/secure-custom-fields/features/local-json/
+https://wpide.com/library/acf-json-sync-folder/
+https://github.com/bitterendio/acf-field-type-json
+[WP] https://www.php.net/manual/en/book.xmlrpc.php
+https://www.poshanbhandari.com.np/blog/xmlrpc-php-risk-and-mitigation
+https://github.com/rm-onata/xmlrpc-attack
+https://codex.wordpress.org/XML-RPC_Support
+https://wordpress.stackexchange.com/questions/219643/best-way-to-eliminate-xmlrpc-php
+https://kinsta.com/blog/xmlrpc-php/
+https://www.invicti.com/blog/web-security/xml-rpc-protocol-ip-disclosure-attacks
+https://blog.sucuri.net/2023/05/what-is-xml-rpc-security-risks-how-to-disable.html
+https://medium.com/@medjahdii/the-hidden-danger-in-wordpress-xml-rpc-brute-force-exploitation-explained-2025-edition-6b21f3e311dc
+[WP] https://github.com/pantheon-systems/WordPress/blob/master/xmlrpc.php
+https://www.wplounge.nl/xml-rpc-veiligheidsrisicos-in-wordpress/
+https://blog.ovhcloud.com/en/posts/managing-obsolescence-and-security-an-example-in-wordpress/
+https://wned.nl/en/kennisbank/website-onderhoud/aanval-op-xml-rpc-xmlrpcphp-oplossen
+https://blog.wpsec.com/xml-rpc/
+https://woocommerce.com/my-account/payment-methods/
+https://woocommerce.com/product-category/woocommerce-extensions/payment-gateways/
+https://woocommerce.com/document/woopayments/payment-methods/
+https://monei.com/woocommerce-payment-gateway/
+https://developer.woocommerce.com/docs/features/payments/payment-gateway-api/
+https://woocommerce.com/document/woopayments/payment-methods/link-by-stripe/
+https://tap2pay.me/woocommerce-plugin/
+https://verifiedcryptocheckout.com/woocommerce-payment-link-login/
+https://wordpress.org/plugins/paypercut-payments-for-woocommerce/
+https://www.youtube.com/watch?v=zrV7N7YRO-Y
+[WP] https://nl.wordpress.org/plugins/woocommerce-payments/
+[WP] https://trends.builtwith.com/websitelist/WooCommerce-Payments
+[WP] https://onlinedutchschool.com/wp-content/plugins/woocommerce-payments/includes/?MA
+[WP] https://webtalis.nl/woocommerce-payments/
+https://developer.pay.nl/docs/woocommerce
+https://woocommerce.com/payments/
+https://www.youtube.com/watch?v=79kb_HEEkNQ
+https://crocoblock.com/blog/woocommerce-payment-gateways/
+https://nl.wordpress.org/plugins/subscriptions-for-woocommerce/
+https://woocommerce.com/document/subscriptions/
+https://www.youtube.com/watch?v=u5eDXLSFSWc&vl=en
+https://woocommerce.com/document/subscriptions/woocommerce-subscriptions-snippets-and-plugins/
+https://github.com/pronamic/woocommerce-subscriptions
+https://www.themehigh.com/product/subscriptions-for-woocommerce/
+https://wpsubscription.co/
+https://stackoverflow.com/questions/45701599/get-all-woocommerce-subscriptions
+https://woocommerce.com/document/subscriptions/subscriptions-handles-staging-sites/
+https://docs.wpswings.com/subscriptions-for-woocommerce/
+https://www.businessbloomer.com/woocommerce-subscription-plugin-review/
+https://wpml.org/plugin/woocommerce-subscriptions/
+https://www.wplounge.nl/woocommerce-subscriptions/
+https://www.youtube.com/watch?v=8b-ddsGpChA
+https://www.activecampaign.com/blog/woocommerce-subscriptions
+https://www.gravityforms.com/
+https://www.youtube.com/watch?v=FvoNsSZWeso
+https://gravitywiz.com/redirect-referrer-url-gravity-form-submission/
+https://docs.gravityforms.com/website/
+https://www.appfromlab.com/posts/capture-referral-url-in-gravity-forms/
+https://legacy.forums.gravityhelp.com/topic/how-to-find-form-url
+https://www.exploit-db.com/ghdb/6404
+https://www.youtube.com/watch?v=nfrS7EpYy6o
+https://docs.itthinx.com/document/affiliates-pro/setup/settings/integrations/gravity-forms/
+https://apps.make.com/gravity-forms
+https://contactform7.com/special-mail-tags/
+https://wordpress.org/plugins/contact-form-7/
+https://stackoverflow.com/questions/14177844/how-to-change-form-action-url-for-contact-form-7
+https://mijndomein.zendesk.com/hc/nl/articles/213184749-WordPress-contactformulier
+https://contactform7.com/
+https://www.youtube.com/watch?v=4vW4wxLzi2I
+https://wordpress.stackexchange.com/questions/418260/contact-form-7-message-with-a-url-will-always-fail
+https://blog.cf7skins.com/using-special-mail-tags-improve-contact-form-7-emails/
+https://wp.odu.edu/wordpressusing-contact-form-7/
+https://www.wplounge.nl/contactformulier-maken-wordpress-contact-form-7/
+https://stackoverflow.com/questions/22819563/text-input-types-with-gravityforms
+https://gravitywiz.com/gravity-forms-autogrow/
+https://legacy.forums.gravityhelp.com/topic/static-text-in-the-form
+https://nl.wordpress.org/plugins/tags/gravity-forms/
+https://wpml.org/documentation/translating-your-contents/translate-gravity-forms/
+https://gravityextra.com/
+https://isit.arts.ubc.ca/tool/gravity-forms/
+https://www.gravitykit.com/how-to-use-gravity-forms/?srsltid=AY6E963hHzkaMcptlGFKYUaJZRfQctGZn0COYD9sizuH6QPY2fRlj-ra
+https://www.youtube.com/watch?v=c2HiqiF4DNc
+https://theme.co/docs/contact-form-7
+https://tussendoor.nl/plugins/contactform-7-minlength
+https://www.youtube.com/watch?v=6ydJGyC07WE
+https://bobdewebbouwer.com/contact-form-7-handleiding-contactformulier-wordpress-site/
+https://nl.wordpress.org/plugins/contact-form-7-multi-step-module/
+https://www.paytium.nl/betalingen-ontvangen-met-contact-form-7-formulieren/
+https://yoast.com/
+https://yoast.com/help/canonical-urls-in-yoast-seo/
+https://yoast.com/tag/url/
+https://yoast.com/video/how-to-change-a-url-in-wordpress/
+https://wordpress.org/plugins/wordpress-seo/
+https://www.wplounge.nl/xml-sitemaps-wordpress-yoast-seo/
+https://yoast.com/help/xml-sitemaps-in-the-wordpress-seo-plugin/
+https://kinsta.com/nl/blog/yoast-seo/
+https://lynx-media.nl/kennisbank/yoast-seo-instellen
+https://yoast.com/about-us/
+https://yoast.com/product/yoast-seo-wordpress/
+https://yoast.com/features/llms-txt/
+https://webtify.nl/hoe-werkt-yoast-seo/
+https://www.frankwatching.com/archive/2023/10/26/yoast-seo-hulpmiddel/
+https://yoast.com/help/how-to-edit-robots-txt-through-yoast-seo/
+https://nl.trustpilot.com/review/yoast.com
+https://sandragortemaker.nl/yoast-seo-en-wordpress-zo-kom-je-hoger-in-google/
+https://www.wordfence.com/
+https://wordpress.org/plugins/wordfence/
+https://www.wordfence.com/help/
+https://www.wordfence.com/products/wordfence-free/
+https://www.wordfence.com/threat-intel/vulnerabilities/
+https://www.hosting2go.nl/blog/beveilig-wordpress-wordfence/
+https://www.wplounge.nl/wordfence-wordpress-plugin-beschermt-continu/
+https://www.wordfence.com/blog/
+https://www.yourhosting.nl/blog/wordfence-veilige-wordpress-website/
+https://www.youtube.com/watch?v=yxsCBRlsubE&vl=en
+[ADMIN] https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/change-wp-admin-login/change-wp-admin-login-113-protection-mechanism-failure-to-login-page-disclosure
+https://www.wordfence.com/help/login-security/
+https://www.wordfence.com/help/firewall/options/
+https://www.youtube.com/watch?v=sl4ftvOSOBM
+https://wordpress.org/support/topic/whitelist-a-url-in-wordfence/
+https://webrabbitz.nl/handleiding/2fa-login-instellen-in-wordpress-met-wordfence/
+[WP] https://www.vggourmet.com/wp-content/plugins/woocommerce-payments/vendor/automattic/jetpack-connection/dist/
+[WP] https://inioru.com/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-search/build/modules/init/
+https://jetpack.com/
+https://developer.android.com/develop/ui/compose/graphics/images/loading
+https://netherlands.wordcamp.org/2024/sponsor/jetpack/
+https://baobihopgiay.vn/jetpack-temp/
+https://www.indigowebstudio.nl/jetpack-wordpress/
+https://app.jetpackworkflow.com/users/sign_in
+https://developer.nvidia.com/embedded/jetpack-archive
+https://mcsoweb.com/jetpack-onboarding/
+https://wordpress.org/plugins/jetpack/
+https://developer.android.com/develop/ui/compose/touch-input/focus/focus-in-text-fields
+https://proandroiddev.com/rich-content-in-text-input-in-jetpack-compose-0f4c1e8e830f
+https://developer.nvidia.com/embedded/jetpack
+https://play.google.com/store/apps/details?id=com.jetpack.android&hl=en
+https://nl.wikipedia.org/wiki/Jetpack
+https://appt.org/en/docs/jetpack-compose/samples/text-spacing
+https://medium.com/@ramadan123sayed/mastering-text-in-jetpack-compose-a-comprehensive-guide-5d3fb9ab5bcf
+https://akismet.com/wordpress/
+https://nl.wordpress.org/plugins/akismet/
+https://www.wplounge.nl/akismet-wordpress/
+https://akismet.com/
+https://www.rsjoomla.com/support/documentation/rsform-pro/plugins-and-modules/rsformpro-akismet.html
+https://akismet.com/plan/personal/
+https://mijndomein.zendesk.com/hc/nl/articles/21996205568658-Akismet-Spam-beveiliging-Installatie-Configuratie
+https://ninjaforms.com/docs/akismet-anti-spam-action/
+https://www.indigowebstudio.nl/wordpress-plugin-akismet-versie-5/
+https://www.youtube.com/watch?v=GqKG92tOP6k
+https://contactform7.com/spam-filtering-with-akismet/
+https://wpforms.com/docs/setting-up-akismet-anti-spam-protection/
+https://www.indigowebstudio.nl/akismet-wordpress-anti-spam-tool/
+[WP] https://www.primeluxled.com/wp-content/plugins/revslider/
+[WP] http://www.alohadogandcat.com/wp-content/plugins/revslider/
+[UPLOAD] https://am.edu.sa/wp-content/uploads/revslider/
+[UPLOAD] https://www.b4t.go.id/wp-content/uploads/revslider/templates/magazineposts/
+https://stackoverflow.com/questions/53113348/need-to-replace-old-url-with-new-url-in-revolution-slider
+https://danniewaterpurifier.gorillatourbooking.com/rev-slider/revolution/js/extensions/
+https://melbournewebdesigner.net/update-slider-revolution-urls-after-changing-domain-name/
+http://www.centremarsemaan.org/wp-content/themes/CentreMarSemaan/plugins/revslider/
+https://stevemats.medium.com/revslider-plugin-exploit-the-imperceptible-earthquake-that-shook-wp-kingdom-2ca1289b5865
+https://blog.sucuri.net/2014/09/slider-revolution-plugin-critical-vulnerability-being-exploited.html
+[WP] https://www.disciplina.re/wp-content/plugins/ultimate-post/addons/wpbakery/
+https://wpbakery.com/
+https://docsv2.searchandfilter.com/documentation/3rd-party/wpbakery-page-builder-formerly-visual-composer/
+https://wpbakery.com/wpbakery-page-builder-license/
+https://www.miwebb.com/faq/wpbakery/
+https://support.wpbakery.com/
+https://wpbakery.com/video-academy/install-wpbakery-page-builder-plugin-wordpress/
+https://stackoverflow.com/questions/61574552/using-wpbakery-page-builder-and-default-wordpress-elements
+https://www.youtube.com/watch?v=Ai0owBsmyLo
+https://wiki.devliegendebrigade.nl/WPBakery_Page_Builder
+https://www.sliderrevolution.com/
+https://theme.co/docs/revolution-slider
+https://www.youtube.com/watch?v=bUryTZnZ9Vk
+https://wpml.org/documentation/plugins-compatibility/creating-multilingual-sliders-with-revolution-slider-and-wpml/
+https://revslider.net/
+https://support.undsgn.com/hc/en-us/articles/213457049-Slider-Revolution
+https://www.cursuswp.com/slider-revolution-wordpress-plugin/
+https://forum.muffingroup.com/betheme/discussion/50937/changing-text-of-an-revolution-slider-in-a-slider-plugin
+https://broadcast.plainviewplugins.com/addon/slider-revolution/
+https://wpbakery.com/video-academy/add-text-block-wpbakery-page-builder-wordpress/
+https://wpbakery.com/blog/dynamic-shortcodes-integration/
+https://www.youtube.com/watch?v=-LYF-6_lmek
+https://www.wplounge.nl/werken-met-wpbakery-builder/
+https://wpbakery.com/features/content-elements/
+https://wpbakery.com/video-academy/use-wpbakery-page-builder-pages-posts-custom-posts-wordpress/
+https://wpmarmite.com/en/wpbakery/
+https://wordpress.org/support/topic/impreza-how-to-upgrade-wpbakery-to-a-working-page-builder/
+[WP] https://colanta.com/wp-content/plugins/all-in-one-wp-migration/
+https://servmask.com/
+https://nl.wordpress.org/plugins/all-in-one-wp-migration/
+https://github.com/dev071/all-in-one-wp-migration-unlimited
+https://www.wplounge.nl/wordpress-website-verhuizen-met-all-in-one-wp-migration/
+https://www.youtube.com/watch?v=0P6BnF5cFRo
+https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/all-in-one-wp-migration
+https://clmeplus.org/web/app/plugins/all-in-one-wp-migration/lib/view/
+https://mijndomein.zendesk.com/hc/nl/articles/22029852983698-WordPress-verhuizen-met-een-plugin-All-in-One-WP-Migration
+https://www.youtube.com/watch?v=A__YwNZ5zE4
+https://www.runxbuild.com/blog/all-in-one-wp-migration/
+https://io.bikegremlin.com/19100/all-in-one-wp-migration/
+https://wpscan.com/plugin/all-in-one-wp-migration/
+[DUMP] https://docs.mainwp.com/add-ons/backups/updraftplus-extension
+https://nl.wordpress.org/plugins/updraftplus/
+https://teamupdraft.com/updraftplus/
+https://www.cursuswp.com/back-up-maken-updraftplus-wordpress-plugin-terug-zetten-beheren-website/
+https://support.reclaimhosting.com/hc/en-us/articles/4407393708567-Migrating-a-WordPress-Site-Using-Updraft-Plus
+https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/updraftplus
+https://www.youtube.com/watch?v=QpPGJngd7PY
+https://teamupdraft.com/docs/updraftplus/getting-started/tutorial/how-to-migrate-a-wordpress-site-with-updraftplus
+https://wpscan.com/plugin/updraftplus/
+https://wiki.devliegendebrigade.nl/UpdraftPlus_(WordPress-plugin)
+https://wpml.org/plugin-functionality/backup-migration/
+https://www.youtube.com/watch?v=6cGdxM_GfoI
+https://mainwp.com/add-on/updraftplus/
+https://blog.servmask.com/all-in-one-wp-migration-vs-updraftplus/
+https://simplystatic.com/plugins/updraftplus/
+https://wordpress.org/plugins/really-simple-ssl/
+https://really-simple-ssl.com/
+https://github.com/Really-Simple-Plugins/really-simple-ssl
+https://helpdesk.cdmon.com/portal/en/kb/articles/how-to-install-and-use-really-simple-ssl-from-wordpress
+https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/really-simple-ssl
+https://www.youtube.com/watch?v=DVKX2gSAUGI
+https://really-simple-ssl.com/pro/
+https://community.letsencrypt.org/t/obtaining-ssl-certificates-with-wordpress-really-simple-ssl-plugin-on-inmotion/30776
+https://wpmarmite.com/en/compare/best-wordpress-security-plugins/really-simple-ssl/
+https://wpscan.com/plugin/really-simple-ssl/
+https://ccntechnologies.com/en/plugin-really-simple-ssl.php
+https://www.hostpapa.com/knowledgebase/use-really-simple-ssl-plugin-fix-mixed-content-warnings-wordpress-website/
+[WP] https://africancrowd.org/wp-content/plugins/litespeed-cache/src/?SA
+[ADMIN] https://docs.litespeedtech.com/lscache/lscwp/admin/
+https://docs.litespeedtech.com/lscache/lscwp/cache/
+https://nl.wordpress.org/plugins/litespeed-cache/
+https://docs.litespeedtech.com/lscache/lscwp/faq/
+https://webtalis.nl/litespeed-cache-instellen-in-wordpress/
+https://kb.hosting.com/docs/clearing-the-litespeed-cache
+https://bobcares.com/blog/litespeed-cache-exclude-url/
+https://onlinemediamasters.com/litespeed-cache-settings/
+https://docs.litespeedtech.com/lscache/lscwp/pageopt/
+https://www.litespeedtech.com/products/cache-plugins/wordpress-acceleration
+https://www.letsserve.nl/blog/wordpress-optimaliseren-litespeed-cache-plugin/
+https://wpml.org/plugin/litespeed-cache/
+https://support.cloud86.io/hc/en-us/articles/360007448717-LiteSpeed-Cache-Plugin-for-WordPress
+https://www.klarned.is/nl/litespeed-cache-beste-instellingen/
+https://www.litespeedtech.com/support/forum/
+https://www.transip.nl/knowledgebase/litespeed-activeren-op-je-website
+https://www.youtube.com/watch?v=HLHDKzdiUDs
+[WP] https://colladium.com/wp-content/plugins/wp-file-manager/inc/
+[WP] https://cchubnigeria.com/wp-content/plugins/wp-file-manager/classes/
+[WP] https://www.603dentrepair.com/wp-content/plugins/wp-file-manager/
+[WP] https://github.com/yugabyte/wordpress-site/blob/master/wp-content/plugins/wp-file-manager/file_folder_manager.php
+[UPLOAD] https://ess.gov.et/wp-content/uploads/wp-file-manager-pro/
+[UPLOAD] https://www.lunatone.com/wp-content/uploads/wp-file-manager-pro/
+[UPLOAD] https://branches.pcuk.org/wp-content/uploads/sites/334/wp-file-manager-pro/
+[UPLOAD] http://www.nyc.com.uy/web/wp-content/uploads/wp-file-manager-pro/
+[UPLOAD] https://akinwunmiambode.com/wp-content/uploads/wp-file-manager-pro/plugins/
+https://nl.wordpress.org/plugins/wp-file-manager/
+https://es.wordpress.org/plugins/wp-file-manager/
+https://barn2.com/blog/file-manager-wordpress/
+https://www.joomunited.com/wordpress-products/wp-file-download
+https://wordpress.org/plugins/file-manager/
+https://wpscan.com/plugin/wp-file-manager/
+https://www.youtube.com/watch?v=6MzLVagZLy4
+https://najeebmedia.com/wordpress-plugin/wp-front-end-file-upload-and-download-manager
+https://www.wpdownloadmanager.com/
+https://www.advancedcustomfields.com/
+https://www.advancedcustomfields.com/resources/url/
+https://www.advancedcustomfields.com/pro/
+https://nl.wordpress.org/plugins/advanced-custom-fields/
+https://www.advancedcustomfields.com/resources/image/
+https://www.awesomeacf.com/advanced-custom-fields-for-beginners-wordpress/
+https://www.advancedcustomfields.com/resources/
+https://breakdance.com/documentation/dynamic-data/integrations/advanced-custom-fields/
+https://deliciousbrains.com/advanced-custom-fields-wordpress/
+https://www.advancedcustomfields.com/resources/link/
+https://support.advancedcustomfields.com/forums/topic/shortcodes-in-text-field/
+https://wpscan.com/plugin/advanced-custom-fields/
+https://www.youtube.com/watch?v=CFR9FKxACX8
+https://searchandfilter.com/documentation/advanced-custom-fields/advanced-custom-fields-overview/
+https://themenectar.com/salient/
+https://themenectar.ticksy.com/ticket/3062584/
+http://robert-yerex.com/Salient/
+https://mysalient.com/
+https://themenectar.com/docs/salient/page-builder-global-sections/
+https://webclient.salientsys.com/v6
+https://www.sunweb.nl/sitecore/layout/Renderings/Sundio/PageTemplates/SplashTemplate
+https://www.vandale.nl/sf_private_access_tokens?srsltid=AY6E9625-Sn5_E38xmp4eooRWPkBzcgYMHymyElJXndqXhDohh3P4PWB
+https://portal.trifact365.nl/administrations/hub
+https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7071099
+https://dictionary.cambridge.org/dictionary/english/salient
+https://www.wplounge.nl/salient-theme-review/
+https://dl.acm.org/doi/fullHtml/10.1145/3654522.3654556
+https://projects.tib.eu/salient/
+https://research.rug.nl/en/publications/salience-is-in-the-brain-of-the-beholder-erps-reflect-acousticall/
+https://themenectar.com/docs/salient/
+https://aclanthology.org/2024.lrec-main.1311/
+https://en.wiktionary.org/wiki/salient
+https://themenectar.ticksy.com/ticket/2661864/
+https://divibooster.com/change-divi-contact-form-action-url/
+https://www.elegantthemes.com/members-area/
+https://webtify.nl/wat-is-divi/
+https://www.youtube.com/watch?v=jpmc_YYu8cM
+https://iuticdijon.fr/divi-builder/
+https://www.youtube.com/watch?v=iLtPYpLOQrk
+https://bobdewebbouwer.com/divi-handleiding-divi-pagebuilder/
+https://divilife.com/divi-overlays-changelog/
+https://webbouweramore.nl/anchor-links-maken-in-divi/
+https://www.youtube.com/watch?v=UVTiON7XSsg
+https://www.elegantthemes.com/gallery/divi/
+https://www.capterra.nl/software/201958/divi
+https://nl.wordpress.org/plugins/forms-for-divi/
+https://bobdewebbouwer.com/divi-theme-review/
+https://indiveo.nl/en/wat-is-een-divi/
+https://kahlowebsites.nl/divi-handleiding-text-module-tekst-opmaak-en-toevoegen-afbeeldingen/
+https://webtify.nl/hoe-werkt-dynamische-content-in-divi/
+https://divitheme.net/
+https://www.youtube.com/watch?v=GNwRiCv47Yw
+https://www.bankingsupervision.europa.eu/framework/portal/astra/html/index.en.html
+https://docs.astra.finance/docs/onboarding-business-users
+https://www.astraonline.nl/
+https://www.nigeriahc.org.uk/wp-content/themes/astra/assets/css/
+http://dl.astralinux.ru/astra/stable/orel/repository/pool/non-free/f/
+https://help.adastra.live/hc/en-us/articles/32518390089876-API-Authentication
+https://thehub.io/startups/namiver
+https://astra.cesbo.com/en/monitoring/export-monitoring-events/
+https://my.getastra.com/
+https://mirror.yandex.ru/astra/
+https://docs.datastax.com/en/astra-db-serverless/databases/portal-insert.html
+https://astra-ai.co/
+https://www.microsoft.com/nl-nl/p/astra-open-ai-for-chatgpt/9njj686nrvx9
+https://ecal.ch/en/feed/projects/8027/astra/
+https://openai.com/nl-NL/business/model/
+https://inastra.com/
+https://astra-portal.intertek.com/
+https://imagineering.ugent.be/astra/
+https://runelab.ai/en/blog/post/what-is-gpt-6-2-astra-and-sol
+https://www.mindstudio.ai/blog/gpt-6-3-astra-video-audio-understanding
+https://wordpress.org/themes/kadence/
+https://www.liquidweb.com/software/kadence/
+https://central.kadencewp.com/
+https://www.kadencewp.com/kadencewp-site-setup-intake-form/
+https://login.onkadence.co/en/login
+https://www.buildersociety.com/threads/kadence-wordpress-theme-how-to-change-a-url-in-the-breadcrumbs-for-a-redirected-category.6450/
+https://www.youtube.com/watch?v=7I8NpQB5R70
+https://api.kadence.co/
+https://www.youtube.com/watch?v=QTFqRlGsiBk
+https://support.17thavenuedesigns.com/article/1245-kadence-creating-anchor-links
+https://docs.nexcess.com/software/kadence/setting-up-kadence-theme/
+https://www.kadencewp.com/kadence-theme/design-collective/pro-template-subscription/
+https://www.youtube.com/watch?v=kFpeftbTyzc
+https://www.cursuswp.com/kadence-wordpress-thema-review-voordelen-nadelen/
+https://feedback.kadencewp.com/
+https://www.youtube.com/watch?v=GqEecMF7WtE
+https://start24.nl/kadence-review/
+https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Url.php/function/Url%3A%3AfromInternalUri/11.x
+https://www.drupal.org/project/token_url_plus
+https://drupal.harvardsites.harvard.edu/resource/content-urls
+https://www.drupal.org/project/check_url
+https://www.drupal.org/project/custom_login_url
+https://ftp.drupal.org/
+https://www.drupal.org/project/urllist/ecosystem
+https://www.thedroptimes.com/74249/public-investment-package-url-drupal-maintenance
+https://drupal.stackexchange.com/questions/246875/dependency-injection-and-the-url-object
+https://it.umn.edu/services-technologies/how-tos/drupal-create-edit-url-redirect
+https://api.drupal.org/api/drupal/core%21modules%21search%21search.api.php/11.x
+https://www.drupal.org/project/paragraphs_in_text
+https://github.com/Dheerajmadhukar/oh-my-dorks/blob/main/G_README.md
+https://www.drupal.org/project/entity_to_text
+https://hacktricks.wiki/en/network-services-pentesting/pentesting-web/drupal/index.html
+https://dri.es/one-description-inside-and-outside-drupal
+https://drupal.stackexchange.com/questions/188202/how-to-hide-the-text-formats-help-text
+https://new.drupal.org/insite
+https://www.drupal.nl/user
+https://lits.knowledgeowl.com/help/drupal-basic-upload-and-link-to-documents-in-drupal
+https://forum.joomla.org/viewtopic.php?t=1007259
+https://docs.joomla.org/Help4.x:Menu_Item:_URL/nl
+http://www.heliciculture.net/plugins/content/joomla/
+https://www.joomla.org/
+https://docs.joomla.org/Adding_www_to_a_url/nl
+http://pt-semarang.go.id/main/plugins/user/joomla/
+https://stackoverflow.com/questions/10751525/how-can-i-change-joomla-admin-url
+https://www.ashrg.com/joomla/
+https://www.obr.bi/tmp/nextend-smart-slider3-joomla/lib_smartslider3/src/Framework/Url/Joomla/
+https://joomla.stackexchange.com/questions/33360/how-do-i-change-a-page-url-on-joomla-3-10-11
+https://extensions.joomla.org/
+https://extensions.joomla.org/extension/in-text-ads/
+https://www.joomlacontenteditor.net/
+https://www.joomla.org/4/nl/
+https://www.joomlacommunity.nl/wat-is-joomla
+https://zininkip.nl/pl/home/19-joomla
+https://petermartin.nl/en/focus-on/joomla
+https://krystal.io/blog/post/what-is-joomla
+https://community-scripts.org/scripts/joomla
+[ADMIN] https://clmeplus.org/wp/wp-admin/user/
+[ADMIN] https://cambodiaoffroad.com/wp-admin-2/
+[ADMIN] https://www.resdal.org/wordpress_a/wp-admin/
+[ADMIN] https://www.irsea.gov.ao/wp-admin/css/
+[ADMIN] https://pceu.org/wp-admin/
+[ADMIN] https://meansevaluacion.com/wp/wp-admin/
+[ADMIN] http://avi.com.tr/wp-admin/images/?SD
+[ADMIN] https://www.kodurohotel.com/wp-admin/
+https://www.usac.org/wp-includes/
+[ADMIN] https://nl.wordpress.org/plugins/change-wp-admin-login/
+[ADMIN] https://www.clmeproject.clmeplus.org/wp-admin/
+https://kinsta.com/nl/docs/wordpress-hosting/sitebeheer/wordpress-wp-admin/
+[ADMIN] https://www.invicti.com/web-application-vulnerabilities/wordpress-wp-admin-options-php-remote-code-execution-vulnerability-0-6-2-2-3-2
+[ADMIN] https://www.dewebdeveloper.nl/tag/wp-admin/
+https://www.exploit-db.com/exploits/39282
+https://medium.com/@a7med.ctf/critical-authentication-flaw-grants-full-wordpress-admin-access-78432a377915
+https://facetwp.com/is_admin-and-ajax-in-wordpress/
+[UPLOAD] https://directresearchpublisher.org/wp-content/uploads/
+[UPLOAD] https://bviita.vg/wp-content/uploads/2019/10/
+[UPLOAD] https://florencemethodist.org/wp-content/uploads/
+https://adlington.co.uk/wp-content/
+https://mzu.edu.in/wp-content/
+https://mems.my/wp-content/?SD
+[WP] https://coastaldentalcare.com.au/wp-content/plugins/
+https://wpcontent.io/
+https://wp-content.io/
+https://wp-kama.com/handbook/wordpress/wp-content-dir
+https://wp-content.co/
+https://wordpress.org/themes/content/
+https://wordpress.stackexchange.com/questions/74940/what-is-the-wordpress-wp-includes-folder-for
+https://dysautonomiainternational.org/blog/wordpress/wp-includes/Text/
+https://stackoverflow.com/questions/6195451/how-to-get-wp-include-directory
+https://maxitel.nl/wp-includes/
+https://www.imep.pro/wordpress/wp-includes/Text/
+https://developer.wordpress.org/reference/file/wp-includes/formatting.php/
+https://github.com/WordPress/WordPress/blob/master/wp-includes/class-wp.php
+https://www.ba.infn.it/wp-includes/
+https://anesf.com/wp-includes/Text/
+https://www.igb.cnr.it/wp-includes/
+https://portfolio-restaurant.nl/wp-includes/css/dist/
+https://igb.cw/wp-includes/customize/
+https://woocommerce.com/
+https://developer.woocommerce.com/docs/best-practices/urls-and-routing/removing-product-product-category-or-shop-from-the-url/
+https://wordpress.org/plugins/add-multiple-products-to-cart-via-url-for-woocommerce/
+https://www.youtube.com/watch?v=Ii0FzRZML8o
+https://developer.pay.nl/v4.0/docs/woocommerce
+https://www.exploit-db.com/ghdb/6192
+https://woocommerce.com/feature-request/supporting-meta-checkout-url/
+https://theme.co/archive/forums/topic/woocommerce-product-and-category-in-url/
+https://trends.builtwith.com/websitelist/WooCommerce-Checkout
+https://webshopimporter.com/e-commerce-platforms/woocommerce/?lang=en
+https://wordpress.org/plugins/woocommerce/
+https://www.wplounge.nl/onderwerpen/wp-woocommerce/
+https://innosend.com/integratie/woocommerce/
+https://www.cleverreach.com/nl-nl/integratie-nieuwsbrief/e-commerce/woocommerce/woocommerce-nieuwsbrief-inschrijving/
+https://www.ondernemeneninternet.nl/woocommerce/
+https://www.youtube.com/watch?v=aoL8DeUljHY
+https://publicjustice.org/wp-includes/
+https://kinsta.com/blog/wordpress-change-url/
+https://camosunfaculty.ca/wp-content/
+[CONFIG] https://wordpress.org/support/topic/wp-config-file-4/
+[CONFIG] https://blogvault.net/editing-wp-config-php/
+[CONFIG] https://melapress.com/what-is-wp-config-php-file/?srsltid=AY6E963juMPPNZiTds6JTjG76rA_N5x2AH2hWLYU3livmRBO93rOFEpN
+[CONFIG] https://webtalis.nl/woordenlijst/wp-config-php/
+[CONFIG] https://wordpress.stackexchange.com/questions/25192/creating-the-wp-config-php-file-manually
+[CONFIG] https://manage.accuwebhosting.com/knowledgebase/4285/What-Is-The-wp-config.php-File-.html
+https://www.youtube.com/watch?v=ptglozTAoc8&vl=en
+https://www.vimexx.nl/help/wordpress-url-wijzigen
+── HARVEST COMPLETE
+╭───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+│                                                                                                                                                                   
+│   metric                                              value                                                                                                       
+│  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━                                                                                                      
+│   queries run                                           464                                                                                                       
+│   links harvested                                       630                                                                                                       
+│   hits collected                                        630                                                                                                       
+│   tasks scheduled                                       600                                                                                                       
+│   rate limits                                             6                                                                                                       
+│   challenges                                             12                                                                                                       
+│   nav errors                                              0                                                                                                       
+│   engines           brave, duckduckgo, bing, yahoo, google…                                                                                                       
+│                                                                                                                                                                   
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+│ success weight  █▁██████████████████████                                                                                                                          
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+                                                                                                                                                                    
+┌──(.venv)─(kali㉿kali)-[~/Dorking/tools/lurk]
+└─$ 
+
+── HARVEST
+── CORPUS 7  Code hosts & paste pivots
+  keyword 'google docs'  scope (web-wide)
+  keyword-pack confidential_docs
+  expansion on  ([~]356 corpus terms across 15 packs)
+  engines duckduckgo, bing, yahoo, brave, google, ecosia, qwant, startpage
+
+ngrok API/authtoken (input hidden): 
+[lurk] ngrok power: parallelism=4, proxy=(direct)
+[lurk] launching harvester (800 queries) (HTTP SERP: duckduckgo,bing,yahoo,brave)…
+
+https://th.bing.com/
+https://www.gstatic.com/og/_/ss/k=og.asy.EZAXaiNnlKA.L.W.O/m=ll_tdm,adcgm3,ll_fw/excm=/d=1/ed=1/ct=zgms/rs=AA2YrTus7jqir2JdrqMaVIS596_p0A5SrQ
+http://https.docs.google.com/
+https://www.5.docs.google.com/
+https://docs9.google.com/
+https://docs.google.com/
+https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.docs
+https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.docs&amp;hl=en_US
+https://drive.google.com/uc?export=download&id=1TuVQcdIoXlG8VQuwwgUdBZDOpjVwLGpb
+https://drive.google.com/uc?export=download&id=1uSl2mx9J-MC81QvIFjRZK-afyDaZkX7l
+https://drive.google.com/uc?export=download&id=1OGFT30jw6kmLR3jQi-fD-E5VOg7LSKreJBvEMrqMUzMK-n9Nz8SkYw3TP0zx_9ncpJRvLI05zHSRO4wx
+https://drive.google.com/uc?export=download&id=1sXa88YjVf6Ib-Nk5_TFf4jpZLpj8aPcE
+https://drive.google.com/uc?export=download&id=1ol-2sewI8se8w4tATysFlBCneMGyXLLC
+https://drive.google.com/uc?export=download&id=0B3U7X8nB1Xf_ekM3NHRsaEZVRkE
+https://drive.google.com/uc?export=download&id=1cFEQGpE_r1mcuYuQ7u2IWfuh2KLELXH4
+https://drive.google.com/uc?export=download&id=0B7IMZIRnHA0_bXh2Nnl2bVNTX0U
+https://drive.google.com/uc?export=download&id=1QfYrjoz90ftP68wGdY3ehtTNLHoDEz4T
+https://drive.google.com/uc?export=download&id=0B2_8lKX8mCRGdXBWNlVWSjBtRXM
+▸ google: challenge/block page (strike 1/3) — pause 4s
+https://play.google.com/store/apps/details?id=com.sfl.is.metis&hl=en_NZ
+https://play.google.com/store/apps/details?id=com.mycompany.intextai&hl=en_CA
+https://play.google.com/store/apps/details?id=com.sfl.is.metis&hl=en_ZA
+▸ google: challenge/block page (strike 2/3) — pause 6s
+▸ google: challenge/block page (strike 3/3) — pause 8s
+▸ google: challenge/block page (strike 4/3) — pause 10s
+https://www.google.ca/intl/en/about/products?tab=wh
+▸ google: quarantined — use --fragile-engines or other engines
+▸ google: quarantined — use --fragile-engines or other engines
+▸ google: challenge/block page (strike 5/3) — pause 12s
+▸ google: challenge/block page (strike 6/3) — pause 14s
+▸ ecosia: challenge/block page (strike 1/3) — pause 4s
+https://support.ecosia.org/article/579-search-results-providers
+https://marist.libanswers.com/faq/344877
+https://www.youtube.com/watch?v=e-S2dEJBTbw
+▸ google: quarantined — use --fragile-engines or other engines
+▸ google: quarantined — use --fragile-engines or other engines
+https://docs.google.com/document/create
+https://workspace.google.com/products/docs/
+https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.docs&hl=en_US
+https://apps.apple.com/us/app/google-docs/id842842640
+https://www.googleapps.com/docs/about/?hl=en
+https://en.wikipedia.org/wiki/Google_Docs
+https://www.youtube.com/watch?v=TtYb-XDtH0g
+https://services.txst.edu/TDClient/39/ITAC/Requests/Service/999/Google-Docs
+▸ ecosia: challenge/block page (strike 2/3) — pause 6s
+▸ ecosia: challenge/block page (strike 3/3) — pause 8s
+▸ ecosia: challenge/block page (strike 4/3) — pause 10s
+▸ ecosia: challenge/block page (strike 5/3) — pause 12s
+▸ ecosia: quarantined — use --fragile-engines or other engines
+▸ ecosia: challenge/block page (strike 6/3) — pause 14s
+▸ ecosia: quarantined — use --fragile-engines or other engines
+▸ ecosia: quarantined — use --fragile-engines or other engines
+https://mn.qwant.com/v2
+https://api.qwant.com/v3
+https://about.qwant.com/en/
+https://www.qwantjunior.com/
+https://betterweb.qwant.com/en/
+https://www.welcometothejungle.com/en/companies/qwant
+https://help.qwant.com/
+https://help.qwant.com/hc/requests/new
+https://twitter.com/Qwant_FR
+https://www.tiktok.com/@qwantfr
+https://linkedin.com/company/qwant
+https://discord.com/invite/vjhCHnFMkw
+https://play.google.com/store/apps/details?id=com.qwant.liberty&amp;utm_campaign=w2m&amp;utm_source=qwantcom&amp;utm_medium=badge
+https://itunes.apple.com/us/app/qwant/id924470452
+https://help.qwant.com/hc/en-us/articles/51727570783761
+https://help.qwant.com/hc/en-us/articles/51727575846545
+https://help.qwant.com/hc/en-us/articles/51727621453713
+https://help.qwant.com/hc/en-us/articles/51727621886353
+▸ ecosia: quarantined — use --fragile-engines or other engines
+https://search.google.com/search-console/about
+https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site
+https://workspace.google.com/marketplace/app/search_navigate/702369391016
+https://ahrefs.com/blog/google-advanced-search-operators/
+https://www.youtube.com/watch?v=sYxcNc5A6ys
+https://clickup.com/blog/how-to-search-for-word-in-google-docs/
+https://www.youtube.com/watch?v=r5rqrBVYweI
+https://docs.google.com/document/d/1ylWJrOWz6hjkbpyFMRB_WvVu8rtlNjkfjDOfQTV0HLs/export?format=txt
+https://docs.google.com/document/d/1MZ7Vqub8LrD5kvRaU1fsf_i4DvVG2ea7VHebIGdQong/export?format=txt
+https://docs.google.com/document/d/1jynk1wLDf89qpTrF3S8XPNaMJB9ua29M9haSx4dZtPU/export?format=txt
+https://docs.google.com/document/d/1LmuDzAQAEnsJiIiMSKR2ao7OIkzT-hZtT5Qq97GJriA/export?format=txt
+https://docs.google.com/document/d/1VjezmHI5ZAivBjeskDaTHGd1MzefNfEFyAocnVyr5v0/export?format=txt
+https://docs.google.com/document/u/0/d/11_BqYiyX0WughlBiapo24pSQue_Jz-W_aUO0rSNGQTc/mobilebasic
+https://docs.google.com/document/create?hl=fr
+https://docs.google.com/document/u/1/d/1QZvX2iyj2hWiN3pltUFNg_vCyCYP9hvcWo0Z9nCvvTU/mobilebasic
+https://docs.google.com/document/d/109I2oSpJ1EDIRV16t5hsjhFgxRRn56UP/export?format=txt
+https://twitter.com/startpage
+https://mastodon.social/@StartpageSearch
+https://drive.google.com/uc?export=download&id=1PtR_jgBVyaEtpcFhPG0otmhy70Vanx05
+https://drive.google.com/uc?export=download&id=0BxL0H5D8Z_4gcXZOR0dFUEFPZnM
+https://drive.google.com/uc?export=download&id=1Ll9_QmYDgWEzfsXpeoOimjR-OVRMDhHF
+https://drive.google.com/uc?export=download&id=0B8y-VATw_oxQZTJaN3JIUHVNTkE
+https://drive.google.com/uc?export=download&id=0BwL6zQJMrdUDbDVVM1J6ZXFJSHM
+https://drive.google.com/uc?export=download&id=0B6A1nwTmaiGgQV9JeGFVbWNnRm8
+https://drive.google.com/uc?export=download&id=1708mzXROLnR3qvmNaXca1eRt9TQnFqBR
+https://drive.google.com/uc?export=download&id=1xVVKsTfh-lDPqxp1K3Y4eyk5oK824ec5
+https://drive.google.com/uc?export=download&id=0B3J4JE6qt-ZSY1BhbGZVS3o4LWM
+[PROTON_DRIVE] https://drive.proton.me/
+[SCRIBD] https://www.scribd.com/document/202631026/User-Manual-for-Google-Docs
+[SCRIBD] https://www.scribd.com/document/534131953/Practical-No-2
+[SCRIBD] https://www.scribd.com/document/672961480/5-Google-Docs-L1
+[SCRIBD] https://www.scribd.com/document/523013544/document-Google-Search
+[SCRIBD] https://www.scribd.com/document/519978790/0-Google-Docs
+[SCRIBD] https://www.scribd.com/document/677708756/8-Google-Docs-with-Chat-GPT-and-Google-slides
+[SCRIBD] https://www.scribd.com/document/700413650/Topic-2-Google-Docs
+[SCRIBD] https://www.scribd.com/document/841183979/google-docs-quiz
+[SCRIBD] https://www.scribd.com/document/985378890/Google-Drive-Cloud-Storage-With-Google-Docs-Integration
+[SCRIBD] https://www.scribd.com/document/923511380/Google-Docs-vs-Google-Drive
+[PASTE] https://pastebin.com/raw/Mwg4Z2Be
+[PASTE] https://pastebin.com/raw/Qsg4bbyN
+[PASTE] https://pastebin.com/raw/X57UFv2C
+[PASTE] https://pastebin.com/raw/FH64TYyW
+[PASTE] https://pastebin.com/raw/dw8tMXtQ
+[PASTE] https://pastebin.com/u/Google
+[PASTE] https://pastebin.com/raw/qvMzT7E7
+[PASTE] https://pastebin.com/raw/Hf3Yts83
+[PASTE] https://pastebin.com/raw/GxNe7NPj
+[PASTE] https://pastebin.com/raw/uHvTvYu8
+[WIKILEAKS] https://wikileaks.org/vault7/
+[WIKILEAKS] https://wikileaks.org/
+[WIKILEAKS] https://wikileaks.org/sony/docs/bonus/1/Password/
+[WIKILEAKS] https://wikileaks.org/spyfiles/docs/COBHAM-2011-OrioSkyWPrem-en.pdf
+[WIKILEAKS] https://wikileaks.org/podesta-emails/
+[WIKILEAKS] https://wikileaks.org/sony/docs/05/docs/@Deals/Crackle/Crackle-YouTube%20CHSA%20(Crackle%20Comments%203%208%2012)%20(tjw%2012Mar2012)(ss%2012Mar2012).doc.pdf
+[WIKILEAKS] https://cryptome.wikileaks.org/2012/10/cn-cyberspy-2009.pdf
+[WIKILEAKS] https://shoppinglist.wikileaks.org/docs/pk_2016-12-Vacancy-Announcement-AID-16-35-Budget-Analyst-OIG-ISB-FSN-9
+[WIKILEAKS] https://wikileaks.org/ciav7p1/
+[WIKILEAKS] https://wikileaks.org/sony/docs/03_03/Mktrsch/Market%20Research/Scripts/Released/Smurfs%2012-12-10%203%5B11%5D.pdf
+[SECRET] https://file.lacounty.gov/SDSInter/dmh/1197401_AppropriateUseofEmailforTransmitingProctectedHealthInfoandorConfidentialData.pdf
+[SECRET] https://www.in.gov/ifa/files/ETC_Confidential_Contents_IndexSP.pdf
+[SECRET] https://www.oge.gov/web/oge.nsf/OGE%20Forms/2026049D943E0C34852585B6005A23CE/$FILE/OGE%20Form%20450%20Confidential%20Financial%20Disclosure%20Report.pdf?open
+[SECRET] https://www.cafc.uscourts.gov/wp-content/uploads/RulesProceduresAndForms/FilingResources/QuickReference-ConfidentialDocuments.pdf
+[UPLOAD] https://ethics.house.gov/wp-content/uploads/2018/12/OCE-Report-and-Findings_5.pdf
+[DOCS] https://www.cia.gov/readingroom/docs/CIA-RDP78-03921A000300210001-1.pdf
+[DOCS] https://wiki.rschooltoday.com/filedownload.ashx/scholarship/596/782/aN1C35/Google%20Dork%20List.pdf
+[DOCS] https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/CS_296_Speciale_A_gbr.pdf
+[DOCS] https://repository.root-me.org/Exploitation%20-%20Web/FR%20-%20commandes%20google.pdf
+https://whm.hris.mohs.gov.sl/index.jsp/Resources/GOOGLE-DORK-LIST/mL630E603006
+[UPLOAD] https://www.opentext.com/media/documentation/non-production-licensing-guide-documentation-en.pdf
+[DOCS] https://www.cia.gov/readingroom/docs/CIA-RDP86-00674R000200040019-7.pdf
+https://help.imeetcentral.com/hc/en-us/articles/204961155-Internal-use-only-feature
+https://www.lawinsider.com/clause/internal-use-only
+https://www.alvarezandmarsal.com/insights/final-internal-use-software-regulations
+https://redpathcpas.com/blog/new-gaap-standard-for-internal-use-software/
+https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/software/software/chapter3a/3a_1_int_use_soft_chap.html
+https://www.ey.com/en_us/technical/accountinglink/to-the-point-fasb-modernizes-guidance-on-accounting-for-internal-use-software
+https://trickest.com/glossary/google-dorking
+[SCRIBD] https://www.scribd.com/document/889919482/Task-1-Cybersecurity
+[UPLOAD] https://www.wavy.com/wp-content/uploads/sites/3/2024/05/State-of-the-Port-Presentation.pdf
+[UPLOAD] https://localmedia.org/wp-content/uploads/2020/08/LMA-presentation-on-Sophi-Automation-Paywalls.pdf
+https://fynk.com/en/clauses/not-for-distribution/
+https://www.lawinsider.com/clause/not-for-distribution
+https://afterpattern.com/clauses/not-for-distribution
+https://www.archives.gov/cui/registry/limited-dissemination
+https://www.yahoo.com/news/released-2007-nsa-document-shows-cyber-spies-trained-193014240.html
+https://samm.dsca.mil/chapter/chapter-3
+https://www.lawinsider.com/clause/no-unauthorized-distribution
+[ADMIN] https://help.seoutils.app/guide/google-search-console/internal-links
+https://sitebulb.com/hints/security/internal-http-urls/
+https://stackoverflow.com/questions/67342478/prevent-direct-access-to-internal-urls
+https://docs.conterra.de/en/securitymanager-enterprise/latest/reference/config/internal-urls.html
+https://think.resoneo.com/google-internal-urls/
+https://forums.opensuse.org/t/what-url-do-you-use-to-access-your-websites-internally/9117
+https://www.todesktop.com/builder/docs/application/defining-internal-urls
+https://darongmean.com/internal-url/
+[SECRET] https://benjaminstrick.com/confidential-data-on-google
+[DOCS] https://webfiles.thecse.com/EW250627.pdf?UZzp6Z1PpzTWlL_YiP0Hc2XJVwF8VRQN
+https://www.lawinsider.com/clause/no-distribution
+https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links
+https://www.youtube.com/watch?v=FC18-uJBmQk
+[UPLOAD] https://www.law.berkeley.edu/archive/files/Moffat.doc
+[DOCS] https://developer.nvidia.com/downloads/drive/docs/nvidia-drive-agx-orin-platform-for-developers.pdf
+https://dictionary.reverso.net/english-definition/do+not+distribute
+https://www.locklizard.com/document-security-blog/do-not-copy-or-distribute/
+https://support.iamresponding.com/hc/en-us/articles/22864906964116-IaR-Do-Not-Disturb
+https://medium.com/serpapi/googles-advanced-search-operators-intext-allintext-vs-inurl-allinurl-9982f3d57f3
+https://connectioncloudsupport.zendesk.com/hc/en-us/articles/4406782347929-21-Google-Search-Operators
+https://aofirs.org/blog/google-search-operators/?srsltid=AY6E9633NkLTnfUaRvHjddLAah9HbnwzS042_yDwUmazAlrlPBfiiRTs
+https://www.wbdprivacy.com/do-not-sell-or-share-request/
+https://www.quora.com/Why-did-Google-disable-the-inurl-operator
+https://infinireach.io/docs/how-to/do-not-disturb
+https://developers.google.com/search/docs/essentials/spam-policies
+https://superuser.com/questions/850422/how-to-exclude-search-results-that-match-a-url-instead-of-the-content-of-the-url
+[SECRET] https://www.lawinsider.com/dictionary/highly-confidential-data
+[SECRET] https://it.cornell.edu/data-discovery/what-high-risk-confidential-data
+[SECRET] https://www.lawinsider.com/dictionary/highly-confidential-information-source-code
+https://gist.github.com/az7rb/7d07d5624854bc8cfdfcd76894c1373d
+https://www.trickster.dev/post/simple-ways-to-find-exposed-sensitive-information/
+https://security.incsub.com/controls
+https://infosecmonkey.com/google-dorking-a-practitioners-guide-to-advanced-search-reconnaissance/
+[SECRET] https://www.acc.com/resource-library/privilege-and-confidentiality-disclaimer
+[SECRET] https://www.upcounsel.com/privileged-and-confidential
+[SECRET] https://www.hsfkramer.com/insights/reports/handy-client-guide-to-privilege/confidentiality
+[SECRET] https://www.najit.org/confidential-vs-privileged
+https://www.sullivanlaw.com/viewpoints/a-refresher-on-legal-privileges-for-client-communications
+https://www.insuranceboard.org/email-disclaimer/
+https://www.behlaw.com/ac-privilege
+https://legal.utexas.edu/attorney-client-privilege
+https://www.fmglaw.com/emailfineprint/
+[SECRET] https://jazz.security/dlp-explained/dlp-basics/what-does-privileged-and-confidential-mean/
+[SECRET] https://mayo.law/articles/privileged-and-confidential/
+https://ogc.emory.edu/policies/advisories/privilege.html
+[PROTON_DOC] http://ftp.cerias.purdue.edu/pub/doc/passwords/
+[SCRIBD] https://www.scribd.com/document/502321217/NGELMU
+[WP] https://entaj.org.sa/wp-content/plugins/password-protected/languages/
+[ADMIN] https://www.cknuckles.com/webapps/downloads/source/chap07/admin/
+https://github.com/m3n0sd0n4ld/uDork/blob/master/dorks/passwords.txt
+https://nicku.org/ossi/lab/http-passwords/
+https://www.wokb.cz/GHDB/files_containing_passwords.htm
+https://www.exploit-db.com/ghdb/7259
+https://docs.moderne.io/user-documentation/recipes/recipe-catalog/java/security/secrets/findpasswordinurlsecrets/
+[UPLOAD] https://openlmis.org/wp-content/uploads/2018/04/UAT_SampleScripts.xlsx
+[DOCS] https://sautest.core.edu/IT/slideshare/intext-password.pdf
+[DOCS] https://wiki.rschooltoday.com/default.aspx/virtual-library/596/209/aN11HV/IntextPassword.pdf
+https://www.exploit-db.com/ghdb/5747
+https://colab.research.google.com/drive/1ZcWBZwDYdwI4Cd6j_YJQfqtytTQz53KT
+[SCRIBD] https://www.scribd.com/document/820944925/dorks-2
+https://gist.github.com/124d71d3132d479b8ba55ea7755dc0d5
+https://developer.mozilla.org/en-US/docs/Web/API/URL/password
+https://portswigger.net/kb/issues/00400400_password-returned-in-url-query-string
+https://devforum.zoom.us/t/decoding-the-web-url-pwd-for-the-web-sdk/43978
+http://www.xbrl.org/PWD/
+https://www.w3.org/TR/change-password-url/
+https://url.spec.whatwg.org/
+https://dl.acm.org/doi/10.1145/1653662.1653722
+[SECRET] https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/vietnam-powmia-documents/reference-numbers/doc_1501.pdf
+[UPLOAD] https://www.ocwr.gov/wp-content/uploads/ip-location-block/secrets/
+[DOCS] https://sautest.core.edu/ZA/slideshare/intitle-index-of-secrets.pdf
+https://web.media.mit.edu/~groh/secret/
+https://stackoverflow.com/questions/4833314/are-secret-urls-truly-secure
+https://reference.sanity.io/_sanity/preview-url-secret/
+https://github.com/Gexos/Dangerous-Google
+https://yaleunion.org/secret/?C=M;O=D
+https://security.stackexchange.com/questions/181492/passing-a-secret-in-url-as-a-part-of-the-url-or-query-string
+https://onetimesecret.com/en/
+[SECRET] https://www.intel.gov/assets/documents/702-documents/declassified/24th-Joint-Assessment-of-FISA-702-Compliance.pdf
+[UPLOAD] https://www.archives.gov/files/research/jfk/releases/104-10150-10136.pdf
+[UPLOAD] https://www.fisc.uscourts.gov/sites/default/files/BR%2013-109%20Order-1.pdf
+[DOCS] https://www.cia.gov/readingroom/docs/OSS%20-%20SSU%20-%20CIG%20EARLY%20CIA%20DOCUMENTS%20%20%20VOL.%201_0008.pdf
+https://www.exploratorium.edu/explore/secret-language
+https://play.google.com/store/apps/details?id=com.secreta.hiddentext&hl=en_US
+https://www.vaadata.com/en/blog/how-to-detect-secrets-tools-and-techniques/
+https://openreview.net/forum?id=FLaxARPNRi
+https://www.youtube.com/watch?v=opOEZCezzkY
+[DB] https://www.elastic.co/docs/deploy-manage/api-keys/elasticsearch-api-keys
+[PROTON_DOC] https://www.algolia.com/doc/guides/security/api-keys
+https://gist.github.com/win3zz/0a1c70589fcbea64dba4588b93095855
+https://stackoverflow.com/questions/5517281/place-api-key-in-headers-or-url
+https://www.infobip.com/docs/developer-resources/authentication-and-access/api-authentication
+https://www.exploit-db.com/ghdb/5712
+http://www.pathtechdesign.com/SynergyHTML/apiKey/
+https://iaraoz.medium.com/abusing-api-keys-how-attackers-discover-and-exploit-them-f9764fd0da0a
+https://blog.stoplight.io/api-keys-best-practices-to-authenticate-apis
+[API] https://webshop.one.com/api/v2/docs
+https://developer.tesla.com/docs/fleet-api/getting-started/what-is-fleet-api
+https://ttariyahgema.medium.com/top-25-google-dorks-for-osint-ethical-hacking-updated-2025-2055886be138
+http://www.fftools.site/free-fire-token-generator
+https://www.exploit-db.com/ghdb/6749
+https://developers.mobile-text-alerts.com/getting-started/get-an-api-key
+https://publicapis.dev/
+https://aembit.io/glossary/api-key/
+https://help.textrequest.com/api-key
+https://www.youtube.com/watch?v=xoriGNUNF7E&vl=en
+https://security.stackexchange.com/questions/194108/is-it-normal-for-a-website-to-show-an-api-key-in-plain-text-that-allows-full-acc
+https://developer.oregonstate.edu/faq/what-api-key
+https://docs.openstack.org/api-ref/
+https://oauth.net/2/access-tokens/
+https://www.token.security/glossary/access-token
+https://developer.incode.com/general-reference/get-an-access-token/
+https://auth0.com/blog/id-token-access-token-what-is-the-difference/
+https://learn.microsoft.com/en-us/windows/win32/secauthz/access-tokens
+https://www.pomerium.com/learn/access-token
+https://docs.secureauth.com/iam/access-token--concept--purpose--way-it-works
+https://attack.mitre.org/techniques/T1550/001/
+https://curity.medium.com/the-different-token-types-and-formats-explained-19dd8b947b2e
+https://stackoverflow.com/questions/75418591/create-and-authenticate-access-tokens
+https://www.oclc.org/developer/api/keys/oauth/refresh-token.en.html
+https://oauth.net/2/refresh-tokens/
+https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
+https://curity.io/resources/learn/refresh-tokens/
+https://developer.atlassian.com/cloud/oauth/getting-started/refresh-tokens/
+https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens
+https://docs.pingidentity.com/pingam/8.1/am-oauth2/oauth2-refresh-tokens.html
+https://docs.secureauth.com/iam/refresh-token--concept--purpose--way-it-works
+https://pragmaticwebsecurity.com/articles/oauthoidc/refresh-token-protection-implications.html
+https://curity.io/resources/learn/oauth-refresh/
+https://docs.cloud.google.com/docs/authentication/token-types
+https://developers.hellosign.com/docs/guides/o-auth/token-refresh
+https://stytch.com/blog/what-are-refresh-tokens/
+https://developer.box.com/guides/authentication/tokens/refresh
+https://www.oauth.com/oauth2-servers/client-registration/client-id-secret/
+https://discuss.google.dev/t/how-to-properly-use-client-id-secret-for-browser-applications/14715
+https://learn.microsoft.com/en-us/entra/msidweb/authentication/client-secrets
+https://stackoverflow.com/questions/28379781/what-is-the-use-of-client-id-and-client-secret-in-2-legged-authentication-in-oau
+https://docs.secureauth.com/iam/oauth-client-secret-authentication
+https://www.servicenow.com/community/developer-forum/hi-how-can-i-provide-client-id-client-secret-auth-uri-auth-token/m-p/3539008
+https://docs.unified.to/concepts/glossary/client_id_secret
+https://community.developer.atlassian.com/t/oauth-2-0-3lo-apps-client-id-and-secret/90530
+https://devforum.okta.com/t/single-page-app-where-to-find-the-client-secret/13617
+https://community.auth0.com/t/what-is-the-purpose-of-a-client-secret/82313
+https://github.com/Kong/insomnia/issues/2274
+https://docs.oracle.com/en/industries/hospitality/integration-platform/ohipu/t_issuing_the_client_secret_ocim.htm
+https://learn.microsoft.com/en-us/answers/questions/2113050/what-is-a-client-secret
+https://stackoverflow.com/questions/34593038/understanding-client-id-and-client-secret
+https://ghosteye.ai/glossary/client-secret/
+https://www.akia.com/
+https://www.akia.com/agents/voice
+https://www.akia.com/agents/guest-messaging
+https://roomkeypms.com/interfaces-integrations/akia/
+https://play.google.com/store/apps/details?id=com.akia.ps&hl=en_US
+https://support.innroad.com/support/solutions/articles/153000146067-akia-integration
+https://www.akia.com/agents/knowledge-base
+https://sys.akia.ai/
+https://hoteltechreport.com/guest-experience/guest-messaging-platforms/akia
+https://saltosystems.com/en-us/technology-partners/akia/
+[CONFIG] https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html
+[CONFIG] https://docs.aws.amazon.com/IAM/latest/UserGuide/id-credentials-access-keys-update.html
+https://aws.amazon.com/blogs/security/wheres-my-secret-access-key/
+https://stackoverflow.com/questions/21440709/how-can-i-get-aws-access-key-id-for-amazon
+https://www.youtube.com/watch?v=cRRaJfmLnEE
+https://docs.aws.amazon.com/IAM/latest/UserGuide/security-creds.html
+https://awsteele.com/blog/2020/09/26/aws-access-key-format.html
+https://repost.aws/knowledge-center/create-access-key
+https://www.youtube.com/watch?v=I7gPrvD3GSQ&vl=en
+https://security.vt.edu/procedures/aws-access-keys/
+https://www.akia.com/security
+https://www.akia.com/platform/keyless-entry
+https://apis.io/providers/akia/
+https://chromewebstore.google.com/detail/akia-everywhere/effolblenknnemcbajhhmcjodhdoolgj?hl=en
+https://www.akia.com/platform/tasks
+https://www.akia.com/powered-by-akia
+https://docs-cybersec.thalesgroup.com/bundle/onboarding-databases-to-sonar-reference-guide/page/AWS-Secrets-Manager-Integration-Steps_267551532.html
+https://aws.amazon.com/secrets-manager/
+https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html
+https://docs.aws.amazon.com/secretsmanager/latest/userguide/whats-in-a-secret.html
+https://docs.aws.amazon.com/secretsmanager/latest/userguide/create_secret.html
+https://infisical.com/blog/aws-secrets-manager-complete-guide
+https://search.opentofu.org/provider/hashicorp/aws/v6.22.1/docs/resources/secretsmanager_secret
+https://docs.aws.amazon.com/secretsmanager/latest/userguide/asm_access.html
+https://www.servicenow.com/docs/r/yokohama/it-operations-management/discovery-and-service-mapping-patterns/aws-secrets-manager-secret.html
+https://spiceai.org/docs/next/components/secret-stores/aws-secrets-manager
+[DB] https://redis.io/
+[DB] https://redis.io/docs/latest/develop/clients/connection-urls/
+[DB] https://redis.io/docs/latest/develop/clients/nodejs/connect/
+https://github.com/ddollar/redis-url
+[DB] https://www.iana.org/assignments/uri-schemes/prov/redis
+[DB] https://stackoverflow.com/questions/44344628/how-to-create-a-redis-cloud-connection-url-with-an-auth-password
+[DB] https://app.redislabs.com/
+[DB] https://www.playframework.com/modules/redis-0.3/home
+[DB] https://redis.io/cloud/
+[DB] https://www.mikeperham.com/2015/09/24/storing-data-with-redis/
+https://www.pulumi.com/topics/secrets-and-security/what-is-aws-secrets-manager/
+https://docs.aws.amazon.com/secretsmanager/latest/userguide/manage_search-secret.html
+https://www.youtube.com/watch?v=fw1TJXQusIU
+https://docs.ataccama.com/one/latest/sources/aws-secrets-manager.html
+https://medium.com/@shreyasood8/secrets-in-aws-when-and-why-to-choose-string-vs-json-formats-4b9bb01eedc1
+[DB] https://redis.io/insight/
+[DB] https://redis.io/iris/
+[DB] https://www.ibm.com/think/topics/redis
+https://github.com/redis/redis
+[DB] https://redis.io/docs/latest/develop/ai/search-and-query/
+[DB] https://upstash.com/blog/how-to-build-search-on-redis
+[DB] https://severalnines.com/blog/introduction-redis-what-it-what-are-use-cases-etc/
+https://cloud.google.com/memorystore
+https://www.youtube.com/watch?v=muqiHwa8UvQ
+https://docs.spring.io/spring-amqp/api/index-files/index-1.html
+https://www.rabbitmq.com/docs/uri-spec
+https://lavinmq.com/resources/go-sample-code
+https://docs.oasis-open.org/amqp/addressing/v1.0/addressing-v1.0.html
+https://stackoverflow.com/questions/55042799/connect-to-rabbitmq-via-url
+https://hex.pm/packages/amqp
+https://github.com/amqp-node/amqplib
+https://www.amqp.org/
+https://www.cloudamqp.com/
+https://hexdocs.pm/amqp/1.3.0/index.html
+https://www.rabbitmq.com/tutorials/amqp-concepts
+https://www.cloudamqp.com/blog/what-is-amqp-and-why-is-it-used-in-rabbitmq/
+https://lavinmq.com/resources/amqp/amqp-messages
+https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-types-v1.0-os.html
+https://www.youtube.com/watch?v=ODpeIdUdClc
+https://blogs.vmware.com/tanzu/native-amqp-1-0/
+https://vector.dev/docs/reference/configuration/sources/amqp/
+https://qpid.apache.org/amqp/type-reference.html
+https://asyncapi.com/docs/reference/bindings/amqp
+[API] https://swagger.io/docs/specification/v3_0/authentication/bearer-authentication/
+https://security.stackexchange.com/questions/108662/why-is-bearer-required-before-the-token-in-authorization-header-in-a-http-re
+https://aembit.io/glossary/bearer-token/
+https://blog.postman.com/what-is-a-bearer-token/
+https://stackoverflow.com/questions/22229996/basic-http-and-bearer-token-authentication
+https://docs.xdr.security.cisco.com/Content/Automate/activities-web-service-http-request-authentication.html
+https://oauth.net/2/bearer-tokens/
+https://www.youtube.com/watch?v=_31o9PHRJao
+https://workos.com/blog/understanding-bearer-tokens
+https://docs.venafi.com/Docs/26.1/TopNav/Content/SDK/AuthSDK/t-SDKa-OAuthPassTokenHOW.php
+https://github.com/integralstar/GScan/blob/main/googledb.csv
+https://guilherme-moraiss.github.io/Deep-Dork-Web/
+https://developers.payu.com/europe/docs/payment-flows/auth-and-order/
+https://blog.intelligencex.org/google-dorking-bug-bounty-penetration-testing-osint-guide
+https://www.coursehero.com/file/p7ks8l89/Desktop-Simple-Responsive-intitleControllr-inurlupload-sitedoxbinorg-password/
+https://www.wokb.cz/GHDB/files_containing_juicy_info.htm
+https://gbhackers.com/latest-google-dorks-list/
+https://github.com/PwnAwan/Google-Dorks/blob/main/files_containing_juicy_info.dorks
+https://ec.linkedin.com/in/jqst
+https://passitexams.com/articles/google-dorks-cheat-sheet/
+https://stackoverflow.com/questions/1053424/how-do-i-get-php-errors-to-display
+https://stackify.com/display-php-errors/
+https://www.ibm.com/docs/en/rational-soft-arch/11.0.0?topic=page-display-errors
+https://developer.wordpress.org/advanced-administration/security/hardening/display-errors/
+https://www.inmotionhosting.com/support/website/troubleshoot-php-errors/
+https://help.digioh.com/docs/how-to-display-inline-error-messages-inside-each-field
+https://coddy.tech/docs/php/error-reporting
+https://php.watch/codex/display_errors
+https://smart-interface-design-patterns.com/articles/error-messages-ux/
+https://m1.material.io/patterns/errors.html
+https://sentry.io/answers/how-do-i-get-php-errors-to-display/
+https://moodle.org/mod/forum/discuss.php?d=339531
+https://www.php.net/manual/en/function.error-reporting.php
+https://docs.rackspace.com/docs/php-errors
+https://www.infomaniak.com/en/support/faq/1115/manage-the-display-of-php-warningserrors
+https://intfiction.org/t/inblorb-fatal-error-internal-error-empty-intermediate-pathname/79205
+https://teamtreehouse.com/community/index-file-not-running-fatal-error
+https://support.emcmgmt.com/hc/en-us/articles/21379543353108-Unable-to-Login-through-Unified-Platform-Fatal-Error-What-do-I-do-next
+https://steamcommunity.com/app/1611600/discussions/0/568165608207703140/
+https://forums.unrealengine.com/t/fatal-error-upon-opening-projects/2090702
+https://github.com/orangehrm/orangehrm/issues/1839
+https://forum.playinzoi.com/t/topic/3530
+https://www.youtube.com/watch?v=GZUzmITuCKU
+https://knowledge.broadcom.com/external/article/37311/fatal-error-has-occurred-in-servlet-wen.html
+https://stackoverflow.com/questions/2331582/catch-php-fatal-error
+https://wordpress.stackexchange.com/questions/217737/catchable-fatal-error-in-formatting-php
+https://wordpress.org/support/topic/php-fatal-error-436/
+https://www.cloudaccess.net/fresh/blog/entry/2014/06/13/diagnosing-fixing-php-fatal-errors.html
+https://php-dictionary.readthedocs.io/en/latest/index/fatal-error.html
+https://en.wikipedia.org/wiki/Fatal_exception_error
+https://www.ninegravity.com/how-fix-wordpress-php-fatal-error-easy-steps/
+https://trunc.org/learning/php-fatal-errors
+https://github.com/php/php-src/issues/19081
+[UPLOAD] https://www.sccfd.org/wp-content/uploads/documents/
+https://tricitymhs.org/welcome/
+https://anglischools.edu.au/wp-includes/
+https://www.usac.org/wp-includes/
+https://cavarettasdeli.com/yahoo_site_admin_1675640129/
+https://rumkitbhayangkaramedan.com/public/
+https://www.xbrl.org/wp-includes/
+https://igv.org/web/
+https://www.msm.edu/Test/NewFolder/
+[UPLOAD] https://intantech.com/files/
+[UPLOAD] https://www.valor.us/wp-content/uploads/
+[UPLOAD] https://florencemethodist.org/wp-content/uploads/
+https://spdf.gsfc.nasa.gov/pub/
+https://docs.bartonccc.edu/telephone/
+https://intext.com/en/service/
+https://ibis.org/email/
+https://backlinkbot.ai/blog/inurl-listing-directory-search-operators
+https://www.futuregenapps.com/directory-submission-sites-list
+https://serpmaestro.com/blog/directory-submission-sites/
+https://liberationtek.com/web-development/directory-listing-website/
+https://www.jasminedirectory.com/
+https://www.linkio.com/directory-submission-sites
+https://contemporarymediagrp.com/250-free-business-listing-sites-in-usa/
+https://submitator.com/blog/directory-submission-sites
+https://imember360.com/use-cases/directory-listings/
+[SCRIBD] https://www.scribd.com/document/799850993/Dork-Pentakil-Team
+https://www.wokb.cz/GHDB/sensitive_directories.htm
+https://www.nhi.go.kr/eng/
+[PROTON_DOC] https://www.scribd.com/doc/96941620/Google
+[UPLOAD] https://learningforward.org/wp-content/uploads/
+[DOCS] https://iawn.net/documents/
+https://www.msm.edu/_resources/
+https://www.porterscollinsville.com/wp-includes/Text/
+https://sustainability.psu.edu/wp-includes/assets/
+[WP] https://centralgrocery.com/wp-content/plugins/woocommerce/assets/js/frontend/
+[UPLOAD] https://www.ieee802.org/1/files/public/
+[DOCS] https://ftp.lakewaymud.org/DE/academia/intitle-index-of-parent-directory-computers.pdf
+https://help.mybrightwheel.com/en/articles/8129695-view-your-program-parent-directory
+https://post.davenport.edu/wp-includes/Text/
+[SECRET] http://archive.icann.org/en/tlds/fin1/ROP%20web/ROP%20confidential%20info-Dateien/
+https://azure.microsoft.com/en-us/solutions/confidential-compute
+[UPLOAD] https://wp.sbcounty.gov/dbh/wp-content/uploads/sites/121/2021/05/COM012.pdf
+https://www.exploit-db.com/ghdb/1047
+https://osintteam.blog/30-advanced-google-dork-queries-for-uncovering-hidden-data-and-osint-insights-f397cd97e252
+https://gist.github.com/sundowndev/283efaddbcf896ab405488330d1bbc06
+https://www.freecodecamp.org/news/google-dorking-how-to-find-hidden-information-on-the-web/
+https://www.splunk.com/en_us/blog/learn/google-dorking.html
+https://infosecwriteups.com/12-must-know-google-dorking-commands-in-2026-9c8538c313c9
+https://shadowdragon.io/resources/google-dorks/
+https://medium.com/@rajatpatel08e/%EF%B8%8F-%EF%B8%8Fgoogle-dorking-for-red-teaming-a-practical-guide-from-my-learning-journey-aa16463cd180
+https://timocodes.hashnode.dev/the-importance-of-google-dorks
+https://www.lawinsider.com/dictionary/restricted-url
+https://www.pixiv.help/hc/en-us/articles/900002308986-What-is-URL-restriction
+https://medium.com/mapbox/url-restrictions-for-access-tokens-5f7f7eb90092
+https://www.quora.com/I-accidentally-typed-a-blocked-restricted-website-URL-at-work-however-I-pressed-back-and-closed-the-browser-within-seconds-even-before-the-warning-prompt-appears-am-I-in-trouble
+https://www.timusnetworks.com/url-filtering-in-cybersecurity-how-it-works-and-how-it-differs-from-dns-filtering/
+https://community.fortinet.com/fortiweb-40/technical-tip-how-to-configure-url-access-policy-to-restrict-the-domain-website-access-and-allow-specific-urls-to-public-172768
+https://www.ibm.com/docs/en/cics-ts/6.x?topic=concepts-reserved-excluded-characters
+https://aws.amazon.com/blogs/machine-learning/use-ip-restricted-presigned-urls-to-enhance-security-in-amazon-sagemaker-ground-truth/
+https://docs.paloaltonetworks.com/network-security/security-policy/administration/security-profiles/security-profile-url-filtering
+https://www.tandfonline.com/doi/full/10.1080/17518423.2021.1898486
+https://support.microsoft.com/en-us/word/allow-changes-to-parts-of-a-protected-word-document
+https://help.twilio.com/articles/360045004974-Forbidden-Message-Categories-in-the-US-and-Canada-Short-Code-Toll-Free-and-Long-Code
+https://datamanagement.iu.edu/data-classifications/restricted-data.html
+https://medium.com/@0xF3r4t/bug-bounty-journey-valid-report-part-8-0edfa67082b2
+https://case.edu/utech/help/knowledge-base/policies-and-compliance/restricted-information-kba-87907
+https://support.apple.com/guide/iphone/receive-warnings-about-sensitive-content-iphede874992/ios
+https://docs.imanage.com/cloud/cc-help/en-US/Restricted_and_secured_documents.html
+[SECRET] https://courseunbox.com/blogs/classified-submission-sites
+[SECRET] https://www.vcjewishcenter.org/classified-ads-goods-and-services/
+[SECRET] https://docs.paloaltonetworks.com/advanced-url-filtering/administration/troubleshooting/urls-classified-as-not-resolved
+[SECRET] https://www.classifiedads.com/
+[SECRET] https://digitalmarkz.com/tools/backlinks/100-free-classified-submission-backlinks-sites/
+[SECRET] https://knightcolumbia.org/news/the-office-of-legal-counsel-discloses-classified-list-of-opinions-in-important-step-for-transparency
+[SECRET] https://www.lancasterfarming.com/classifieds/
+[DOCS] https://www.esd.whs.mil/portals/54/Documents/DD/issuances/dodm/520001m_vol2.pdf
+https://www.ecfr.gov/current/title-49/subtitle-A/part-8
+https://www.census.gov/library/publications/1930/dec/occupation-index-class.html
+[SECRET] https://guides.loc.gov/finding-government-documents/declassified-documents
+https://en.wikipedia.org/wiki/Classified_information
+[SECRET] https://www.cia.gov/readingroom/collection/declassified-documents-related-911-attacks
+[SECRET] https://www.brennancenter.org/our-work/research-reports/classified-information-what-you-need-know
+[SECRET] https://research.washington.edu/research/glossary/classified-information/
+[SECRET] https://main.un.org/securitycouncil/en/ombudsperson/classified_information
+[SECRET] https://www.wric.com/news/u-s-world/ap-what-is-classified-information-what-are-secure-communications-heres-a-primer/
+[SECRET] https://libguides.nypl.org/usgovdocs-executive/declassified
+https://guides.libraries.indiana.edu/c.php?g=1345659&p=9926385
+https://www.intelligence.gov/intel-vault
+[ADMIN] https://experienceleague.adobe.com/en/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/report-suite-general/internal-url-filter-admin
+https://github.com/orgs/home-assistant/discussions/5909
+https://mimecastsupport.zendesk.com/hc/en-us/articles/34000589915155-Targeted-Threat-Protection-URL-Protect-Configuring-URL-Protect-Definitions
+https://firefox-source-docs.mozilla.org/toolkit/internal-urls.html
+https://journals.lww.com/jhypertension/abstract/2021/05002/62__resistive_index_of_internal_carotid_artery_and.62.aspx
+https://docs.taegis.secureworks.com/services/incident-response/imr-services-catalog/internal-penetration-test/
+https://benalman.com/projects/jquery-urlinternal-plugin/
+https://www.screamingfrog.co.uk/seo-spider/user-guide/tabs/
+[SECRET] https://www.anna-dsb.com/proprietary-indexes/
+[SECRET] https://www.mayerbrown.com/-/media/files/perspectives-events/events/2019/02/reverseinquiries-workshop-series-benchmark-and-pro/files/view-slides/fileattachment/reverseinquiriesworkshopbenchmarkandproprietaryind.pdf
+[SECRET] https://ninelayer.in/proprietary-search
+[SECRET] https://advancedadvantageplay.com/2024/07/the-desirability-index-of-proprietary-games/
+[DOCS] https://blackhat.com/presentations/bh-usa-04/bh-us-04-long/bh-us-04-long.pdf
+https://finnhub.io/docs/api/institutional-ownership
+https://zvelo.com/zvelodb-url-database/
+https://robinhood.com/us/en/investor-index
+https://www.gov.uk/government/publications/searches-of-the-index-of-proprietors-names
+https://parallel.ai/
+[UPLOAD] https://yalelawjournal.org/files/128StyleSheet_xidapho2.pdf
+https://www.intextconcepts.com/contactintext.html
+https://www.oed.com/dictionary/intext_n
+https://otis.libguides.com/mla_citations/in-text
+https://www.youtube.com/watch?v=7YnnK4D6MFs
+https://internalmedicineiowa.org/2021/05/12/reference-formatting-in-text-citations/
+https://www.intextinterior.com/
+https://apastyle.apa.org/style-grammar-guidelines/citations
+https://guides.lib.uw.edu/hsl/ama/intext
+https://metisintext.com/
+[SECRET] https://csrc.nist.gov/glossary/term/proprietary_information
+[SECRET] https://aerospike.com/blog/proprietary-data-ai/
+[SECRET] https://westinghousenuclear.com/ethics/maintain-confidentiality-protect-proprietary-information-and-intellectual-property/
+[SECRET] https://www.adamsdrafting.com/proprietary/
+[SECRET] https://research.washington.edu/research/glossary/proprietary-information/
+[SECRET] https://www.aps.anl.gov/Users-Information/Legal-Financial/Differences-between-non-proprietary-and-proprietary
+[UPLOAD] https://s202.q4cdn.com/477831904/files/doc_presentations/2026/Feb/25/Blue-Owl-Investor-Presentation-12-31-25vF.pdf
+https://www.law.cornell.edu/uscode/text/12/1851
+https://www.fortress.com/what-we-do/asset-based-finance/intellectual-property
+https://www.opentext.com/
+[UPLOAD] https://www.griid.edu.in/sites/default/files/Google%20Form%20for%20Online.pdf
+https://stackoverflow.com/questions/56822668/get-drive-file-id-from-a-spreadsheetss-published-url-in-google-apps-script
+https://www.youtube.com/watch?v=_cnke4qwY6I
+https://www.youtube.com/watch?v=aoMMDlwEtwM
+https://developers.google.com/workspace/docs
+https://keep.google.com/
+https://www.youtube.com/watch?v=-g_VdKo6mDw
+https://drive.google.com/drive
+https://drive.google.com/drive/quota
+https://workspace.google.com/products/drive/
+https://sites.google.com/site/gdocs2direct/
+https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en_IN
+https://www.youtube.com/shorts/D4ccm_VvTDA
+https://www.makeuseof.com/hidden-google-drive-features-tips/
+https://stackoverflow.com/questions/10311092/displaying-files-e-g-images-stored-in-google-drive-on-a-website
+https://docs.google.com/templates?hl=en_GB
+https://www.youtube.com/watch?v=r2niJJ-TLYE
+https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en_US
+https://ipv4.google.com/intl/en_ca/drive/
+https://www.exploit-db.com/ghdb/4955
+[PROTON_DOC] https://account.proton.me/docs
+https://proton.me/drive/docs
+https://proton.me/
+https://proton.me/blog/docs-proton-drive
+https://proton.me/drive/document-editor
+https://proton.me/drive
+https://proton.me/drive/google-docs-alternative
+https://www.youtube.com/watch?v=CmNLsHcXSJI
+https://proton.me/support/drive-share-docs
+https://proton.me/support/drive-create-edit-docs
+https://proton.me/support/drive-import-export-docs
+https://play.google.com/store/apps/details?id=me.proton.android.drive&hl=en_US
+https://account.proton.me/drive
+https://proton.me/drive/download
+https://proton.me/support/drive
+https://proton.me/blog/proton-updates/proton-drive
+https://account.proton.me/login
+https://proton.me/blog/introducing-easy-switch-drive
+https://www.trustpilot.com/review/proton.me/drive
+https://www.youtube.com/watch?v=r0sA9Duj5q4
+https://european-alternatives.eu/product/proton-docs
+https://protonmail.uservoice.com/forums/932839-proton-drive/suggestions/51475102-improve-proton-documents-features
+https://www.scribd.com/
+https://www.scribd.com/docs
+https://support.scribd.com/hc/en-us/articles/210129366-Global-Privacy-Policy
+https://fromscribd.com/
+https://support.scribd.com/hc/en-us/articles/210129326-Global-Terms-of-Use
+https://play.google.com/store/apps/details?id=com.scribd.app.reader0.docs&hl=en_US
+https://en.wikipedia.org/wiki/Scribd
+https://www.scribdinc.com/
+https://www.fortiguard.com/appcontrol/30707
+https://www.trustpilot.com/review/www.scribd.com
+https://www.thebookdesigner.com/getting-started-with-scribd-com/
+https://apps.apple.com/us/app/scribd-170m-documents/id6448807714
+[PASTE] https://pastebin.com/
+[PASTE] https://pastebin.com/site/login
+[PASTE] https://pastebin.com/doc_api?ref=free-for-dev.com
+[PASTE] https://www.semrush.com/website/pastebin.com/overview/
+[PASTE] https://pastebin.com/raw/iFrWyDs9
+[PASTE] https://pastebin.com/raw/uBxBEN8f
+https://news.ycombinator.com/item?id=14731287
+https://www.exploit-db.com/ghdb/8428
+https://github.com/hrbrmstr/pastebin
+[PASTE] https://pastebin.com/raw/zrrG5EN6
+[PASTE] https://pastebin.com/raw/VyHedisW
+[PASTE] https://pastebin.com/raw/QN1rFY3a
+[PASTE] https://pastebin.com/archive/fsharp
+https://authentic8.com/blog/what-is-pastebin-cyberthreat-intelligence/
+https://www.youtube.com/watch?v=MLkKff4o8zw
+https://www.exploit-db.com/ghdb/7518
+https://github.com/lorien/awesome-pastebins
+[UPLOAD] https://i-intelligence.eu/uploads/public-documents/OSINT_Handbook_2020.pdf
+https://privatebin.info/
+https://defuse.ca/pastebin.htm
+https://insiderthreatmatrix.org/detections/DT039
+https://www.studocu.com/es/document/universidad-de-alicante/master-abogacia/authentic-8-fr-how-pastebin-helps-with-research/106935727
+https://www.quora.com/What-is-Google-dorking-and-what-is-the-defense-against-this-problem
+https://www.fortinet.com/blog/threat-research/malicious-use-of-pastebin
+https://www.toptal.com/developers/hastebin
+https://github.com/kevr/hastebin
+https://docs.cloudron.io/packages/hastebin
+https://hastebin.ianhon.com/cbee
+https://www.linux-magazine.com/index.php/layout/set/print/Online/Blogs/Productivity-Sauce/Hastebin-An-Open-Source-Alternative-to-Pastebin
+https://stackoverflow.com/questions/30526458/intellij-paste-content-of-a-file-to-hastebin-com
+https://christitus.com/hastebin/
+https://gist.github.com/kirk-sayre-work/2e36e6dfa8334106c854b72c34ac07ef
+[WIKILEAKS] https://wikileaks.org/+-Intelligence-+.html
+[WIKILEAKS] https://wikileaks.org/-Leaks-.html
+[WIKILEAKS] https://www.wikileaks.org/wiki/Wikileaks:About
+[WIKILEAKS] https://wikileaks.org/plusd/?q=&qfconcept=--+Not+Assigned+--
+[WIKILEAKS] https://wikileaks.org/clinton-emails/
+[WIKILEAKS] https://wikileaks.org/wiki/United_States
+https://en.wikipedia.org/wiki/WikiLeaks
+https://www.ifla.org/publications/what-is-the-effect-of-wikileaks-for-freedom-of-information/
+http://connect.ala.org/node/124678
+[WIKILEAKS] https://wikileaks.org/tisa/
+https://www.eff.org/wikileaks
+https://www.cablegate.com.au/features.php
+https://ddosecrets.com/article/cablegate
+https://cablewarden.com/collections/kits
+https://www.icotek.com/en-us/products/multi-cable-transit
+https://www.samtec.com/rugged-power/discrete-wire-cable/
+https://ipvm.com/discussions/diagnose-this-gate-access-install-unsecure-cabling
+https://in-situ.com/us/vented-rugged-twist-lock-cable?srsltid=AY6E963EfB0UYl6M5XTOysJksaNYzA6eX5IBq4BmIKPvvN3Gew4A6BWb
+https://shaltzautomation.com/automation/icotek/
+https://www.act-connectivity.com/en-us/products/cables/twisted-pair-patch/cat5e-u-utp/ivory-1m-u-utp-cat5e-patch-cable-sng-ib6501
+https://www.legrand.us/wiremold/integreat?srsltid=AY6E963IeM9l2kEbYTlmhuzabQPjQXqEv1SUMP3ynT0vWnYcVXsI7Ygr
+http://sidedraught.com/cablegate/
+https://connecttech.com/cables/
+https://www.insight.com/en_US/shop/category/cables/store.html?srsltid=AY6E960kYHpnt9k5ZVULJLgFMRVnJnKvQsHLSKUXbM4jMhQNiBf-yZoe
+https://www.infinitecables.com/?srsltid=AY6E960VV3f0Pn_4MefOIqWVaY30HR7pRa1PDOgS1Rqi6giA3BIE_81i
+https://www.automationdirect.com/adc/overview/catalog/wire_-a-_cable_management/cable_entry_systems?srsltid=AY6E960FTHHpm015N4ihqAyIlfTlabddumLECJgwFJLK46rkNY09grIK
+https://intellihot.com/shop/25ft-cascading-communication-cable-gen-i-ii-floor-models/
+https://www.icotek.com/en-us/products/cable-entry-systems-en-45545-3
+https://www.amazon.com/Ingenico-Cable-296111170-CAB350901-Supply/dp/B07DP73W2Z
+https://developers.google.com/workspace/docs/api/reference/rest
+https://webapps.stackexchange.com/questions/44673/how-to-upload-a-file-into-google-docs-given-a-url
+https://www.youtube.com/watch?v=VPXqpFwX5lk&vl=en-US
+https://developers.google.com/workspace/docs/api/concepts/structure
+https://cloud.google.com/document-ai
+https://kinsta.com/blog/google-search-operators/
+[SECRET] https://www.quora.com/Is-Google-Docs-safe-for-confidential-information
+https://workspace.google.com/marketplace/app/docsecrets/933719089841
+https://proton.me/business/blog/is-google-docs-secure
+https://www.youtube.com/watch?v=EE-FtdVPS-8
+https://community.latenode.com/t/how-secure-is-google-docs-for-private-content/35718
+https://dev2.blancolabels.com/the-hidden-layer-how-to-encrypt-google-docs-for-absolute-privacy.html
+https://www.suitebriar.com/blog/google-docs-security-exactly-how-private-are-your-google-docs
+
+
+
+── HARVEST
+── CORPUS 3  Secrets & configuration
+  keyword 'seed phrase'  scope (web-wide)
+  expansion on  ([~]322 corpus terms across 14 packs)
+  engines duckduckgo, bing, yahoo, brave, google, ecosia, qwant, startpage
+
+[lurk] launching harvester (960 queries) (HTTP SERP: duckduckgo,bing,yahoo,brave)…
+
+
+
+https://th.bing.com/
+
+
+https://www.google.co.uk/intl/en/about/products?tab=wh
+https://www.gstatic.com/og/_/ss/k=og.asy.EZAXaiNnlKA.L.W.O/m=ll_tdm,adcgm3,ll_fw/excm=/d=1/ed=1/ct=zgms/rs=AA2YrTus7jqir2JdrqMaVIS596_p0A5SrQ
+https://play.google.com/store/apps/details?id=com.hungerdata.inoutledger&hl=en
+https://play.google.com/store/apps/details?id=com.lynas.invm.invm_android&hl=en
+https://sites.google.com/view/websuite-trexer/home
+https://chromewebstore.google.com/detail/rabby-wallet/acmacodkjbdgmoleebolmdjonilkdbch?linkrate=1&hl=sl
+https://chromewebstore.google.com/detail/rabby-wallet/acmacodkjbdgmoleebolmdjonilkdbch?type=ext&hl=pt-PT&itemlang=kn
+https://sites.google.com/view/rabbywalletextension/
+https://sites.google.com/cryptowallatus.com/rabbywallet-extension/home/
+https://sites.google.com/cryptowallitt.com/coinbase-extension-web3/home
+https://sites.google.com/view/coinbas-extenson-sso/home
+▸ google: challenge/block page (strike 1/3) — pause 4s
+https://sites.google.com/view/websloginledg-us/home
+https://play.google.com/store/apps/details?id=com.intranetapplication&hl=en_GB
+https://play.google.com/store/apps/details?id=com.intranetapplication&amp;hl=en_GB
+https://play.google.com/store/apps/details?id=com.progoma.pero&hl=en_IE
+https://play.google.com/store/apps/details?id=com.app.infivpn&hl=en_IE
+https://play.google.com/store/apps/details?id=com.wyrhub.intvpn&hl=uk
+https://play.google.com/store/apps/details?id=com.intextv.irapp&hl=fa
+https://play.google.com/store/apps/details?id=com.intextv.irapp&hl=it
+https://play.google.com/store/apps/details?id=com.intextv.irapp&hl=es_UY
+https://play.google.com/store/apps/details?id=com.intextv.irapp&hl=ca
+https://play.google.com/store/apps/details?id=com.intextv.irapp&hl=gu
+https://play.google.com/store/apps/details?id=com.inin.taprint&hl=en_GB
+https://play.google.com/store/apps/details?id=com.inin.taprint&amp;hl=en_GB
+▸ google: HTTP 429 (strike 2/3) — pause 6s
+▸ google: HTTP 429 (strike 3/3) — pause 8s
+▸ google: quarantined — use --fragile-engines or other engines
+▸ ecosia: challenge/block page (strike 1/3) — pause 4s
+https://huggingface.co/LAYEK-143/seed-phrases-list
+[WALLET_SIGNAL 50] [WALLET] https://www.kaspersky.com/blog/cryptowallet-free-seed-phrase-scam/52810/ (bip39_tokens_600)
+[WALLET_SIGNAL 50] [WALLET] https://www.scribd.com/document/784631621/1000-seed-phrases4 (bip39_tokens_99)
+[WALLET_SIGNAL 50] [WALLET] https://github.com/weldp/seed_phrase_search (bip39_tokens_415)
+[UPLOAD] https://www.bortzmeyer.org/files/
+https://support.ecosia.org/article/579-search-results-providers
+https://www.scribd.com/document/648678507/All-Wallets
+https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt
+https://www.scribd.com/document/894084792/Wallets-10-1
+https://matchsystems.com/blog/articles/how-hackers-steal-cryptocurrency
+https://www.coinbase.com/en-gb/learn/wallet/what-is-a-seed-phrase
+[WALLET] https://www.binance.com/en/academy/glossary/seed-phrase
+[WALLET_SIGNAL 50] [WALLET] https://finance.yahoo.com/personal-finance/investing/article/what-is-a-seed-phrase-130000934.html (bip39_tokens_109)
+[WALLET_SIGNAL 50] [WALLET] https://trustwallet.com/blog/academy/what-is-a-seed-phrase-and-why-is-it-important (bip39_tokens_501)
+[WALLET_SIGNAL 50] [WALLET] https://www.ellipal.com/blogs/self-custody-explained/seed-phrase-guide?srsltid=AY6E963YlQduWyawszNA6SSch6Fq7ubFulOUxHCoZkq_EqrqgXLp4xky (bip39_tokens_232)
+[WALLET_SIGNAL 50] [WALLET] https://shop.ledger.com/pages/seed-phrase-storage?srsltid=AY6E9620SYE49C0I99B3RB8nQnUHBGWH_LPhx0vHPnHcBTAmcWb-gT2Z (bip39_tokens_458)
+[WALLET_SIGNAL 50] [WALLET] https://nexo.com/blog/what-is-a-seed-phrase (bip39_tokens_328)
+https://cryptouniversity.network/guides/how-to-write-down-and-store-a-seed-phrase-safely
+https://www.youtube.com/watch?v=lOiVGTuh7dE
+▸ ecosia: challenge/block page (strike 2/3) — pause 6s
+https://en.wikipedia.org/wiki/Mnemonic
+[WALLET_SIGNAL 50] [WALLET] https://it-tools.tech/bip39-generator (bip39_tokens_99)
+[WALLET_SIGNAL 50] [WALLET] https://www.madeintext.com/mnemonic-generator/ (bip39_tokens_341)
+[WALLET_SIGNAL 50] [WALLET] https://trustwallet.com/glossary/mnemonic (bip39_tokens_483)
+[WALLET_SIGNAL 50] [WALLET] https://iancoleman.io/bip39/ (bip39_tokens_449)
+[WALLET_SIGNAL 50] [WALLET] https://learnmeabitcoin.com/technical/keys/hd-wallets/mnemonic-seed/ (bip39_tokens_45)
+https://www.xyutil.com/bip39/en/
+[WALLET_SIGNAL 50] [WALLET] https://weilson.medium.com/crypto-mnemonic-phrases-17dd4bcb6411 (bip39_tokens_101)
+https://gist.github.com/DMeechan/9761fea1031c95f71c39ac2b80884bc5
+▸ ecosia: challenge/block page (strike 3/3) — pause 8s
+▸ ecosia: quarantined — use --fragile-engines or other engines
+https://mn.qwant.com/v2
+https://api.qwant.com/v3
+https://about.qwant.com/en/
+https://www.qwantjunior.com/
+https://betterweb.qwant.com/en/
+https://www.welcometothejungle.com/en/companies/qwant
+https://help.qwant.com/
+https://help.qwant.com/hc/requests/new
+https://twitter.com/Qwant_FR
+https://www.tiktok.com/@qwantfr
+https://linkedin.com/company/qwant
+https://discord.com/invite/vjhCHnFMkw
+https://play.google.com/store/apps/details?id=com.qwant.liberty&amp;utm_campaign=w2m&amp;utm_source=qwantcom&amp;utm_medium=badge
+https://itunes.apple.com/us/app/qwant/id924470452
+https://help.qwant.com/hc/en-us/articles/51727570783761
+https://help.qwant.com/hc/en-us/articles/51727575846545
+https://help.qwant.com/hc/en-us/articles/51727621453713
+https://help.qwant.com/hc/en-us/articles/51727621886353
+https://petertodd.org/assets/2016-12-07/wallet-dump.txt
+https://en.wikipedia.org/wiki/Wallet
+https://dictionary.cambridge.org/dictionary/english/wallet
+https://dictionary.cambridge.org/us/dictionary/english/wallet
+https://www.merriam-webster.com/dictionary/wallet
+https://www.walletking.co.uk/
+https://www.charleskeith.co.uk/gb/wallets
+https://www.argos.co.uk/sd/wallet/
+https://www.amazon.co.uk/wallets/s?k=wallets
+https://www.zara.com/uk/en/man-bags-wallets-l586.html
+[WALLET_SIGNAL 50] [WALLET] https://www.seedphrase.codes/ (bip39_tokens_321)
+https://onecompiler.com/javascript/3zu553mb3
+https://codepen.io/rama-rao/full/yGPQQg
+https://twitter.com/startpage
+https://mastodon.social/@StartpageSearch
+https://attic.apache.org/projects/mnemonic.html
+[WALLET_SIGNAL 50] [WALLET] https://secretscan.org/Bitcoin_Mnemonic_Code_BIP39 (bip39_tokens_450)
+[WALLET_SIGNAL 50] [WALLET] https://getcoinplate.com/bip39-seed-phrase-mnemonics-generator-offline-online-tool/?srsltid=AY6E9632LisMzsCMLaALFSffP8Q4q2q0KQfzD36qi-b2ZwfssceTvTOC (bip39_tokens_502)
+[WALLET_SIGNAL 50] [WALLET] https://www.maths.tcd.ie/~allenam/mnemonics/ (bip39_tokens_25)
+[WALLET_SIGNAL 50] [WALLET] https://archive.org/details/mnemonicsnewtheo00kiku (bip39_tokens_377)
+[WALLET_SIGNAL 50] [WALLET] https://www.mnemonicgenerator.com/ (bip39_tokens_156)
+[WALLET] https://8gwifi.org/bip39-mnemonic.jsp
+[WALLET_SIGNAL 50] [WALLET] https://forum.artofmemory.com/t/beaus-index-of-mnemonic-concepts-et-al/119390 (bip39_tokens_472)
+[WALLET_SIGNAL 50] [WALLET] https://wolovim.medium.com/ethereum-201-mnemonics-bb01a9108c38 (bip39_tokens_101)
+https://en.wikipedia.org/wiki/List_of_mnemonics
+[WALLET_SIGNAL 50] [WALLET] https://cryptotag.io/bip39-list/?srsltid=AY6E962G-QM7bpBInODDxOjH0odbJ07q4HYc3kFexAbNlrDCC_8vRd5I (bip39_tokens_422)
+[WALLET_SIGNAL 50] [WALLET] https://medium.com/@nhattandev/mnemonic-seed-phrases-security-in-12-words-1529a99718ab (bip39_tokens_107)
+https://metamask.com/
+https://docs.metamask.io/metamask-connect/evm/guides/best-practices/run-devnet/
+https://docs.metamask.io/metamask-connect/
+https://metamask.com/faqs
+https://snaps.metamask.io/
+https://docs.metamask.io/metamask-connect/evm/reference/json-rpc-api/
+https://docs.fantom.foundation/wallets/metamask
+https://ethereum.stackexchange.com/questions/123632/creating-a-custom-rpc-url-for-metamask-communication
+https://www.youtube.com/watch?v=7XVZ0Tayfxo
+https://sites.google.com/metamaslogi.com/metamask-login/home
+https://metamask.com/en-GB
+https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en-GB
+https://en.wikipedia.org/wiki/MetaMask
+https://docs.metamask.io/quickstart/
+https://consumer.ftc.gov/consumer-alerts/2023/05/those-urgent-emails-metamask-paypal-are-phishing-scams
+https://metamask.com/en-GB/developer/sdk
+https://docs.metamask.io/agent-wallet/reference/commands/
+https://www.youtube.com/watch?v=yL69k1bZFug
+[ADMIN] https://signalfa.st/blog/monitor-indexing-status-without-search-console
+https://verbedge.com/platform.html
+https://verbedge.com/technology.html
+https://1upmedia.com/
+https://developers.ledger.com/docs/ledger-live/discover/explanation/live-apps
+https://ledger-cli.org/
+https://support.ledger.com/article/4404366864657-zd
+https://www.theseoagent.ai/blog/seo-checklist
+[DOCS] https://kaplan.co.uk/docs/default-source/pdfs/study-options-demos/ba3-study-text-chapter-4.pdf
+https://www.ledger.com/blog-ledger-enterprise-new-capabilities-new-language
+https://www.theintentledger.com/
+https://www.coindesk.com/tech/2026/11/17/hackers-planted-crypto-stealing-code-on-178-organizations-sites-including-hsbc-bbc-and-ledger
+https://digits.com/glossary/ledger/
+https://github.com/ledger/ledger
+https://briefcase.so/blog/uks-first-general-ledger-built-for-ai
+https://play.google.com/store/apps/details?id=com.ledger.live&hl=en_GB
+https://trezor.io/trezor-suite?srsltid=AY6E961ES2VKs_qQ1bAtI7mMco0bR3fHtJCGZxE46nrSTJWAfXEeY4By
+https://trezor.io/start?srsltid=AY6E961xtu5ibVyKCjFk1HvnBi8LUTxOOI4_0CbShXH1ErmDe52Usvvp
+https://trezor.io/resellers?srsltid=AY6E963F064PK3onk_gw_SSEnDNwu8l2323TbZ_liCQk8i370V7JVuMW
+https://trezor.io/security?srsltid=AY6E960dlHsFKDLEcr26BGqK7D_COEhd5XboJYvZNn2I1ifr93IShfxr
+https://trezor.io/guides/bonus-tools/trezor-blockbook-explorer?srsltid=AY6E9632_JYELDgtRlyrWSxlTEiaLq4fkvbFe1v8XMf0JjhbwgMPC94i
+https://forum.trezor.io/
+https://data.trezor.io/suite/releases/desktop/latest/
+https://satoshilabs.com/
+https://blog.ethereum.org/2017/09/14/geth-1-7-megara
+https://trezor.io/?srsltid=AY6E963nQyqzwzFZbtKIOwdnBFUkuHdvjOyrOWDfD-Uoc3wWaD3QCr-V
+https://trezor.io/trezor-suite?srsltid=AY6E960iJdWu7yFiCbjUv0o4qSvRlUnyo8vIIse43BihpYSGXLRJ6TUL
+https://trezor.io/store?srsltid=AY6E963WmlxhqgncWyw4Wyef1igd5lX50zbg4WJP-CbfkzVycQxMg1b1
+https://trezor.io/support?srsltid=AY6E963Z3h3fWXOQ1PVbIhnXt0zyOOdRGY48X7PbenbxzfVimzqHE8It
+https://trezor.io/guides/trezor-devices/trezor-fundamentals/trezor-fundamentals?srsltid=AY6E961F4m0ymvI3xbpfNtZj8C69lMQBwdvnKY8VPGme_x9fn9YKt3y3
+https://cointelegraph.com/magazine/trezor-model-t-review
+https://play.google.com/store/apps/details?id=io.trezor.suite&hl=en_GB
+https://uk.trustpilot.com/review/trezor.io
+[WALLET_SIGNAL 50] [WALLET] https://docs.pega.com/bundle/platform/page/platform/security/configure-a-keystore-using-url-reference.html (bip39_tokens_266)
+[WALLET_SIGNAL 50] [WALLET] https://keystore-explorer.org/doc/5.6/keyStoreManagement.html (bip39_tokens_354)
+[WALLET_SIGNAL 50] [WALLET] https://bt.folk.ntnu.no/KEYSTORE/ (bip39_tokens_25)
+[WALLET_SIGNAL 50] [WALLET] https://stackoverflow.com/questions/3997748/how-can-i-create-a-keystore (bip39_tokens_104)
+https://yasarayasawardhana.medium.com/beginners-guide-to-key-stores-and-trust-stores-f7fa6d70ca2e
+https://developer.mastercard.com/mastercard-send-disbursements/documentation/api-basics/
+https://docs.geoserver.org/main/en/user/security/webadmin/passwords/
+https://docs.bitrise.io/en/bitrise-ci/code-signing/android-code-signing/android-code-signing-using-the-android-sign-step
+https://docs.oracle.com/javase/8/docs/technotes/guides/security/spec/security-spec.doc6.html
+https://knowledge.informatica.com/s/article/603033?language=en_US
+[WALLET_SIGNAL 50] [WALLET] https://docs.unity3d.com/6000.1/Documentation/Manual/android-keystore.html (bip39_tokens_392)
+[WALLET_SIGNAL 50] [WALLET] https://docs.pega.com/bundle/platform/page/platform/security/keystores.html (bip39_tokens_267)
+[WALLET_SIGNAL 50] [WALLET] https://bayinmin.medium.com/how-to-check-java-keystore-jks-file-for-private-keys-e2f5f8b0e90f (bip39_tokens_110)
+https://tutorialspedia.com/java-keytool-step-by-step-tutorial-generate-jks-keystore-using-keytool-and-export-certificate-from-keystore/
+[WALLET_SIGNAL 50] [WALLET] https://techdocs.broadcom.com/us/en/ca-mainframe-software/security/ca-compliance-event-manager/6-0/administering/secure-the-web-application-server-with-ssl/set-up-encryption-between-the-browser-and-tomcat/create-a-keystore.html (bip39_tokens_281)
+https://docs.oracle.com/en/java/javase/25/docs/specs/man/keytool.html
+https://stackoverflow.com/questions/20224446/how-to-view-and-edit-cacerts-file
+https://docs.ataccama.com/runtime-server/latest/runtime-configuration/import-certificates-to-java-truststore.html
+https://confluence.atlassian.com/adminjiraserver0904/connecting-to-ssl-services-1188768805.html
+https://www.freekb.net/Article?id=2317
+[DOCS] http://www.doc.ic.ac.uk/~ids/dotdot/misc/research_related/crypto/bitcoin/
+https://fabian-kostadinov.github.io/2021/01/07/how-i-found-and-cashed-in-a-bitcoin-wallet-from-2011/
+https://buckets.grayhatwarfare.com/results/wallet%20dat
+https://download.wpsoftware.net/
+https://www.scribd.com/document/882997875/Wallet-Dat-69k-Btc
+https://zips.z.cash/zip-0400
+https://sosintel.co.uk/cryptocurrency-fraud-tools-a-dark-web-marketplace-analysis/
+https://www.mercurial-scm.org/release/tortoisehg/
+https://github.com/prof7bit/wallet-key-tool/blob/master/src/main/java/prof7bit/bitcoin/wallettool/fileformats/WalletDatHandler.xtend
+https://walletrecovery.info/articles/wallet-dat-file-format-reference/
+https://bitcoin.stackexchange.com/questions/59699/opening-an-old-wallet-dat
+https://bitcointalk.org/index.php?topic=5306855.0
+https://fr.scribd.com/document/581667368/bitcoin-Wallet-dat
+https://privatekeys.pw/wallet-parser
+https://stackoverflow.com/questions/66869197/what-actually-is-wallet-dat-hash-and-how-does-hashcat-actually-brute-force-the-h
+https://discuss.koinly.io/t/importing-wallet-dat-from-old-btc-ltc-doge-core-wallets/25283
+https://download.electrum.org/
+https://download.electrum.org/3.0/
+https://download.electrum.org/3.3.8/
+https://download.electrum.org/4.3.0/
+https://bitcointalk.org/index.php?topic=5574403.0
+https://download.litecoin.org/electrum-3.3.4.1/win/
+https://sources.voidlinux.org/electrum-ecc-0.0.8/
+http://www.slackware.com/~alien/slackbuilds/electrum/
+https://sources.voidlinux.org/electrum-4.8.4/
+https://bitcoinelectrum.com/importing-your-private-keys-into-electrum/
+https://electrum.org/
+https://play.google.com/store/apps/details?id=org.electrum.electrum&hl=en_GB
+https://en.wikipedia.org/wiki/Electrum
+https://www.capterra.co.uk/software/1011538/electrum
+https://www.electrumsoftware.com/
+https://bitcoin.org/en/wallets/desktop/windows/electrum/
+https://www.getapp.co.uk/software/2047550/electrum-1
+https://winstall.app/apps/Electrum.Electrum
+https://electrum-ltc.org/
+https://phantom.com/
+https://urlphantomhive.com/challenges/
+https://docs.phantom.com/phantom-deeplinks/provider-methods/connect
+https://support.phantombuster.com/hc/en-us/articles/10950207410450-How-to-Fix-Invalid-Input-and-Configuration-Errors
+https://live.paloaltonetworks.com/t5/community-blogs/how-ai-hallucinations-create-new-security-risks-for-users/ba-p/1255418
+https://phantomjs.org/quick-start.html
+https://docs.splunk.com/Documentation/Phantom/4.10.7/PlaybookAPI/SessionAPI
+https://www.ipcomics.net/phantom_index/index.html
+http://www.demo-jeu.com/phantom/
+https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/phantoms-tombstones-infrastructure-master
+https://chromewebstore.google.com/detail/phantom/bfnaelmomeimhlpmgjnjophhpkkoljpa?hl=en-GB
+https://incrypted.com/en/phantom-activity/
+https://github.com/phantom/docs
+https://www.moonpay.com/en-gb/learn/cryptocurrency/what-is-phantom-wallet
+https://apitracker.io/a/phantom-app
+https://phantom.com/about
+https://styles.refero.design/style/6144c3ae-fc57-4efe-b6ed-2b5eab2dc108
+https://thedefiant.io/education/blockchains/what-is-phantom
+https://www.scribd.com/document/809685444/active-wallets-1
+http://paper.vulsee.com/Dictionary-Of-Pentesting/BugBounty/Bug-Bounty-Wordlists/google.txt
+https://pastebin.com/6KCFQzT2
+https://solana.com/rpc
+https://explorer.solana.com/
+https://www.alchemy.com/rpc/solana
+https://solana.com/developers/docs/tools/actions
+https://www.ankr.com/blog/all-solana-rpc-urls-and-chain-ids/
+https://www.helius.dev/docs/api-reference/endpoints
+https://solana.com/developers/docs/references/clusters
+https://www.comparenodes.com/library/public-endpoints/solana/
+https://solana.com/developers/cookbook/development/connect-environment
+https://stackoverflow.com/questions/73809764/how-to-get-solana-rpc-url
+https://solana.com/
+https://solscan.io/
+https://www.oklink.com/solana
+https://www.bitget.com/academy/sol-introduction
+https://medium.com/@asmiller1989/solana-transactions-in-depth-1f7f7fe06ac2
+https://www.youtube.com/watch?v=ocHuhOHyJKo
+https://www.bybit.com/en/wiki/article/what-is-a-solana-address-complete-guide/
+https://www.quicknode.com/guides/solana-development/nfts/inscriptions
+https://research.4pillars.io/en/research/solana-mega-report-like-apple-but-unlike-apple-v2
+https://rabby.io/
+https://rabby.io/docs/integrating-rabby-wallet
+https://chromewebstore.google.com/detail/rabby-wallet/acmacodkjbdgmoleebolmdjonilkdbch
+https://walletbeat.eth.limo/rabby/
+https://developer.electroneum.com/electroneum-stack/rabby-wallet
+https://www.quicknode.com/guides/ethereum-development/wallets/how-to-set-a-custom-provider-in-rabby
+https://support.ledger.com/article/How-to-add-a-custom-network-to-Rabby-Wallet
+https://github.com/RabbyHub/Rabby/issues/1795
+https://etherscan.io/address/0xbc10f2e862ed4502144c7d632a3459f49dfcdb5e
+https://play.google.com/store/apps/details?id=com.debank.rabbymobile&hl=en_GB
+https://cryptoslate.com/crypto-wallets/rabby-wallet-review/
+https://www.youtube.com/watch?v=o93k_kg5kO4
+https://browsers.to/extensions/rabby
+https://ethereum.org/wallets/find-wallet/rabby-wallet/
+https://swapspace.co/blog/rabby-wallet-review
+https://www.exodus.co.uk/
+https://github.com/Exodus-Privacy/exodus/blob/v1/doc/api.md
+http://kukis.org/Exodus/
+https://www.imdb.com/title/tt1528100/
+https://github.com/ExodusMovement/exodus-oss
+https://onejailbreak.com/categories/ipa-files/?category=4037&bundle=exodus-movement.exodus
+https://rules.evebox.org/pub/julioliraup/antiphishing/6047890
+http://www.goodnews.org.tw/download/Exodus/
+https://www.wirelesshack.org/how-to-install-exodus-redux-kodi-addon.html
+https://www.biblesociety.org.uk/explore-the-bible/read/eng/GNB/Exod/intro/
+https://en.wikipedia.org/wiki/The_Exodus
+https://www.biblegateway.com/passage/?search=Exodus%201&version=NIV
+https://insightforliving.org.uk/resources/bible/exodus/
+https://www.biblestudytools.com/exodus/
+https://www.youtube.com/watch?v=NSmevXhc6IA
+https://www.thinkingkidsblog.org/moses-and-the-pharaoh-exodus/intext-24-3/
+https://www.britannica.com/event/Exodus-Old-Testament
+https://lifelong-learning.ox.ac.uk/courses/reading-exodus-16-40-o26i106ssr/
+https://www.saet.ac.uk/Christianity/TheExodusMotifintheChristianBible
+https://www.roninchain.com/
+https://www.alchemy.com/rpc/ronin
+https://app.roninchain.com/
+http://ronin.gr/tag/internet
+https://docs.roninchain.com/developers/quickstart/deploy
+https://www.cambridge.org/core/books/fortyseven-ronin/index/86D36FD82864E62D6FB7ACB78DA013A2
+https://www.synology.com/en-global/security/bounty_program
+https://igdore.org/researchers/
+https://www.scribd.com/document/642460592/DJI-Ronin-4D-User-Manual-v1-2-enII-pdf
+https://www.pointwild.com/threat-intelligence/inside-vidar-2026-from-infection-to-memory-execution-via-jpeg-and-txt-payloads/
+https://www.ronin.com/
+https://ronin.cloud/support.html
+https://ronin.solutions/
+https://www.ronin.com/technology
+https://github.com/ronin-rb/ronin
+https://ronin.cloud/research.html
+http://ronin-rb.dev/install/
+https://en.wikipedia.org/wiki/Ronin_(DC_Comics)
+https://developers.ledger.com/docs/ledger-live/discover/integration/wallet-api/introduction
+https://emdgroup.github.io/foundry-dev-tools/configuration.html
+https://github.com/foundry-rs/forge-std/blob/master/foundry.toml
+https://www.getfoundry.sh/config
+https://docs.tenderly.co/contract-verification/foundry
+https://medium.com/@bensedrinedonia/day-12with-foundry-foundry-configs-compiler-settings-and-optimizer-tuning-a5ca641f64b4
+https://docs.openzeppelin.com/upgrades-plugins/foundry/foundry-upgrades
+https://ethereum.stackexchange.com/questions/153534/how-to-configure-multiple-solidity-compiler-versions-in-foundry
+https://docs.base.org/sdks/base-anvil
+https://docs.kaia.io/build/smart-contracts/deployment-and-verification/deploy/foundry/
+https://github.com/foundry-rs/foundry/issues/1034
+https://foundry-book.zksync.io/config/reference/solidity-compiler/
+https://zread.ai/foundry-rs/foundry
+https://www.paradigm.xyz/writing/announcing-foundry-v1-0
+https://gist.github.com/cgcardona/337a2c3d17d47060ceafd5e451e7cfd8
+https://hardhat.org/hardhat-runner/docs/config
+https://hardhat.org/docs/reference/configuration
+https://stackoverflow.com/questions/75816816/errors-in-hardhat-config-ts-configuration-file
+https://www.youtube.com/watch?v=mIh1WorsdXY
+https://www.bnbchain.org/en/blog/using-hardhat-for-binance-smart-chain
+https://medium.com/coin-affairs/hardhat-using-ganache-528fcec26e99
+https://www.ethereum-blockchain-developer.com/courses/ethereum-course-2024/project-erc721-nft-with-remix-truffle-hardhat-and-foundry/deploy-smart-contracts-using-hardhat
+https://docs.hedera.com/evm/tools/hardhat
+https://www.youtube.com/shorts/Wz72opqmfl4
+https://www.youtube.com/shorts/ZkJPB746lyA
+https://stackoverflow.com/questions/71358769/cannot-find-module-hardhat-config-or-its-corresponding-type-declarations
+https://www.alchemy.com/docs/what-is-hardhat
+https://medium.com/@lee.marreros/hardhat-from-zero-to-hero-ignition-tasks-and-scripts-chainlink-price-feed-776c7e85f571
+https://www.youtube.com/shorts/0bu7-cmL1xU
+https://github.com/PaulRBerg/hardhat-template
+[ADMIN] https://docs.infura.io/dashboard/
+https://www.infura.io/
+https://support.metamask.com/develop/account/api-keys/create-new-key/
+https://www.comparenodes.com/library/public-endpoints/ethereum/
+https://web3py.readthedocs.io/en/v6.6.0/web3.eth.account.html
+https://www.stepsecurity.io/blog/malicious-iolitelabs-vscode-extensions-target-solidity-developers-on-windows-macos-and-linux-with-backdoor
+https://www.alchemy.com/pricing
+https://goldrush.dev/compare/
+https://www.dwellir.com/docs/getting-started
+https://medium.com/@ion.stefanache0/python-web3-testlab-using-infura-under-ubuntu-24-04-lts-bd83bd048450
+https://web.intext.com/
+https://www.life-intext.eu/en/
+https://play.google.com/store/apps/details?id=com.sfl.is.metis&hl=en
+https://en.wiktionary.org/wiki/intext
+https://instatext.io/
+https://www.intextai.com/
+https://www.sciencedirect.com/science/article/pii/S2096720926000849
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9695188/
+https://www.refworld.org/en/download/97905
+http://docs.sqlalchemy.org/en/latest/core/engines.html
+https://www.alchemy.com/rpc/base
+https://alchemy.run/fly/tutorial/part-1/
+https://www.alchemy.com/
+https://www.youtube.com/watch?v=7OF3z-LTSok
+https://www.alchemy.com/rpc/monad-testnet
+https://sacred-texts.com/categories/alchemy
+https://docs.polygon.technology/tools/dApp-development/tutorials/access-node
+https://edge12.522393.ir.cdn.ir/Series/Alchemy.of.Souls/
+https://docs.robinhood.com/chain/connecting/
+https://www.alchemysystems.com/technology/alchemy-app/
+https://play.google.com/store/apps/details?id=com.alchemysystems.alchemymobile&hl=en_GB
+https://www.alchemywebsite.com/
+https://digital.sciencehistory.org/focus/alchemy
+https://www.alchemysystems.com/technology/course-customization-authoring/
+https://www.newtonproject.ox.ac.uk/texts/newtons-works/alchemical
+https://www.bbc.co.uk/sounds/play/p003k9bn
+https://www.allardpierson.nl/en/blog/chemical-symbols-characters-used-in-alchemical-texts
+[ADMIN] https://www.quicknode.com/docs/admin-api
+https://www.quicknode.com/
+https://www.quicknode.com/docs/welcome
+https://www.quicknode.com/chains/solana
+https://www.quicknode.com/chains/optimism
+https://www.quicknode.com/docs/ethereum
+https://www.quicknode.com/docs/bitcoin
+https://www.quicknode.com/docs/avalanche
+https://www.quicknode.com/docs/solana
+https://solana-toolbox.com/infrastructure/
+https://www.quicknode.com/guides/ethereum-development/transactions/how-to-access-ethereum-mempool
+https://huggingface.co/blog/three-ws/building-3d-ai-agents-end-to-end
+https://devpost.com/software/provn
+https://medium.com/@elchuo160/create-your-own-on-chain-nfts-on-solana-with-anchor-and-quicknode-a-step-by-step-guide-2024-c108077013e9
+https://www.sciencedirect.com/science/article/pii/S0957417425034669
+https://chainstack.com/solana-durable-nonces-offline-signing-and-replay-protection/
+https://trends.builtwith.com/websitelist/IPFS
+https://finddev.tools/category/artificial-intelligence
+https://dl.acm.org/doi/10.1145/3706598.3714054
+https://coincharge.io/en/lnurl-for-lightning-wallets/
+https://login.blockchain.com/
+https://walletconnect.com/
+https://docs.turnkey.com/features/wallets
+https://atomicwallet.io/index-cooperative-wallet
+https://ssl.ba.net/util/bitcoin/app/
+https://www.dynamic.xyz/docs/javascript/reference/wallets/list-walletconnect-wallets
+https://www.getmonero.org/
+https://apps.apple.com/us/app/atomic-wallet/id1478257827
+https://developer.bitcoin.org/devguide/wallets.html
+https://play.google.com/store/apps/details?id=com.wallet.intent&hl=en
+https://trustwallet.com/injective-wallet
+https://www.amazon.co.uk/index-card-wallet/s?k=index+card+wallet
+https://docs.iotex.io/blockchain/learn-iotex/wallets/
+https://www.stonex.com/en-gb/business/financial-glossary/cold-wallet/
+https://preprint.indexwallets.org/
+https://privatekeys.pw/
+https://atomicwallet.io/injective-wallet
+https://www.etsy.com/uk/market/index_card_wallets
+https://www.youtube.com/watch?v=TRsH92I0v2s
+https://privatekeyfinder.io/private-keys
+https://www.bitnob.dev/docs/playground/hash-crypto/private-key-generator
+https://secretscan.org/scaner
+https://btcpuzzle.info/private-keys/btc
+https://allprivatekeys.com/
+https://keys.lol/
+https://learnmeabitcoin.com/technical/keys/private-key/wif/
+https://github.com/TheZ3ro/bitcoin-privatekey-db
+https://lbc.cryptoguru.org/dio/
+https://ethplorer.io/address/0x924493f3013d814ed58d44fd47ec1e91f11d5d27
+https://bitcoinwiki.org/wiki/AllPrivateKeys
+https://privatekeys.pw/brainwallet/bitcoin/1
+https://eccmath.com/site/privatekeys
+https://g0w6y.medium.com/the-dark-art-of-google-dorking-how-i-uncovered-sensitive-data-in-the-wild-4405e74382f3
+[WALLET_SIGNAL 50] [WALLET] https://bip39.onekey.so/ (bip39_tokens_453)
+[WALLET_SIGNAL 50] [WALLET] https://getcoinplate.com/bip39-seed-phrase-mnemonics-generator-offline-online-tool/?srsltid=AY6E963bjYzBZVQe_tr3pc8F5oNqD6S8tJq8nHUNzxTic24BmLQLArSV (bip39_tokens_502)
+https://btcrecover.readthedocs.io/en/latest/BIP39_descrambling_seedlists/
+[WALLET] https://lwallet.com.ua/wp-content/uploads/2022/05/BIP39_Wordlist.pdf?srsltid=AY6E961-z-BR7fqJD6mcvYDd08JMYekGrY7bodzhSq8Io8JsnAiLI1hx
+[WALLET_SIGNAL 50] [WALLET] https://bip39.net/ (bip39_tokens_449)
+https://bips.dev/39/
+https://www.blockplate.com/pages/bip-39-wordlist?srsltid=AY6E9619IQ05BRQjHHqASm_pJ5O2j0QygB1MVKxJ6ftsHpkV47Wajywd
+[WALLET_SIGNAL 50] [WALLET] https://cryptotag.io/bip39-list/?srsltid=AY6E9627wuxtcCRAX3PIRIWKcNfjrGKKGzL9zbHT3icxsBHjRZURSsx8 (bip39_tokens_422)
+[WALLET] https://rewallet.com/blog/bip39-wordlist/
+https://html5doctor.com/bip39-seed-phrase-generator/
+[WALLET_SIGNAL 85] [WALLET] https://bitbo.io/tools/bip39-word-list/ (bip39_tokens_340+word_run_24)
+[WALLET_SIGNAL 50] [WALLET] https://www.ellipal.com/blogs/self-custody-explained/what-is-bip39?srsltid=AY6E962wqGhuDJKPGdzeP81jPzsvPfUkNFfPbm-UnqzJnpzbWbseOsjS (bip39_tokens_232)
+[WALLET_SIGNAL 50] [WALLET] https://tangem.com/en/glossary/bip39/ (bip39_tokens_445)
+https://trezor.io/learn/advanced/standards-proposals/what-is-bip-39-how-12-and-24-word-wallet-backups-work?srsltid=AY6E962D4eBIxcwB0yVuu8SVCOtn58p67Re-WRRSKTD4Iq0bDaI8jJOJ
+https://bitcoin.org/bip/39/
+[ADMIN] https://admin.sign-in.service.gov.uk/
+https://knowledge.workspace.google.com/admin/getting-started/sign-in-to-your-admin-console
+[ADMIN] https://www.sexualhealthvirtualclinic.co.uk/admin
+https://admin.google.com/
+[ADMIN] https://gurugramuniversity.ac.in/RE/Admin/login.php
+[ADMIN] http://carboncalculator.americanpistachios.org/admin/home.php
+[ADMIN] https://dhhodisha.in/index.php/admin
+[ADMIN] https://uh.edu/find-a-counselor/admin/index.php
+https://www.exploit-db.com/ghdb/7153
+https://singhadurbarpass.gov.np/my-admin/login
+[ADMIN] https://admin.na-1-dev.opentext.com/
+https://gist.github.com/blacknon/de581f32be3fb001fdc15b34d804dd16
+https://www.exploit-db.com/ghdb/4965
+https://github.com/Proviesec/google-dorks/blob/main/google-dorks-for-login.txt
+https://www.scribd.com/document/502321217/NGELMU
+https://www.exploit-db.com/ghdb/4899
+https://tun4hunt.medium.com/turning-google-dorks-into-a-weapon-using-google-dorks-for-pentesters-f1a90347529
+https://pdfcoffee.com/download/dorks-pro-2020-07-01-3-pdf-free.html
+https://ipms.kpdata.gov.pk/
+[ADMIN] https://doc.arcgis.com/en/dashboards/latest/create-and-share/dashboard-urls.htm
+[ADMIN] https://docs.cloudera.com/data-visualization/8/howto-dashboards/topics/viz-get-dashboard-url.html
+[ADMIN] https://webdashboard.com/
+[ADMIN] https://developer.wordpress.org/reference/functions/get_dashboard_url/
+[ADMIN] https://dashboard.url.net.au/
+[ADMIN] https://www.servicenow.com/docs/r/zurich/now-intelligence/performance-analytics/dashboard-url-parameters.html
+[ADMIN] https://forum.checkmk.com/t/dashboard-url-check/57404
+[ADMIN] https://grafana.com/docs/grafana/latest/visualizations/dashboards/build-dashboards/create-dashboard-url-variables/
+[ADMIN] https://community.hubspot.com/t/entire-dashboard-export-or-public-url-sharing/72810
+https://url.da.org/
+[ADMIN] https://elements.envato.com/web-templates/dashboard?srsltid=AY6E962wBK0fH0LaVQIqHtgjyYIMnIpOq5tNDNpDESTO4h3ja4sxuVBH
+[ADMIN] https://dribbble.com/tags/admin-dashboard
+[ADMIN] https://www.tableau.com/dashboard/dashboard-examples
+[ADMIN] https://www.klipfolio.com/dashboards
+[ADMIN] https://www.inetsoft.com/business/solutions/dashboard_web_app/
+[ADMIN] https://experienceleague.adobe.com/en/docs/workfront/using/reporting/dashboards/understand-dashboards/get-started-dashboards
+https://play.google.com/store/apps/details?id=com.inextenso.dashboard&hl=en
+[ADMIN] https://www.qualtrics.com/support/employee-experience/dashboard-viewer-ee/
+https://beta.intextmobile.com/
+https://portal.metis.company/
+https://www.exploit-db.com/ghdb/234
+https://stackoverflow.com/questions/1412538/how-to-tell-if-a-url-is-an-intranet-url
+https://support.intranetconnections.com/hc/en-us/articles/115012216688-Change-Intranet-URL
+https://www.omniaintranet.com/resources/blog/15-great-hr-intranet-examples-to-inspire-your-design/
+https://thehrcompany.ie/multinational-hr-support/human-resources-intranet/
+https://intranet.rspinternal.com/
+https://github.com/LeBezout/intranet-url-shortener
+https://sites.google.com/site/horstwebdesign/google-sites-intranet
+http://iav-portal.com/index.php?nav=intranet&lang=en
+https://www.claromentis.com/blog/how-to-create-a-local-intranet-site-guide-for-beginners
+https://www.claromentis.com/blog/blog/what-is-an-intranet-and-how-does-it-work
+https://www.youtube.com/shorts/U0AzISa0Jsc
+https://www.joinblink.com/intelligence/what-is-an-intranet
+https://www.workvivo.com/pt-br/blog/what-is-an-intranet/
+https://techround.co.uk/guides/what-is-an-intranet-and-does-your-team-actually-need-one/
+https://vialect.com/secure-intranet/
+https://www.netric.com/posts/what-is-an-intranet/
+https://intranet-tr.com/en/insights/intranet-nedir
+https://www.relesys.ai/blog/what-is-an-intranet-its-significance-for-streamlining-internal-communications
+https://powell-software.com/resources/blog/intranet-definition/
+https://www.vpnbook.com/freevpn
+https://internxt.com/vpn
+https://hide.me/en/free-vpn
+https://torguard.net/free-trial/
+https://freevpn.me/accounts/
+https://www.top10vpn.com/best-vpn/free/
+https://vpn.pro/
+https://vpnly.com/download-free-vpn/
+https://vpnproxymaster.com/
+https://build.openvpn.net/downloads/releases/?C=M&O=D
+https://chromewebstore.google.com/detail/internxt-vpn/dpggmcodlahmljkhlmpgpdcffdaoccni
+https://play.google.com/store/apps/details?id=com.ssl.injector&hl=en_GB
+https://help.internxt.com/en/articles/9413957-how-do-i-get-the-internxt-vpn
+https://addons.mozilla.org/en-US/firefox/addon/internxt-vpn/
+https://help.internxt.com/en/articles/10760213-how-do-i-set-up-the-internxt-vpn
+https://itsfoss.com/news/internxt-vpn/
+https://play.google.com/store/apps/details?id=com.wyrhub.intvpn&hl=en_GB
+https://www.tecmint.com/best-vpn-services/
+https://remote.com/jobs/index-c1648les
+https://remote.io/
+https://www.exploit-db.com/ghdb/4555
+https://www.remotenomadjobs.com/
+https://euremotejobs.com/job-region/remote-jobs-worldwide/
+https://weworkremotely.com/100-percent-remote-jobs
+https://remote.co/remote-jobs
+https://docs.google.com/spreadsheets/d/1TLJSlNxCbwRNxy14Toe1PYwbCTY7h0CNHeer9J0VRzE/edit
+https://www.remoteworkready.co/
+https://www.remotelabor.ai/
+https://play.google.com/store/apps/details?id=in.gaffarmart.www.tataskyplushdremote&hl=en_NZ
+https://play.google.com/store/apps/details?id=com.intextv.irapp&hl=en_GB
+https://intex-tv-remote.en.softonic.com/android
+https://play.google.com/store/apps/details?id=com.fasil.intextvremote&hl=en
+https://www.youtube.com/shorts/e_QkDk5Yx1s
+https://anmremotes.com/products/intex-smart-tv-remote-non-voice-anm-remotes?srsltid=AY6E962I2i0nC3ejp0ZG0GnbCcB_5GbzktCh1gF4Bid4QAKqdcsjIeNZ
+https://apps.apple.com/gb/app/universal-smart-remote-for-tv/id1449395090
+https://www.emvco.com/emv-technologies/secure-remote-commerce/
+https://www.screenint.com/all-products/kit-rf-remote-control-with-external-receiver/
+https://androidfixcell.com/products/intex-remote-control-for-led-or-lcd-tv-with-intex-led?srsltid=AY6E960xYJE_MogSj1afiwIW3x0Aahls5yHdFFCXPFzzrAtEsOJpvFQq
+http://www.insecam.org/
+https://www.cameraftp.com/cameraftp/publish/publishedcameras.aspx
+https://openwebcamdb.com/
+https://www.ispyconnect.com/cameras
+https://www.ipcamlive.com/
+https://hacked.camera/map/
+https://webcamera24.com/
+https://www.camsecure.co.uk/Camsecure_Live_Demo_Index.html
+https://www.osinthandbook.com/live-streaming-and-webcams
+https://instax.co.uk/cameras/
+https://eshop.fujifilm-x.com/uk/instax.html?srsltid=AY6E963ptqBbo328cDFbBQhUyp-VGaR__V9aJed_ph0usPMfc13WzY-E
+https://www.argos.co.uk/brands/instax
+https://www.fujifilm.com/uk/en/consumer/instax
+https://www.amazon.co.uk/stores/instax/CAMERAS/page/D8122846-8200-4957-9D45-7C1731E7F247
+https://www.harveynorman.co.uk/collections/instax?srsltid=AY6E962siDZ_L5cEJQTDfOQ6k5QkRKCR-s-y_rCGw8SUKL_edJxLV6TV
+https://instax.co.uk/compare/
+https://uk.pcmag.com/cameras-1/87796/the-best-instant-cameras
+https://www.boots.com/instax-?srsltid=AY6E961VpLPe6fRc0laNe08Ws8RfbQ_PijtT6Ei1eyYv1GluJOz-T2De
+https://www.johnlewis.com/browse/electricals/cameras-camcorders/cameras/instax/_/N-ak0Zq5hy
+[UPLOAD] https://www.onvif.org/specs/srv/media/ONVIF-Media-Service-Spec-v1606a.pdf
+[UPLOAD] https://www.onvif.org/wp-content/uploads/2016/12/ONVIF_WG-APG-Application_Programmers_Guide-1.pdf
+https://www.onvif.org/
+https://www.onvif.org/ver10/device/wsdl/devicemgmt.wsdl
+https://www.leadtools.com/help/sdk/v20/multimedia/filters/onvif-source-url-syntax.html
+https://www.ipcent.com/onvif
+http://me-ol-blog.blogspot.com/2017/07/getting-still-image-urluri-of-ipcam-or.html
+https://camzify.com/supported-cameras/dahua
+https://www.ispyconnect.com/camera/onvif
+https://www.ipcamlive.com/dahua
+https://www.onvif.org/profiles/
+https://en.wikipedia.org/wiki/ONVIF
+https://www.onvif.org/video/what-is-onvif/
+https://www.verkada.com/blog/what-is-onvif/
+https://www.draytek.com/support/knowledge-base/onvif-surveillance-introduction
+https://datavideo.com/ap/article/578/a-comprehensive-guide-to-onvif-in-ip-video-camera
+https://www.smartrtsp.com/guides/what-is-onvif
+https://help.annke.com/hc/en-us/articles/4404389759769-What-is-ONVIF-Protocol-on-Security-Cameras
+https://www.youtube.com/watch?v=n9wIAkJ85NE
+[UPLOAD] https://bibsoc.org.uk/wp-content/uploads/2017/12/printer-index.pdf
+https://www.helloprint.com/en-gb/
+https://www.uniflowonline.com/en/features/secure-printing/
+https://www.tradeprint.co.uk/?srsltid=AY6E962PN-L_EHCQs2ToQvv2dbLggp_OoXgv8D168UataxbbpKrIhzDS
+https://urlprettyprint.com/
+https://www.theconsumablesdepot.com/cat/catindex.asp
+https://learn.microsoft.com/en-us/windows-hardware/drivers/print/printing-to-urls-from-applications
+https://www.oki.com/uk/printing/support/drivers-and-utilities/index.html
+https://www.zebra.com/us/en/support-downloads/printers.html
+https://printershare.net/index.php
+https://instax.co.uk/printers/
+https://www.amazon.co.uk/instax-printer/s?k=instax+printer
+https://www.currys.co.uk/computing/printers-scanners-and-ink/printers/instax/photo-printers
+https://eshop.fujifilm-x.com/uk/instax/printers.html?srsltid=AY6E962ps9YfnqhHRWgx5P5JlNW3zRlvzdnwUu9BleF-G4BatwVY1BN9
+https://www.argos.co.uk/browse/technology/camera-accessories/digital-photo-printers/c:30187/brands:instax/
+https://www.instax.com/printer/
+https://www.amazon.co.uk/stores/instax/page/92E3E92E-D897-458F-A195-34D0FAA4CED4
+https://www.johnlewis.com/browse/electricals/printing/printers/instax/photo/_/N-5nm6Zq5hyZ1z0rkrq
+https://www.fujifilm.com/uk/en/news/Bring_fun_to_life_with_the_new_instax_mini_Link_3_photo_printer
+https://www.ebay.co.uk/shop/printer-instax?_nkw=printer+instax
+https://arvato.com/.well-known/security.txt
+https://en.wikipedia.org/wiki/Well-known_URI
+https://http.dev/well-known-uris
+https://webmasters.stackexchange.com/questions/96427/what-is-the-well-known-directory-and-how-should-i-set-it-up
+https://mnot.net/blog/2026/well_known_uris
+https://www.keycdn.com/support/well-known
+https://docs.zebra.com/us/en/solutions/wcc/pttpro-pfm-ad-afs-integration/prerequisite-information/-about-the-well-known-url-for-adfs.html
+https://www.zscaler.com/blogs/security-research/abuse-hidden-well-known-directory-https-sites
+https://github.com/ms-id-standards/MSIdentityStandardsExplainers/blob/main/PasskeyEndpointsWellKnownUrl/explainer.md
+https://directory.openbanking.org.uk/obieservicedesk/s/article/OIDC-Discovery
+https://www.youtube.com/watch?v=dJlpRlVUIkY
+https://www.citethisforme.com/citation-generator/citation-basics/in-text-citations
+https://nwtc.libguides.com/citations/APA7
+https://guides.lib.monash.edu/harvard/in-text-citation
+https://guides.libraries.psu.edu/apaquickguide/intext
+https://usingsources.fas.harvard.edu/text-citation-examples
+https://uniskills.library.curtin.edu.au/referencing/apa7/in-text
+https://www.scribbr.com/citing-sources/in-text-citation-styles/
+https://owl.purdue.edu/owl/research_and_citation/mla_style/mla_formatting_and_style_guide/mla_in_text_citations_the_basics.html
+https://www.massey.ac.nz/study/study-and-assignment-support-and-guides/academic-writing/referencing/american-psychological-association-referencing-style/apa-in-text-citations/
+[UPLOAD] https://oah.org/site/assets/files/1/
+https://www.contentstack.com/docs/headless-cms/understanding-asset-url
+https://help.usertesting.com/hc/en-us/articles/11880454550685-URL-assets
+https://tdb.to/asset/
+http://armp.mg/assets/
+https://stdnumber.oiu.edu.sd/assets/
+https://lgkco.com/assets/
+https://uradi.me/assets/site/images/
+https://www.ops-host.com/assets/
+https://www.bsk.com/assets/favicons/
+https://www.intex.com/main/
+https://www.propertyinformationassets.co.uk/11-what-are-information-assets/
+https://dictionary.cambridge.org/dictionary/english/information-asset
+https://www.investopedia.com/terms/a/asset.asp
+https://www.wudo.solutions/information-assets/
+https://edu.google.com/coursebuilder/courses/pswg/1.2/assets/notes/Lesson3.5/Lesson3.5IntextandAdvancedSearch_Text_.html
+https://harpercollins.co.uk/blogs/glossary/what-are-assets
+https://www.assetbank.co.uk/blog/what-are-digital-assets
+https://www.freshworks.com/it-asset-management/it-assets/
+https://www.ibm.com/docs/en/datapower-gateway/10.6.0?topic=wspc-backend-url
+https://stackoverflow.com/questions/58931027/how-to-check-is-it-a-backend-url
+https://encore.dev/templates/url-shortener
+https://mise.jdx.dev/dev-tools/backends/http.html
+https://medium.com/@dinesharney/what-happens-when-you-hit-enter-8e0a9de7bb0f
+https://docs.oracle.com/en-us/iaas/Content/APIGateway/Tasks/apigatewayusinghttpbackend.htm
+https://www.youtube.com/watch?v=1oTuMPIwHmk
+https://github.com/topics/link-shortener-backend
+https://learn.microsoft.com/en-us/answers/questions/1696783/how-to-use-backend-and-string-to-give-me-base-url
+https://medium.com/@sneha.agrawal1402/what-is-a-backend-a-simple-introduction-for-beginners-2a699ea9947d
+https://www.mindstudio.ai/blog/what-is-a-backend-explained
+https://dev.to/edriso/the-backend-developer-fundamentals-guide-3j55
+https://www.boot.dev/blog/backend/top-backend-technologies
+https://www.geeksforgeeks.org/blogs/backend-technologies/
+https://www.youtube.com/watch?v=Qqgn7mULV60
+https://thestory.is/en/process/development-phase/backend/
+https://www.sciencedirect.com/topics/computer-science/backend-service
+https://learntocodewith.me/posts/backend-development/
+https://beta-uk.org/
+https://betatesting.com/
+https://beta-uk.org/safety/
+https://hashcat.net/beta/
+http://nvse.silverlock.org/beta/archive/
+https://files.gpg4win.org/Beta/
+https://pilot.ascon.ru/beta/
+https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/follow-url-standards/
+https://www.ato.gov.au/about-ato/using-our-website/ai-smart-search-public-beta-terms-and-conditions
+[DOCS] https://cran.r-project.org/web/packages/iNEXT.beta3D/vignettes/Introduction.pdf
+https://beta.metisintext.com/
+https://en.wikipedia.org/wiki/Beta
+https://www.youtube.com/watch?v=tdHznCufTzw
+https://intextwriter.com/privacy.html
+https://www.intexbeta.com.ua/
+https://wumbo.net/symbols/beta/
+https://eprints.whiterose.ac.uk/id/document/2471578
+https://www.mathworks.com/help/matlab/ref/betainc.html
+[ADMIN] https://www.xwiki.org/xwiki/bin/view/documentation/extensions/admin/confluence/reference-handling/
+https://www.atlassian.com/software/confluence
+https://support.atlassian.com/confluence/kb/confluence-url-list/
+https://support.atlassian.com/confluence/kb/how-to-find-your-site-url-to-set-up-the-confluence-data-center-and-server-mobile-app/
+https://giftshop.confluence.com/
+https://www.atlassian.com/software/confluence/download-archives
+https://answers.seibert.group/t/confluence-urls-pretty-human-readable-vs-tiny-link-confluence-url-linked-in-jira/533
+https://confluence.atlassian.com/spaces/CONF90/pages/1425052105/Links
+https://www.youtube.com/watch?v=DkPlW7t8JKs
+https://support.atlassian.com/confluence/kb/the-differences-between-various-url-formats-for-a-confluence-page/
+https://community.atlassian.com/forums/discussion/1118710/how-do-i-create-in-text-definitions-in-confluence
+https://support.atlassian.com/confluence-cloud/docs/insert-the-info-tip-note-and-warning-macros/
+https://support.atlassian.com/confluence-cloud/docs/insert-elements-into-a-page/
+https://www.youtube.com/watch?v=5HMu_zAf07I
+https://confluence.atlassian.com/doc/confluence-wiki-markup-251003035.html
+https://stackoverflow.com/questions/13104501/how-to-format-an-inline-code-in-confluence
+https://www.youtube.com/watch?v=_jPrYsc4NVk
+https://www.atlassian.com/software/confluence/resources/guides/confluence-essentials/formatting-editing
+https://yamuno.com/blogs/confluence-inline-code-and-code-blocks
+https://sploitus.com/exploit?id=C3673443-6BC8-5F0F-B239-399409A89166
+[WALLET_SIGNAL 55] [WALLET] https://3rditeration.github.io/mnemonic-recovery/src/index.html (bip39_tokens_317+word_run_12+tutorial_noise)
+[WALLET_SIGNAL 50] [WALLET] https://hub.bsvblockchain.org/wiki/addresses-and-wallets/bitcoin-address/seed-phrase (bip39_tokens_296)
+[WALLET_SIGNAL 50] [WALLET] https://cryptotag.io/bip39-list/?srsltid=AY6E960vtE7pBHKpQj18OVXYzO2hwufviUkWvJKNqbf5M0Ww7AkSsEgL (bip39_tokens_422)
+[WALLET_SIGNAL 50] [WALLET] https://forum.zcashcommunity.com/t/wallet-seed-phrases/46570 (bip39_tokens_401)
+https://cryptosteel.com/
+https://crypto.com/en/crypto/learn/what-is-a-seed-phrase-in-crypto-and-how-do-you-store-it-securely
+[WALLET_SIGNAL 50] [WALLET] https://www.quora.com/How-can-you-safely-right-down-your-seed-phrase-in-a-way-that-no-one-could-ever-access-it-including-the-government (bip39_tokens_128)
+https://banxa.com/learn/security-and-self-custody/how-to-back-up-seed-phrase
+[WALLET_SIGNAL 65] [WALLET] https://cryptoimpuestos.es/en/blog/seed-phrase/ (mnemonic_kv+bip39_tokens_440+tutorial_noise)
+https://www.youtube.com/watch?v=oJTJBKFieKY
+[WALLET_SIGNAL 50] [WALLET] https://www.researchgate.net/publication/380473827_Secure_Storage_of_Crypto_Wallet_Seed_Phrase_Using_ECC_and_Splitting_Technique (bip39_tokens_224)
+[WALLET_SIGNAL 50] [WALLET] https://github.com/Arien10/seed-phrase-scanner (bip39_tokens_415)
+[WALLET_SIGNAL 50] [WALLET] https://www.pinterest.com/pin/12-wallets-seed-phrase-with-balance--582653270577472474/ (bip39_tokens_215)
+[DOCS] https://wireilla.com/papers/ijcis/V10N4/10420ijcis02.pdf
+https://learn.backpack.exchange/articles/what-is-a-secret-recovery-phrase
+https://www.aipay.im/llms-full.txt
+https://withoutkyc.to/knowledge-base/wallets/seed-phrases-explained/
+https://crypto.com/uk/crypto/learn/what-is-a-seed-phrase-in-crypto-and-how-do-you-store-it-securely
+[WALLET_SIGNAL 50] [WALLET] https://nexo.com/blog/what-is-a-seed-phrase-in-crypto (bip39_tokens_328)
+https://blog.sei.io/defi/wallets/what-is-a-seed-phrase-and-how-does-it-work/
+https://world.org/learncenter/digital-crypto-assets/what-is-a-seed-phrase
+[WALLET_SIGNAL 65] [WALLET] https://bitso.com/glossary/seed-phrase/ (mnemonic_kv+bip39_tokens_295+tutorial_noise)
+https://thehackernews.com/2026/07/okobot-malware-framework-injects-seed.html
+https://www.dataclinic.co.uk/recover-lost-incorrect-seed-words/
+https://www.bleepingcomputer.com/news/security/new-okobot-framework-deploys-20-payloads-to-steal-data-crypto/
+https://docs.near.org/data-infrastructure/indexers
+https://coin.space/how-to-recover-your-seed-phrase-a-step-by-step-guide/
+[DOCS] https://www.aryaka.com/docs/reports/crpx0-ransomware-operations-report.pdf
+https://github.com/crenoxhq/crenox
+https://ransom-isac.org/blog/crpx0-clickfix-ransomware-analysis/
+https://leftasexercise.com/category/python/
+https://sourceforge.net/projects/seedcrackerx.mirror/
+https://socradar.io/blog/keyhunter-operation-harvard-alumni-stanford-llm-key-data/
+https://hermes-agent.nousresearch.com/marketplace/holographic
+https://sassyconsultingllc.com/
+https://www.namecoin.org/news/
+https://www.unchained.com/blog/seed-phrase-backup-methods-recording-paper-metal
+[WALLET] https://miningrace.com/blog/seed-phrases-explained/
+[WALLET_SIGNAL 50] [WALLET] https://www.moonpay.com/learn/cryptocurrency/embedded-wallets-end-of-seed-phrases (bip39_tokens_341)
+[WALLET_SIGNAL 50] [WALLET] https://trustwallet.com/blog/academy/the-lifecycle-of-a-seed-phrase-in-trust-wallet-why-it-is-your-most-valuable-asset-and-how-to-protect-it (bip39_tokens_501)
+[WALLET_SIGNAL 50] [WALLET] https://tangem.com/en/glossary/seed-phrase/ (bip39_tokens_445)
+https://www.binance.com/en/square/post/22766859828449
+https://www.unchained.com/blog/what-is-a-bitcoin-seed-phrase
+https://coldcard.com/learn/seed-phrases/how-to-store-seed-phrase
+https://zelcore.io/academy/basics/seed-phrases-explained
+[WALLET_SIGNAL 50] [WALLET] https://store.dcentwallet.com/blogs/post/seed-phrase-single-point-of-failure?srsltid=AY6E962bEsNnIy7RqWqr1PprmHZN0fNmpqztDBSpJ9vC0BvxNKp4l0L- (bip39_tokens_232)
+https://www.theblock.co/learn/security/what-is-a-seed-phrase-and-how-does-it-work-280187
+[WALLET_SIGNAL 50] [WALLET] https://medium.com/@secrettimecapsule/how-do-i-back-up-my-mnemonic-seed-phrase-recovery-phrase-or-seed-a7e39bf3d508 (bip39_tokens_113)
+https://cruciblelabs.com/support/how-to-back-up-your-recovery-phrase
+https://www.youtube.com/watch?v=NU8aM1AMq0U
+https://paybis.com/blog/lost-seed-phrase/
+https://dashnote.io/guides/seed-phrase-storage
+https://blink.sv/blog/what-is-a-seed-phrase-and-why-it-matters
+https://www.youtube.com/watch?v=zHMs19qsmi4
+https://docs.unisat.io/products/unisat-wallet/unisat-wallet-recovery-and-key-concepts
+https://bitcointalk.org/index.php?topic=5324304.0
+[DOCS] https://ashows.com.br/assets/documents/DOCUMENTO-ASHOW.docx
+[WALLET_SIGNAL 50] [WALLET] https://leastauthority.com/wp-content/uploads/2025/10/Least-Authority-ConsenSys-AG-MetaMask-Extension-Seed-Phrase-Implementation-Final-Audit-Report.pdf (bip39_tokens_19)
+[UPLOAD] https://www.esma.europa.eu/sites/default/files/2026-01/Factsheet_on_crypto_fraud_and_scams_LI_EN.pdf
+[UPLOAD] https://nagel-draxler.de/wp-content/uploads/2022/09/Worklist_KevinAbosch_GND2022.pdf
+[UPLOAD] https://www.cftc.gov/sites/default/files/2022-09/DigitalAssetRisks.pdf
+[DOCS] https://atomicwallet.io/assets/AtomicWalletOnePager.pdf
+[DOCS] http://freespiritnow.com/crypto/Seed%20Phrase%2024%20words%20instructions%20v1.pdf
+https://ucalgary.scholaris.ca/server/api/core/bitstreams/bce756b5-b62f-45be-b7c9-48ee62a061db/content
+https://sauvikdas.com/papers/63/serve
+https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5358892&mirid=1
+https://www.unknowngravity.com/en/glosario/frase-semilla-seed-phrase
+[WALLET_SIGNAL 50] [WALLET] https://getcoinplate.com/bip39-seed-phrase-mnemonics-generator-offline-online-tool/?srsltid=AY6E961-7_lNEkYbD_pofCQiYLCPWeZkkHJS8kTu-Ub_ZnMG5dfhjsOw (bip39_tokens_502)
+https://baltex.io/blog/ecosystem/what-is-a-seed-phrase-and-how-does-it-work
+https://bitcoinmagazine.com/guides/the-infosec-basics-how-to-keep-your-bitcoin-seed-phrase-secure
+[WALLET_SIGNAL 50] [WALLET] https://getcoinplate.com/bip39-seed-phrase-mnemonics-generator-offline-online-tool/?srsltid=AY6E9606CLcHtcm_UGqqQm31XH5Me1R8etXukxi5uUEB_PzdQEiKMkmK (bip39_tokens_502)
+[WALLET_SIGNAL 50] [WALLET] https://gleec.com/academy/what-is-a-seed-phrase/ (bip39_tokens_143)
+[WALLET_SIGNAL 50] [WALLET] https://trustwallet.com/glossary/seed-phrase (bip39_tokens_496)
+https://coinbureau.com/education/how-to-secure-seed-phrases
+[WALLET_SIGNAL 50] [WALLET] https://ethereum.stackexchange.com/questions/128428/how-to-get-the-private-key-from-seed-phrase-and-account-number-generated-by-coin (bip39_tokens_122)
+[WALLET_SIGNAL 50] [WALLET] https://docs.bitski.com/wallet-as-a-service/wallet-creation-apis/seed-phrases (bip39_tokens_443)
+https://coinstats.app/blog/crypto-wallet-api/
+https://developer.wordpress.org/plugins/javascript/ajax/
+https://bitcoiner.guide/seed/
+[WALLET_SIGNAL 50] [WALLET] https://blog.lukaszolejnik.com/wave-of-seed-phrase-theft-via-malicious-firefox-browser-extensions/ (bip39_tokens_399)
+[WALLET_SIGNAL 50] [WALLET] https://getcoinplate.com/bip39-seed-phrase-mnemonics-generator-offline-online-tool/?srsltid=AY6E961rzT9jwh4l2ecHR-C839YsZ0WBZAoSTnw8GbbnuroI8Nx5IHaw (bip39_tokens_502)
+https://crypto.com/uk/university/seed-phrases-for-crypto-wallets
+https://docs.coin98.com/products/coin98-super-wallet/mobile/wallet-management/how-to-use-seed-phrase-recovery-tool-1
+https://wordpress.org/plugins/hippius-media-offloader/
+https://zengo.com/the-wallet-seed-saviors/
+https://help.blockonomics.co/support/solutions/articles/33000293514-how-to-find-your-wallets-seed-recovery-phrase
+https://docs.minima.global/docs/user-guides/node-recovery/import-seed-phrase
+https://shapeshift.zendesk.com/hc/en-us/articles/4414360601229-Import-Your-Seed-Phrase-From-The-Mobile-App-To-Web
+https://coin.space/how-to-import-a-crypto-wallet-with-a-seed-phrase/
+https://woocommerce.com/document/coinbase-commerce/
+https://coinsutra.com/coinbase-commerce-woocommerce/
+https://es-ec.wordpress.org/plugins/cryptpe-payments/
+https://passimpay.io/en/news/how-to-accept-crypto-payments-on-your-wordpress-website
+https://wootoshi.com/blog/accept-bitcoin-woocommerce.html
+https://arxiv.org/html/2602.21826v1
+https://apps.apple.com/uy/app/blink-bitcoin-wallet/id1531383905
+https://www.ig.com/uk/learn/crypto/what-is-a-seed-phrase-260810
+https://moneyonchain.com/seed-phrase/
+https://rampnetwork.com/blog/what-is-a-seed-phrase
+[WALLET_SIGNAL 50] [WALLET] https://www.ellipal.com/en-gb/blogs/self-custody-explained/seed-phrase-guide?srsltid=AY6E9606RyI76LgkSiSaopnl9EI87_qrqsN7c6Z_1ykLYVBiP0PydjQl (bip39_tokens_232)
+https://mirrors.sau.edu.cn/crates.io-index/so/la/
+https://open-research-europe.ec.europa.eu/articles/3-117
+https://varist.com/blogs-news/trojanized-npp-installer-delivers-silent-browser-cred-stealer
+https://securelist.com/okobot-framework-targets-cryptocurrency-wallets/120660/
+https://tirith.sh/docs/detection-rules/
+https://github.com/teycir/timeseal
+https://wp.voyager.cx/
+https://axiorank.com/features/content-inspection
+https://hacktricks.wiki/en/mobile-pentesting/android-app-pentesting/accessibility-services-abuse.html
+https://ru.scribd.com/document/722450193/Cloud-Backup-19f4d95b14020a97-Encrypted
+https://privacy.microsoft.com/
+https://bridge.lon1.admarketplace.net/ct?version=1.0.0&amp;encp=x9IwxQkY7ncqxnwqgCfa1C8X4ClY4p2kfQfZ4Z8aftINI94vIpkZ1pqYfCDXfQ2afZ8kfpDdfCbnxmXVj%3D_dJCkX7RedHReTiF2z4CbYfBIWjF7Qx%3DfzftaY7RedHn4dxr3VJCkwfQDr2ODY4C8YxmERJFEUjtDY4C8Y7C4e7C8dfQ7Q4ZlkHQ8r1FHrHZx_1%3D8Z7C8dfQ8wfqfwfQDYfR7wxGEwxr3KJ%3DcOIFWwfQDYfODZ2BDY4C8YImzVImXwGrjwHwzNJGbwfQDYfODY2YDY4C8YIGNWIG7vJFEUjczmHG7vHF_kGm_NJFDwfQDYfODZ2BDY4C8YDdeH1CLmfczlEDd4FBDY4C8Y7C7p7C8dfQ7ws9ewxnwuIF_kGm_NJFDwfQDYfODZ2BDY4C8YDr3NxR3WHFjw7C8dfQeeI9fwfQDYftDY4C7t7C8dfQeeJ%3DjV7C8dfQe8fODY4C8Wj%3DAwfQDYfp8Yx9LwfQDYfODY2YDY4C8Yx%3DcYj%3D_wxwzvItDY4C8Y7C4e4plW4Q2wfQDr3tIWjF7vIpkXfQDa7R7wxGEkHZkX4Zqm1pHZfZlrfp8_7n3wxr3dxnWzi93kx9fwfklwfqHwfqIrjrxUHFXvIGNWxnEZxY_QJmkwfqIvj%3DEu7C7%3DfCbW4CbXfpxXfZDZfCb_1B_%2Fj%3DdT7C4%3Dxr7Q7C4lHF3uHG7oIG3WJ%3DcQIBDY4ncnIwzZi%3DzYjczoIGqwfk3KfnlaJnz_4ODY4ncnIwzWJ%3DckInzYJBDZ393YjFDwfQIvxm3T7C4lsBDY4R4YHYDZ3%3DcqJFcYimEkx%3DXNHmDwfQINInIKxmNVxR3KimE_7C4lGZ7N1%3D_VsCHwfQINInIKx%3DXNj%3DIVxnkwfk3kxREw7C8miG4qJtDZ39qwfQINJ%3D7QitDZ397uir2wfQINJ%3D7QxtDZ3%3DcqJFlY1Cld1pbwfQIYj%3DcKxrEOGmwqfBDZ3tDY4l4fBD45Gkwl7C8k7C8mJFINI%3Dwq7C4lHF3u7ncqjn4WHZkW5QbdfpbnHF3mHmcux%3DwqgCfdfCqnHF3mHr7vIpkX4ZxZfYINI9IvIpkX4pxm7ncqjncvIpkXfZqY4OINI9IOxnwqgClW1pDnHF3miFzvIpkY4pla7ncqjReYiF2z2FXv3GNWxnEZxYd92Od2CllufCbW4CbXfpxXfZDZfCb_1BInIFEqiF2zfBInIFEqj%3DwqgClnInEwI%3DEOxpkW5QbnInEwI9ekiF2zfWyy&amp;slot-number=0&amp;custom-data=%7B%22segment%22:%22c714b279f7c798b3%22,%22request_label%22:%22google_web_amp%22,%22experiment_variant_name%22:%22SPX9860_DUMMY%22,%22experiment_name%22:%22Startpage%20Ads%20%2B%20Algo%20H2%20to%2022px%22,%22partner_id%22:41064%7D
+https://bridge.lon1.admarketplace.net/ct?version=1.0.0&amp;encp=x9IwxQkY7ncqxnwqgCfa1C8X4ClY4p2kfQfZ4Z8aftINI94vIpkZ1pqYfCDXfQ2afZ8kfpDdfClnxmXVj%3D_dJCkY7RedHReTiF2z4CbYfBIWjF7Qx%3DfzftaY7RedHn4dxr3VJCkwfQDr2ODY4C8YxmERJFEUjtDY4C8Y7C4e7C8dfQ7Q4ZlkHQ8r1FHrHZx_1%3D8Z7C8dfQ8wfqfwfQDYfR7wxGEwxr3KJ%3DcOIFWwfQDYfODZ2BDY4C8YImzVImXwGrjwHwzNJGbwfQDYfODY2YDY4C8YIGNWIG7vJFEUjczmHG7vHF_kGm_NJFDwfQDYfODZ2BDY4C8YDdeH1CLmfczlEDd4FBDY4C8Y7C7p7C8dfQ7ws9ewxnwuIF_kGm_NJFDwfQDYfODZ2BDY4C8YDr3NxR3WHFjw7C8dfQeeI9fwfQDYftDY4C7t7C8dfQeeJ%3DjV7C8dfQe8fODY4C8Wj%3DAwfQDYfp8Yx9LwfQDYfODY2YDY4C8Yx%3DcYj%3D_wxwzvItDY4C8Y7C4e4plW4Q2wfQDr3tIWjF7vIpkXfQDa7R7wxGEkHZkX4Zqm1pHZfZlrfpfW7n3wxr3dxnWzi93kx9fwfklwfqHwfqIrjrxUHFXvIGNWxnEZxY_QJmkwfqIvj%3DEu7C7%3DfCbW4CbXfp8k4QbY4plYfO_%2Fj%3DdT7C4%3Dxr7Q7C4lHF3uHG7oIG3WJ%3DcQIBDY4ncnIwzZi%3DzYjczoIGqwfk3KfnlaJnz_4ODY4ncnIwzWJ%3DckInzYJBDZ393YjFDwfQIvxm3T7C4lsBDY4R4YHYDZ3%3DcqJFcYimEkx%3DXNHmDwfQINInIKxmNVxR3KimE_7C4lGZ7N1%3D_VsCHwfQINInIKx%3DXNj%3DIVxnkwfk3kxREw7C8miG4qJtDZ39qwfQINJ%3D7QitDZ397uir2wfQINJ%3D7QxtDZ3%3DcqJFlY1Cld1pbwfQIYj%3DcKxrEOGmwqfBDZ3tDY4l4fBD45Gkwl7C8k7C8mJFINI%3Dwq7C4lHF3u7ncqjn4WHZkW5QbdfpbnHF3mHmcux%3DwqgCfdfCqnHF3mHr7vIpkX4ZxZfYINI9IvIpkX4pxm7ncqjncvIpkXfZqY4OINI9IOxnwqgClW1pDnHF3miFzvIpkY4pla7ncqjReYiF2z2FXv3GNWxnEZxYd92Od2CllufCbW4CbXfp8k4QbY4plYfOInIFEqiF2zfBInIFEqj%3DwqgClnInEwI%3DEOxpkW5QbnInEwI9ekiF2zfWyy&amp;slot-number=1&amp;custom-data=%7B%22segment%22:%22c714b279f7c798b3%22,%22request_label%22:%22google_web_amp%22,%22experiment_variant_name%22:%22SPX9860_DUMMY%22,%22experiment_name%22:%22Startpage%20Ads%20%2B%20Algo%20H2%20to%2022px%22,%22partner_id%22:41064%7D
+https://bridge.lon1.admarketplace.net/ct?version=1.0.0&amp;encp=x9IwxQkY7ncqxnwqgCfa1C8X4ClY4p2kfQfZ4Z8aftINI94vIpkZ1pqYfCDXfQ2afZ8kfpDdfC8nxmXVj%3D_dJCkZ7RedHReTiF2z4CbYfBIWjF7Qx%3DfzftaY7RedHn4dxr3VJCkwfQDr2ODY4C8YxmERJFEUjtDY4C8Y7C4e7C8dfQ7Q4ZlkHQ8r1FHrHZx_1%3D8Z7C8dfQ8wfqfwfQDYfR7wxGEwxr3KJ%3DcOIFWwfQDYfODZ2BDY4C8YImzVImXwGrjwHwzNJGbwfQDYfODY2YDY4C8YIGNWIG7vJFEUjczmHG7vHF_kGm_NJFDwfQDYfODZ2BDY4C8YDdeH1CLmfczlEDd4FBDY4C8Y7C7p7C8dfQ7ws9ewxnwuIF_kGm_NJFDwfQDYfODZ2BDY4C8YDr3NxR3WHFjw7C8dfQeeI9fwfQDYftDY4C7t7C8dfQeeJ%3DjV7C8dfQe8fODY4C8Wj%3DAwfQDYfp8Yx9LwfQDYfODY2YDY4C8Yx%3DcYj%3D_wxwzvItDY4C8Y7C4e4plW4Q2wfQDr3tIWjF7vIpkXfQDa7R7wxGEkHZkX4Zqm1pHZfZlrfpfW7n3wxr3dxnWzi93kx9fwfklwfqHwfqIrjrxUHFXvIGNWxnEZxY_QJmkwfqIvj%3DEu7C7%3DfCbW4CbW1pxd4pLW4ZbY4B_%2Fj%3DdT7C4%3Dxr7Q7C4lHF3uHG7oIG3WJ%3DcQIBDY4ncnIwzZi%3DzYjczoIGqwfk3KfnlaJnz_4ODY4ncnIwzWJ%3DckInzYJBDZ393YjFDwfQIvxm3T7C4lsBDY4R4YHYDZ3%3DcqJFcYimEkx%3DXNHmDwfQINInIKxmNVxR3KimE_7C4lGZ7N1%3D_VsCHwfQINInIKx%3DXNj%3DIVxnkwfk3kxREw7C8miG4qJtDZ39qwfQINJ%3D7QitDZ397uir2wfQINJ%3D7QxtDZ3%3DcqJFlY1Cld1pbwfQIYj%3DcKxrEOGmwqfBDZ3tDY4l4fBD45Gkwl7C8k7C8mJFINI%3Dwq7C4lHF3u7ncqjn4WHZkW5QbdfpbnHF3mHmcux%3DwqgCfdfCqnHF3mHr7vIpkX4ZxZfYINI9IvIpkX4pxm7ncqjncvIpkXfZqY4OINI9IOxnwqgClW1pDnHF3miFzvIpkY4pla7ncqjReYiF2z2FXv3GNWxnEZxYd92Od2CllufCbW4CbW1pxd4pLW4ZbY4BInIFEqiF2zfBInIFEqj%3DwqgClnInEwI%3DEOxpkW5QbnInEwI9ekiF2zfWyy&amp;slot-number=2&amp;custom-data=%7B%22segment%22:%22c714b279f7c798b3%22,%22request_label%22:%22google_web_amp%22,%22experiment_variant_name%22:%22SPX9860_DUMMY%22,%22experiment_name%22:%22Startpage%20Ads%20%2B%20Algo%20H2%20to%2022px%22,%22partner_id%22:41064%7D
+https://bridge.lon1.admarketplace.net/ct?version=1.0.0&amp;encp=x9IwxQkY7ncqxnwqgCfa1C8X4ClY4p2kfQfZ4Z8aftINI94vIpkZ1pqYfCDXfQ2afZ8kfpDdfCfnxmXVj%3D_dJCkk7RedHReTiF2z4CbYfBIWjF7Qx%3DfzftaY7RedHn4dxr3VJCkwfQDr2ODY4C8YxmERJFEUjtDY4C8Y7C4e7C8dfQ7Q4ZlkHQ8r1FHrHZx_1%3D8Z7C8dfQ8wfqfwfQDYfR7wxGEwxr3KJ%3DcOIFWwfQDYfODZ2BDY4C8YImzVImXwGrjwHwzNJGbwfQDYfODY2YDY4C8YIGNWIG7vJFEUjczmHG7vHF_kGm_NJFDwfQDYfODZ2BDY4C8YDdeH1CLmfczlEDd4FBDY4C8Y7C7p7C8dfQ7ws9ewxnwuIF_kGm_NJFDwfQDYfODZ2BDY4C8YDr3NxR3WHFjw7C8dfQeeI9fwfQDYftDY4C7t7C8dfQeeJ%3DjV7C8dfQe8fODY4C8Wj%3DAwfQDYfp8Yx9LwfQDYfODY2YDY4C8Yx%3DcYj%3D_wxwzvItDY4C8Y7C4e4plW4Q2wfQDr3tIWjF7vIpkXfQDa7R7wxGEkHZkX4Zqm1pHZfZlrfpfW7n3wxr3dxnWzi93kx9fwfklwfqHwfqIrjrxUHFXvIGNWxnEZxY_QJmkwfqIvj%3DEu7C7%3DfCbW4CbXfp2YfZ2r4pHZfY_%2Fj%3DdT7C4%3Dxr7Q7C4lHF3uHG7oIG3WJ%3DcQIBDY4ncnIwzZi%3DzYjczoIGqwfk3KfnlaJnz_4ODY4ncnIwzWJ%3DckInzYJBDZ393YjFDwfQIvxm3T7C4lsBDY4R4YHYDZ3%3DcqJFcYimEkx%3DXNHmDwfQINInIKxmNVxR3KimE_7C4lGZ7N1%3D_VsCHwfQINInIKx%3DXNj%3DIVxnkwfk3kxREw7C8miG4qJtDZ39qwfQINJ%3D7QitDZ397uir2wfQINJ%3D7QxtDZ3%3DcqJFlY1Cld1pbwfQIYj%3DcKxrEOGmwqfBDZ3tDY4l4fBD45Gkwl7C8k7C8mJFINI%3Dwq7C4lHF3u7ncqjn4WHZkW5QbdfpbnHF3mHmcux%3DwqgCfdfCqnHF3mHr7vIpkX4ZxZfYINI9IvIpkX4pxm7ncqjncvIpkXfZqY4OINI9IOxnwqgClW1pDnHF3miFzvIpkY4pla7ncqjReYiF2z2FXv3GNWxnEZxYd92Od2CllufCbW4CbXfp2YfZ2r4pHZfYInIFEqiF2zfBInIFEqj%3DwqgClnInEwI%3DEOxpkW5QbnInEwI9ekiF2zfWyy&amp;slot-number=3&amp;custom-data=%7B%22segment%22:%22c714b279f7c798b3%22,%22request_label%22:%22google_web_amp%22,%22experiment_variant_name%22:%22SPX9860_DUMMY%22,%22experiment_name%22:%22Startpage%20Ads%20%2B%20Algo%20H2%20to%2022px%22,%22partner_id%22:41064%7D
+https://www.seedaddress.com/en/posts/recovering-your-seed-phrase-with-seedaddress
+https://security.stackexchange.com/questions/tagged/windows?tab=Newest
+https://devpost.com/software/neftify
+https://github.com/ALADAS-org/Cryptocalc
+https://vpsforlife.com/client/knowledgebase/38/Compliance-and-Industry-Specific-Hosting
+https://wpsecscan.com/features/
+https://lamediasanfermin.com/la-media-san-fermin-reunira-a-mas-1-800-corredores-el-proximo-21-de-junio-en-pamplona/
+https://pikabu.ru/@CryptoDeepTech
+[DOCS] https://raw.githubusercontent.com/GMCyberFoundry/Metaverse/main/Book/metaverseBTC.pdf
+https://www.dgsi.pt/jtrp.nsf/56a6e7121657f91e80257cda00381fdf/d937944f47b0aed380258c450056140d?OpenDocument
+https://www.delhipoetryslam.com/blogs/magazine/khuli-tijoris-jab-we-met-and-a-history-of-gendered-violence
+https://www4.dshield.org/dailypodcast.xml
+https://github.com/xianyu110/findaiforme/blob/master/TOOLS.md
+https://xeonetruck.vn/san-pham/may-xuc-lat-kep-go-aolite-930/
+https://www.tuslances.com/Jauleros/art/10521/La-hora-de-cazar-la-perdiz-roja-con-reclamo/
+https://emailcustomerservice.mee.nu/
+[WALLET_SIGNAL 50] [WALLET] https://github.com/topics/seed-phrases-generate (bip39_tokens_404)
+[WALLET_SIGNAL 50] [WALLET] https://github.com/topics/seed-phrase-encryption (bip39_tokens_404)
+[WALLET_SIGNAL 50] [WALLET] https://github.com/SherriMaxwell438/Seed-Phrase-Generator (bip39_tokens_415)
+https://github.com/jaracil/easySeed
+https://github.com/topics/recovery-phrase
+http://www.parazyd.org/git/electrum/commit/097ac144d976eb46dff809e1809783dc78ab6d8b.html
+https://developers.stellar.org/docs/tools/cli/stellar-cli
+[WALLET_SIGNAL 50] [WALLET] https://www.kucoin.com/news/flash/anthropic-s-claude-leak-exposes-crypto-seed-phrases-via-google-indexing (bip39_tokens_369)
+https://finance.biggo.com/news/d6ea7ffa-d7f1-46e7-a800-3601e7bb6537
+https://decrypt.co/374412/anthropic-share-button-quietly-publishing-claude-chats-google
+https://tech.yahoo.com/cybersecurity/articles/coinbase-security-warning-commerce-page-085614850.html
+https://aruon.ai/privacy
+https://phishunt.io/suspicious/trezor/
+https://ransom-isac.org/blog/macos-clickfix-amos-campaign/
+https://github.com/OogaBoogaX/entropylab
+[WALLET_SIGNAL 50] [WALLET] https://medium.com/thecapital/cryptocurrency-911-how-does-12-word-seed-phrase-work-9d892de9732 (bip39_tokens_113)
+https://sliyd.com/sitemap
+https://thecrypto.app/sitemap.xml
+[DOCS] https://www.utwente.nl/en/ces/sal/exams/Blockchain-and-Distributed-Ledger-Technology-test/1-Bitcoin/bitcoinbook-ch05-wallets.pdf
+https://github.com/Ayms/bitcoin-wallets/blob/master/tests/log_my_super_wallet.txt
+https://exagg.app/en/guides/what-is-a-mnemonic-phrase/
+[WALLET_SIGNAL 50] [WALLET] https://medium.com/mycrypto/the-journey-from-mnemonic-phrase-to-address-6c5e86e11e14 (bip39_tokens_110)
+[DOCS] https://dera.ioe.ac.uk/id/eprint/4831/1/c4b989c553cc6dd6f2b6fab92f6cb310.pdf
+https://www.exploit-db.com/ghdb/4997
+https://www.youtube.com/watch?v=ttbCbkVxWcQ
+https://eips.ethereum.org/assets/eip-3450/wordlist.txt
+https://bazel.build/reference/command-line-reference
+https://neovim.io/doc/user/options/
+https://defuse.ca/html-sanitize.htm
+
+── HARVEST
+── CORPUS 4  Databases & directory leaks
+  keyword 'confidential'  scope (keyword hunt)
+  expansion on  ([~]322 corpus terms across 14 packs)
+  engines duckduckgo, bing, yahoo, brave, google, ecosia, qwant, startpage
+
+[lurk] launching harvester (600 queries) (HTTP SERP: duckduckgo,bing,yahoo,brave)…
+
+https://th.bing.com/
+▸ google: HTTP 429 (strike 1/3) — pause 4s
+https://www.gstatic.com/og/_/ss/k=og.asy.EZAXaiNnlKA.L.W.O/m=ll_tdm,adcgm3,ll_fw/excm=/d=1/ed=1/ct=zgms/rs=AA2YrTus7jqir2JdrqMaVIS596_p0A5SrQ
+▸ google: challenge/block page (strike 2/3) — pause 6s
+▸ google: challenge/block page (strike 3/3) — pause 8s
+▸ google: quarantined — use --fragile-engines or other engines
+▸ ecosia: challenge/block page (strike 1/3) — pause 4s
+https://gist.github.com/sundowndev/283efaddbcf896ab405488330d1bbc06
+https://support.ecosia.org/article/579-search-results-providers
+https://www.freecodecamp.org/news/google-dorking-how-to-find-hidden-information-on-the-web/
+https://infosecwriteups.com/12-must-know-google-dorking-commands-in-2026-9c8538c313c9
+https://www.splunk.com/en_us/blog/learn/google-dorking.html
+https://osintteam.blog/30-advanced-google-dork-queries-for-uncovering-hidden-data-and-osint-insights-f397cd97e252
+https://www.trickster.dev/post/simple-ways-to-find-exposed-sensitive-information/
+https://www.scribd.com/document/889919482/Task-1-Cybersecurity
+https://shadowdragon.io/resources/google-dorks/
+https://medium.com/@rajatpatel08e/%EF%B8%8F-%EF%B8%8Fgoogle-dorking-for-red-teaming-a-practical-guide-from-my-learning-journey-aa16463cd180
+▸ ecosia: challenge/block page (strike 2/3) — pause 6s
+[SECRET] https://file.lacounty.gov/SDSInter/dmh/1197401_AppropriateUseofEmailforTransmitingProctectedHealthInfoandorConfidentialData.pdf
+[SECRET] https://www.in.gov/ifa/files/ETC_Confidential_Contents_IndexSP.pdf
+[SECRET] https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/vietnam-powmia-documents/reference-numbers/doc_1501.pdf
+[UPLOAD] https://ethics.house.gov/wp-content/uploads/2018/12/OCE-Report-and-Findings_5.pdf
+[DOCS] https://www.cia.gov/readingroom/docs/CIA-RDP78-03921A000300210001-1.pdf
+[DOCS] https://wiki.rschooltoday.com/filedownload.ashx/scholarship/596/782/aN1C35/Google%20Dork%20List.pdf
+[DOCS] https://www.govinfo.gov/content/pkg/USCODE-2020-title5/pdf/USCODE-2020-title5-partI-chap5-subchapII-sec552a.pdf
+[DOCS] https://repository.root-me.org/Exploitation%20-%20Web/FR%20-%20commandes%20google.pdf
+[DOCS] https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/CS_296_Speciale_A_gbr.pdf
+https://whm.hris.mohs.gov.sl/default.aspx/virtual-library/google-dork-list/mL630E603006
+▸ ecosia: challenge/block page (strike 3/3) — pause 8s
+▸ ecosia: quarantined — use --fragile-engines or other engines
+https://mn.qwant.com/v2
+https://api.qwant.com/v3
+https://about.qwant.com/en/
+https://www.qwantjunior.com/
+https://betterweb.qwant.com/en/
+https://www.welcometothejungle.com/en/companies/qwant
+https://help.qwant.com/
+https://help.qwant.com/hc/requests/new
+https://twitter.com/Qwant_FR
+https://www.tiktok.com/@qwantfr
+https://linkedin.com/company/qwant
+https://discord.com/invite/vjhCHnFMkw
+https://play.google.com/store/apps/details?id=com.qwant.liberty&amp;utm_campaign=w2m&amp;utm_source=qwantcom&amp;utm_medium=badge
+https://itunes.apple.com/us/app/qwant/id924470452
+https://help.qwant.com/hc/en-us/articles/51727570783761
+https://help.qwant.com/hc/en-us/articles/51727575846545
+https://help.qwant.com/hc/en-us/articles/51727621453713
+https://help.qwant.com/hc/en-us/articles/51727621886353
+[SECRET] http://archive.icann.org/en/tlds/fin1/ROP%20web/ROP%20confidential%20info-Dateien/
+[SECRET] https://benjaminstrick.com/confidential-data-on-google
+https://azure.microsoft.com/en-us/solutions/confidential-compute
+[UPLOAD] https://wp.sbcounty.gov/dbh/wp-content/uploads/sites/121/2021/05/COM012.pdf
+https://gist.github.com/az7rb/7d07d5624854bc8cfdfcd76894c1373d
+https://www.exploit-db.com/ghdb/1047
+[SECRET] https://www.merriam-webster.com/dictionary/confidential
+[SECRET] https://dictionary.cambridge.org/us/dictionary/english/confidential
+[SECRET] https://www.indeed.com/cmp/Confidential-Company-a09e7362/reviews
+[SECRET] https://dictionary.archivists.org/entry/confidential.html
+[SECRET] https://www.vocabulary.com/dictionary/confidential
+[SECRET] https://confidentialcomputing.io/
+[SECRET] https://www.law.cornell.edu/wex/confidential_communication
+[SECRET] https://www.careergroupcompanies.com/industries/confidential-staffing
+https://www.youtube.com/watch?v=fIOWeXidInk
+[DOCS] https://cdn.prod.website-files.com/6754a64fdf191fb4050b97e3/686a7103b7f9806673819560_jugidelasugujuwafuwalode.pdf
+[DOCS] https://servicios-ea.iicca.edu.bo/BR/studocu/intext-krab-decrypttxt-intitle-index-of.pdf
+https://whm.hris.mohs.gov.sl/index.jsp/Resources/GOOGLE-DORK-LIST/mL630E603006
+[UPLOAD] https://www.opentext.com/media/documentation/non-production-licensing-guide-documentation-en.pdf
+[DOCS] https://www.cia.gov/readingroom/docs/CIA-RDP86-00674R000200040019-7.pdf
+https://help.imeetcentral.com/hc/en-us/articles/204961155-Internal-use-only-feature
+https://www.lawinsider.com/clause/internal-use-only
+https://www.alvarezandmarsal.com/insights/final-internal-use-software-regulations
+https://redpathcpas.com/blog/new-gaap-standard-for-internal-use-software/
+https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/software/software/chapter3a/3a_1_int_use_soft_chap.html
+https://www.ey.com/en_us/technical/accountinglink/to-the-point-fasb-modernizes-guidance-on-accounting-for-internal-use-software
+https://trickest.com/glossary/google-dorking
+[UPLOAD] https://www.wavy.com/wp-content/uploads/sites/3/2024/05/State-of-the-Port-Presentation.pdf
+[UPLOAD] https://localmedia.org/wp-content/uploads/2020/08/LMA-presentation-on-Sophi-Automation-Paywalls.pdf
+https://fynk.com/en/clauses/not-for-distribution/
+https://www.lawinsider.com/clause/not-for-distribution
+https://afterpattern.com/clauses/not-for-distribution
+https://www.archives.gov/cui/registry/limited-dissemination
+https://samm.dsca.mil/chapter/chapter-3
+https://www.yahoo.com/news/released-2007-nsa-document-shows-cyber-spies-trained-193014240.html
+https://www.lawinsider.com/clause/no-unauthorized-distribution
+[ADMIN] https://help.seoutils.app/guide/google-search-console/internal-links
+https://sitebulb.com/hints/security/internal-http-urls/
+https://stackoverflow.com/questions/67342478/prevent-direct-access-to-internal-urls
+https://think.resoneo.com/google-internal-urls/
+https://docs.conterra.de/en/securitymanager-enterprise/latest/reference/config/internal-urls.html
+https://forums.opensuse.org/t/what-url-do-you-use-to-access-your-websites-internally/9117
+https://www.todesktop.com/builder/docs/application/defining-internal-urls
+https://docs.appmysite.com/frequently-asked-questions/integration-and-extensions/internal-url-handling
+[DOCS] https://webfiles.thecse.com/EW250627.pdf?UZzp6Z1PpzTWlL_YiP0Hc2XJVwF8VRQN
+https://www.lawinsider.com/clause/no-distribution
+https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links
+https://www.youtube.com/watch?v=FC18-uJBmQk
+https://medium.com/serpapi/googles-advanced-search-operators-intext-allintext-vs-inurl-allinurl-9982f3d57f3
+https://connectioncloudsupport.zendesk.com/hc/en-us/articles/4406782347929-21-Google-Search-Operators
+https://aofirs.org/blog/google-search-operators/?srsltid=AY6E960R5-iIvE6npyjrhgr0eIHTGpqxnLt1f6l6rYM3LiTJOhKTITOJ
+https://www.wbdprivacy.com/do-not-sell-or-share-request/
+https://www.quora.com/Why-did-Google-disable-the-inurl-operator
+https://infinireach.io/docs/how-to/do-not-disturb
+https://developers.google.com/search/docs/essentials/spam-policies
+https://superuser.com/questions/850422/how-to-exclude-search-results-that-match-a-url-instead-of-the-content-of-the-url
+[UPLOAD] https://www.law.berkeley.edu/archive/files/Moffat.doc
+[DOCS] https://developer.nvidia.com/downloads/drive/docs/nvidia-drive-agx-orin-platform-for-developers.pdf
+https://dictionary.reverso.net/english-definition/do+not+distribute
+https://www.locklizard.com/document-security-blog/do-not-copy-or-distribute/
+https://support.iamresponding.com/hc/en-us/articles/22864906964116-IaR-Do-Not-Disturb
+[SECRET] https://www.lawinsider.com/dictionary/highly-confidential-data
+[SECRET] https://it.cornell.edu/data-discovery/what-high-risk-confidential-data
+[SECRET] https://www.lawinsider.com/dictionary/highly-confidential-information-source-code
+https://infosecmonkey.com/google-dorking-a-practitioners-guide-to-advanced-search-reconnaissance/
+https://security.incsub.com/controls
+[SECRET] https://www.acc.com/resource-library/privilege-and-confidentiality-disclaimer
+[SECRET] https://jazz.security/dlp-explained/dlp-basics/what-does-privileged-and-confidential-mean/
+[SECRET] https://www.najit.org/confidential-vs-privileged
+https://www.insuranceboard.org/email-disclaimer/
+https://www.sullivanlaw.com/viewpoints/a-refresher-on-legal-privileges-for-client-communications
+https://legal.utexas.edu/attorney-client-privilege
+https://www.behlaw.com/ac-privilege
+https://ogc.emory.edu/policies/advisories/privilege.html
+https://cloud.ucdavis.edu/datatype/attorneyclient-privileged-information
+[SECRET] https://www.upcounsel.com/privileged-and-confidential
+[SECRET] https://www.hsfkramer.com/insights/reports/handy-client-guide-to-privilege/confidentiality
+https://www.fmglaw.com/emailfineprint/
+https://wikileaks.org/sony/docs/bonus/1/Password/
+https://github.com/m3n0sd0n4ld/uDork/blob/master/dorks/passwords.txt
+http://ftp.cerias.purdue.edu/pub/doc/passwords/
+https://nicku.org/ossi/lab/http-passwords/
+https://www.wokb.cz/GHDB/files_containing_passwords.htm
+[UPLOAD] https://openlmis.org/wp-content/uploads/2018/04/UAT_SampleScripts.xlsx
+[DOCS] https://sautest.core.edu/IT/slideshare/intext-password.pdf
+[DOCS] https://wiki.rschooltoday.com/default.aspx/virtual-library/596/209/aN11HV/IntextPassword.pdf
+https://www.exploit-db.com/ghdb/5747
+https://colab.research.google.com/drive/1ZcWBZwDYdwI4Cd6j_YJQfqtytTQz53KT
+https://gist.github.com/124d71d3132d479b8ba55ea7755dc0d5
+https://developer.mozilla.org/en-US/docs/Web/API/URL/password
+https://portswigger.net/kb/issues/00400400_password-returned-in-url-query-string
+https://www.exploit-db.com/ghdb/7259
+https://devforum.zoom.us/t/decoding-the-web-url-pwd-for-the-web-sdk/43978
+https://www.w3.org/TR/change-password-url/
+http://www.xbrl.org/PWD/
+https://url.spec.whatwg.org/
+https://www.scribd.com/document/820944925/dorks-2
+https://tun4hunt.medium.com/turning-google-dorks-into-a-weapon-using-google-dorks-for-pentesters-f1a90347529
+[UPLOAD] https://www.ocwr.gov/wp-content/uploads/ip-location-block/secrets/
+[DOCS] https://www.habitstrong.com/RFJZ/358749/intitle-index-of-secrets.pdf
+https://web.media.mit.edu/~groh/secret/
+https://stackoverflow.com/questions/4833314/are-secret-urls-truly-secure
+https://yaleunion.org/secret/?C=M;O=D
+https://reference.sanity.io/_sanity/preview-url-secret/
+https://github.com/Gexos/Dangerous-Google
+https://kantor.comminfo.rutgers.edu/SECRET/12pages/
+https://www.exploit-db.com/ghdb/8331
+[SECRET] https://www.intel.gov/assets/documents/702-documents/declassified/24th-Joint-Assessment-of-FISA-702-Compliance.pdf
+https://www.exploratorium.edu/explore/secret-language
+https://csrc.nist.gov/glossary/term/authentication_secret
+https://play.google.com/store/apps/details?id=com.secreta.hiddentext&hl=en_US
+https://www.vaadata.com/en/blog/how-to-detect-secrets-tools-and-techniques/
+https://www.youtube.com/watch?v=EE-FtdVPS-8
+https://arxiv.org/abs/2310.17884
+https://text-message.blogs.archives.gov/2011/06/14/after-200-years-a-glimpse-into-the-art-of-secret-writing/
+https://www.nationalmuseum.af.mil/visit/museum-exhibits/fact-sheets/display/article/196193/war-of-secrets-cryptology-in-wwii/
+[DB] https://www.elastic.co/docs/deploy-manage/api-keys/elasticsearch-api-keys
+https://stackoverflow.com/questions/5517281/place-api-key-in-headers-or-url
+https://www.infobip.com/docs/developer-resources/authentication-and-access/api-authentication
+https://www.exploit-db.com/ghdb/5712
+https://www.algolia.com/doc/guides/security/api-keys
+http://www.pathtechdesign.com/SynergyHTML/apiKey/
+https://platform.openai.com/account/api-keys
+https://api.data.gov/docs/developer-manual/
+https://github.com/settings/tokens
+https://blog.stoplight.io/api-keys-best-practices-to-authenticate-apis
+https://gist.github.com/win3zz/0a1c70589fcbea64dba4588b93095855
+https://www.exploit-db.com/ghdb/6749
+https://publicapis.dev/
+https://developers.mobile-text-alerts.com/getting-started/get-an-api-key
+https://aembit.io/glossary/api-key/
+https://help.textrequest.com/api-key
+https://support.socrata.com/hc/en-us/articles/360015776014-API-Keys
+https://docs.cloud.google.com/docs/authentication/api-keys
+https://www.youtube.com/watch?v=xoriGNUNF7E&vl=en
+https://medium.com/@ameghayiratt/top-25-google-dorks-for-osint-ethical-hacking-updated-2025-da2b1035e5f4
+https://oauth.net/2/access-tokens/
+https://www.token.security/glossary/access-token
+https://developer.incode.com/general-reference/get-an-access-token/
+https://auth0.com/blog/id-token-access-token-what-is-the-difference/
+https://learn.microsoft.com/en-us/windows/win32/secauthz/access-tokens
+https://www.pomerium.com/learn/access-token
+https://docs.secureauth.com/iam/access-token--concept--purpose--way-it-works
+https://attack.mitre.org/techniques/T1550/001/
+https://curity.medium.com/the-different-token-types-and-formats-explained-19dd8b947b2e
+https://stackoverflow.com/questions/75418591/create-and-authenticate-access-tokens
+https://www.oclc.org/developer/api/keys/oauth/refresh-token.en.html
+https://oauth.net/2/refresh-tokens/
+https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
+https://curity.io/resources/learn/refresh-tokens/
+https://developer.atlassian.com/cloud/oauth/getting-started/refresh-tokens/
+https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens
+https://docs.pingidentity.com/pingam/8.1/am-oauth2/oauth2-refresh-tokens.html
+https://docs.secureauth.com/iam/refresh-token--concept--purpose--way-it-works
+https://pragmaticwebsecurity.com/articles/oauthoidc/refresh-token-protection-implications.html
+https://curity.io/resources/learn/oauth-refresh/
+https://docs.cloud.google.com/docs/authentication/token-types
+https://developers.hellosign.com/docs/guides/o-auth/token-refresh
+https://stytch.com/blog/what-are-refresh-tokens/
+https://developer.box.com/guides/authentication/tokens/refresh
+https://www.oauth.com/oauth2-servers/client-registration/client-id-secret/
+https://discuss.google.dev/t/how-to-properly-use-client-id-secret-for-browser-applications/14715
+https://learn.microsoft.com/en-us/entra/msidweb/authentication/client-secrets
+https://stackoverflow.com/questions/28379781/what-is-the-use-of-client-id-and-client-secret-in-2-legged-authentication-in-oau
+https://docs.secureauth.com/iam/oauth-client-secret-authentication
+https://community.auth0.com/t/what-is-the-purpose-of-a-client-secret/82313
+https://github.com/Kong/insomnia/issues/2274
+https://docs.oracle.com/en/industries/hospitality/integration-platform/ohipu/t_issuing_the_client_secret_ocim.htm
+https://learn.microsoft.com/en-us/answers/questions/2113050/what-is-a-client-secret
+https://stackoverflow.com/questions/34593038/understanding-client-id-and-client-secret
+https://ghosteye.ai/glossary/client-secret/
+https://devforum.okta.com/t/single-page-app-where-to-find-the-client-secret/13617
+https://www.akia.com/
+https://www.akia.com/agents/knowledge-base
+https://sys.akia.ai/
+https://www.akia.com/security
+https://www.akia.com/platform/keyless-entry
+https://apis.io/providers/akia/
+https://chromewebstore.google.com/detail/akia-everywhere/effolblenknnemcbajhhmcjodhdoolgj?hl=en
+https://www.akia.com/platform/tasks
+https://www.akia.com/powered-by-akia
+https://www.akia.com/agents/voice
+https://www.akia.com/agents/guest-messaging
+https://roomkeypms.com/interfaces-integrations/akia/
+https://play.google.com/store/apps/details?id=com.akia.ps&hl=en_US
+https://support.innroad.com/support/solutions/articles/153000146067-akia-integration
+https://hoteltechreport.com/guest-experience/guest-messaging-platforms/akia
+https://saltosystems.com/en-us/technology-partners/akia/
+[CONFIG] https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html
+[CONFIG] https://docs.aws.amazon.com/IAM/latest/UserGuide/id-credentials-access-keys-update.html
+https://aws.amazon.com/blogs/security/wheres-my-secret-access-key/
+https://stackoverflow.com/questions/21440709/how-can-i-get-aws-access-key-id-for-amazon
+https://www.youtube.com/watch?v=cRRaJfmLnEE
+https://docs.aws.amazon.com/IAM/latest/UserGuide/security-creds.html
+https://awsteele.com/blog/2020/09/26/aws-access-key-format.html
+https://repost.aws/knowledge-center/create-access-key
+https://www.youtube.com/watch?v=I7gPrvD3GSQ&vl=en
+https://security.vt.edu/procedures/aws-access-keys/
+https://stackoverflow.com/questions/57635189/what-does-aws-access-key-mean-in-the-context-of-a-user
+https://docs.aws.amazon.com/cli/v1/userguide/cli-authentication-user.html
+https://kirkpatrickprice.com/blog/secure-aws-access-keys/
+https://docs.gitlab.com/ci/secrets/aws_secrets_manager/
+https://aws.amazon.com/secrets-manager/
+https://docs.aws.amazon.com/secretsmanager/latest/userguide/whats-in-a-secret.html
+https://docs.aws.amazon.com/secretsmanager/latest/userguide/create_secret.html
+https://infisical.com/blog/aws-secrets-manager-complete-guide
+https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/dynamic-references-secretsmanager.html
+https://search.opentofu.org/provider/hashicorp/aws/v6.22.1/docs/resources/secretsmanager_secret
+https://docs.ansible.com/projects/ansible/latest/collections/amazon/aws/secretsmanager_secret_lookup.html
+https://docs.netskope.com/en/prerequisites-for-aws-secrets-manager
+https://spiceai.org/docs/next/components/secret-stores/aws-secrets-manager
+https://www.pulumi.com/topics/secrets-and-security/what-is-aws-secrets-manager/
+https://docs.aws.amazon.com/secretsmanager/latest/userguide/manage_search-secret.html
+https://www.youtube.com/watch?v=fw1TJXQusIU
+https://docs.ataccama.com/one/latest/sources/aws-secrets-manager.html
+https://medium.com/@shreyasood8/secrets-in-aws-when-and-why-to-choose-string-vs-json-formats-4b9bb01eedc1
+[DB] https://redis.io/
+[DB] https://redis.io/docs/latest/develop/clients/connection-urls/
+https://github.com/ddollar/redis-url
+[DB] https://redis.io/docs/latest/develop/clients/nodejs/connect/
+[DB] https://www.iana.org/assignments/uri-schemes/prov/redis
+[DB] https://stackoverflow.com/questions/44344628/how-to-create-a-redis-cloud-connection-url-with-an-auth-password
+[DB] https://app.redislabs.com/
+[DB] https://www.playframework.com/modules/redis-0.3/home
+[DB] https://redis.io/cloud/
+[DB] https://www.mikeperham.com/2015/09/24/storing-data-with-redis/
+[DB] https://redis.io/insight/
+[DB] https://redis.io/iris/
+[DB] https://www.ibm.com/think/topics/redis
+https://github.com/redis/redis
+[DB] https://redis.io/docs/latest/develop/ai/search-and-query/
+[DB] https://upstash.com/blog/how-to-build-search-on-redis
+[DB] https://severalnines.com/blog/introduction-redis-what-it-what-are-use-cases-etc/
+https://cloud.google.com/memorystore
+https://www.youtube.com/watch?v=muqiHwa8UvQ
+https://docs.spring.io/spring-amqp/api/index-files/index-1.html
+https://www.rabbitmq.com/docs/uri-spec
+https://lavinmq.com/resources/go-sample-code
+https://docs.oasis-open.org/amqp/addressing/v1.0/addressing-v1.0.html
+https://stackoverflow.com/questions/55042799/connect-to-rabbitmq-via-url
+https://hex.pm/packages/amqp
+https://github.com/amqp-node/amqplib
+https://www.amqp.org/
+https://www.cloudamqp.com/
+https://hexdocs.pm/amqp/1.3.0/index.html
+https://www.rabbitmq.com/tutorials/amqp-concepts
+https://www.cloudamqp.com/blog/what-is-amqp-and-why-is-it-used-in-rabbitmq/
+https://lavinmq.com/resources/amqp/amqp-messages
+https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-types-v1.0-os.html
+https://www.youtube.com/watch?v=ODpeIdUdClc
+https://blogs.vmware.com/tanzu/native-amqp-1-0/
+https://vector.dev/docs/reference/configuration/sources/amqp/
+https://qpid.apache.org/amqp/type-reference.html
+https://asyncapi.com/docs/reference/bindings/amqp
+[API] https://swagger.io/docs/specification/v3_0/authentication/bearer-authentication/
+https://security.stackexchange.com/questions/108662/why-is-bearer-required-before-the-token-in-authorization-header-in-a-http-re
+https://aembit.io/glossary/bearer-token/
+https://blog.postman.com/what-is-a-bearer-token/
+https://oauth.net/2/bearer-tokens/
+https://docs.xdr.security.cisco.com/Content/Automate/activities-web-service-http-request-authentication.html
+https://stackoverflow.com/questions/22229996/basic-http-and-bearer-token-authentication
+https://www.youtube.com/watch?v=_31o9PHRJao
+https://workos.com/blog/understanding-bearer-tokens
+https://docs.venafi.com/Docs/26.1/TopNav/Content/SDK/AuthSDK/t-SDKa-OAuthPassTokenHOW.php
+https://github.com/integralstar/GScan/blob/main/googledb.csv
+https://guilherme-moraiss.github.io/Deep-Dork-Web/
+https://developers.payu.com/europe/docs/payment-flows/auth-and-order/
+https://blog.intelligencex.org/google-dorking-bug-bounty-penetration-testing-osint-guide
+https://gbhackers.com/latest-google-dorks-list/
+https://www.coursehero.com/file/p3l03er7/filetypeenv-intextAPPNAME-intitleindexof-keystxt-intitleindexof-intextaccesstxt/
+https://www.wokb.cz/GHDB/files_containing_juicy_info.htm
+https://passitexams.com/articles/google-dorks-cheat-sheet/
+https://github.com/PwnAwan/Google-Dorks/blob/main/files_containing_juicy_info.dorks
+https://ec.linkedin.com/in/jqst
+https://stackoverflow.com/questions/1053424/how-do-i-get-php-errors-to-display
+https://stackify.com/display-php-errors/
+https://sentry.io/answers/how-do-i-get-php-errors-to-display/
+https://moodle.org/mod/forum/discuss.php?d=339531
+https://developer.wordpress.org/advanced-administration/security/hardening/display-errors/
+https://www.php.net/manual/en/function.error-reporting.php
+https://www.ibm.com/docs/en/rational-soft-arch/11.0.0?topic=page-display-errors
+https://www.inmotionhosting.com/support/website/troubleshoot-php-errors/
+https://docs.rackspace.com/docs/php-errors
+https://www.infomaniak.com/en/support/faq/1115/manage-the-display-of-php-warningserrors
+https://help.digioh.com/docs/how-to-display-inline-error-messages-inside-each-field
+https://coddy.tech/docs/php/error-reporting
+https://php.watch/codex/display_errors
+https://smart-interface-design-patterns.com/articles/error-messages-ux/
+https://m1.material.io/patterns/errors.html
+https://intfiction.org/t/inblorb-fatal-error-internal-error-empty-intermediate-pathname/79205
+https://teamtreehouse.com/community/index-file-not-running-fatal-error
+https://support.emcmgmt.com/hc/en-us/articles/21379543353108-Unable-to-Login-through-Unified-Platform-Fatal-Error-What-do-I-do-next
+https://steamcommunity.com/app/1611600/discussions/0/568165608207703140/
+https://forums.unrealengine.com/t/fatal-error-upon-opening-projects/2090702
+https://forum.playinzoi.com/t/topic/3530
+https://github.com/orangehrm/orangehrm/issues/1839
+https://www.youtube.com/watch?v=WZgi9Vm9wN8&vl=en
+https://www.gog.com/forum/hellblade_senuas_sacrifice/fatal_error_crash_on_start/post10
+https://stackoverflow.com/questions/2331582/catch-php-fatal-error
+https://wordpress.stackexchange.com/questions/217737/catchable-fatal-error-in-formatting-php
+https://www.ninegravity.com/how-fix-wordpress-php-fatal-error-easy-steps/
+https://php-dictionary.readthedocs.io/en/latest/index/fatal-error.html
+https://wordpress.org/support/topic/php-fatal-error-436/
+https://www.cloudaccess.net/fresh/blog/entry/2014/06/13/diagnosing-fixing-php-fatal-errors.html
+https://trunc.org/learning/php-fatal-errors
+https://en.wikipedia.org/wiki/Fatal_exception_error
+https://studysection.com/blog/php-fatal-error-causes-and-fixes-with-examples/
+[UPLOAD] https://www.sccfd.org/wp-content/uploads/documents/
+https://anglischools.edu.au/wp-includes/
+https://tricitymhs.org/welcome/
+https://www.usac.org/wp-includes/
+https://cavarettasdeli.com/yahoo_site_admin_1675640129/
+https://rumkitbhayangkaramedan.com/public/
+https://www.xbrl.org/wp-includes/
+https://igv.org/web/
+https://www.msm.edu/Test/NewFolder/
+[UPLOAD] https://intantech.com/files/
+[UPLOAD] https://www.valor.us/wp-content/uploads/
+[UPLOAD] https://florencemethodist.org/wp-content/uploads/
+https://spdf.gsfc.nasa.gov/pub/
+https://docs.bartonccc.edu/telephone/
+https://intext.com/en/service/
+https://ibis.org/email/
+https://www.futuregenapps.com/directory-submission-sites-list
+https://liberationtek.com/web-development/directory-listing-website/
+https://backlinkbot.ai/blog/inurl-listing-directory-search-operators
+https://serpmaestro.com/blog/directory-submission-sites/
+https://www.jasminedirectory.com/
+https://www.linkio.com/directory-submission-sites
+https://contemporarymediagrp.com/250-free-business-listing-sites-in-usa/
+https://submitator.com/blog/directory-submission-sites
+https://imember360.com/use-cases/directory-listings/
+https://www.wokb.cz/GHDB/sensitive_directories.htm
+https://www.scribd.com/document/799850993/Dork-Pentakil-Team
+[UPLOAD] https://learningforward.org/wp-content/uploads/
+[DOCS] https://iawn.net/documents/
+https://www.msm.edu/_resources/
+https://www.porterscollinsville.com/wp-includes/Text/
+https://www.scribd.com/doc/96941620/Google
+https://sustainability.psu.edu/wp-includes/assets/
+[WP] https://centralgrocery.com/wp-content/plugins/woocommerce/assets/js/frontend/
+[UPLOAD] https://www.ieee802.org/1/files/public/
+[DOCS] https://ftp.lakewaymud.org/DE/academia/intitle-index-of-parent-directory-computers.pdf
+https://help.mybrightwheel.com/en/articles/11995773-enable-a-parent-directory-for-families
+https://ntl.gcoos.org/data/
+[ADMIN] https://experienceleague.adobe.com/en/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/report-suite-general/internal-url-filter-admin
+https://github.com/orgs/home-assistant/discussions/5909
+https://journals.lww.com/jhypertension/abstract/2021/05002/62__resistive_index_of_internal_carotid_artery_and.62.aspx
+https://docs.taegis.secureworks.com/services/incident-response/imr-services-catalog/internal-penetration-test/
+https://www.screamingfrog.co.uk/seo-spider/tutorials/internal-linking-audit-with-the-seo-spider/
+https://medium.com/@cirilplackal/x-original-url-a-loophole-that-could-expose-your-web-app-71b050d6d07d
+https://sites.google.com/view/togetherlearning/learn/digitalliteracy/powersearching
+[UPLOAD] https://yalelawjournal.org/files/128StyleSheet_xidapho2.pdf
+https://www.oed.com/dictionary/intext_n
+https://www.intextinterior.com/
+https://otis.libguides.com/mla_citations/in-text
+https://internalmedicineiowa.org/2021/05/12/reference-formatting-in-text-citations/
+https://www.youtube.com/watch?v=7YnnK4D6MFs
+https://apastyle.apa.org/style-grammar-guidelines/citations
+https://guides.lib.uw.edu/hsl/ama/intext
+https://forum.wordreference.com/threads/in-text-intext-meaning-and-usage.3035551/
+https://www.intextconcepts.com/
+[SECRET] https://www.anna-dsb.com/proprietary-indexes/
+[SECRET] https://www.mayerbrown.com/-/media/files/perspectives-events/events/2019/02/reverseinquiries-workshop-series-benchmark-and-pro/files/view-slides/fileattachment/reverseinquiriesworkshopbenchmarkandproprietaryind.pdf
+[SECRET] https://ninelayer.in/proprietary-search
+[SECRET] https://advancedadvantageplay.com/2024/07/the-desirability-index-of-proprietary-games/
+[DOCS] https://blackhat.com/presentations/bh-usa-04/bh-us-04-long/bh-us-04-long.pdf
+https://finnhub.io/docs/api/institutional-ownership
+https://zvelo.com/zvelodb-url-database/
+https://robinhood.com/us/en/investor-index
+https://www.gov.uk/government/publications/searches-of-the-index-of-proprietors-names
+https://parallel.ai/
+[SECRET] https://csrc.nist.gov/glossary/term/proprietary_information
+[SECRET] https://aerospike.com/blog/proprietary-data-ai/
+[SECRET] https://westinghousenuclear.com/ethics/maintain-confidentiality-protect-proprietary-information-and-intellectual-property/
+[SECRET] https://www.adamsdrafting.com/proprietary/
+[SECRET] https://research.washington.edu/research/glossary/proprietary-information/
+https://www.pixiv.help/hc/en-us/articles/900002309006-I-want-to-know-the-URL-of-a-URL-restricted-work
+https://www.montana.edu/uit/security/web/failure-to-restrict-url-access.html
+https://client.support.inplayer.com/settings/url-restrictions/
+https://www.lawinsider.com/dictionary/restricted-url
+https://www.insb.uscourts.gov/what-does-it-mean-when-document-restricted
+https://docs.imanage.com/cloud/cc-help/en-US/Restricted_and_secured_documents.html
+https://learn.ineight.com/Document_Enhanced/Content/Document/managingdocs/Managing_Restricted_Documents.htm
+https://www.vocabulary.com/dictionary/restricted
+https://support.microsoft.com/en-us/office/security-privacy/open-a-file-that-has-restricted-permissions
+https://www.archives.gov/research/catalog/lcdrg/elements/access-restriction-note
+https://www.thalesgroup.com/en/news-centre/insights/what-restricted-distribution-and-how-can-you-ensure-security-and-certification
+https://www.dictionary.com/browse/restricted
+https://www.collinsdictionary.com/us/dictionary/english/restricted
+[SECRET] https://courseunbox.com/blogs/classified-submission-sites
+[SECRET] https://www.classifiedads.com/
+[SECRET] https://www.vcjewishcenter.org/classified-ads-goods-and-services/
+[SECRET] https://digitalmarkz.com/tools/backlinks/100-free-classified-submission-backlinks-sites/
+[SECRET] https://tuffclassified.com/
+[SECRET] https://5cd4ea56777ca.site123.me/my-blog/best-classified-submission-sites-with-high-da
+[SECRET] https://medium.com/marketing-matrix/580-free-classified-submission-sites-list-download-6532d32e668c
+[SECRET] https://docs.paloaltonetworks.com/advanced-url-filtering/administration/troubleshooting/urls-classified-as-not-resolved
+https://www.wait4ads.com/
+https://www.scribd.com/document/153704901/Top-10-freelisting-sites
+[SECRET] https://main.un.org/securitycouncil/en/ombudsperson/classified_information
+[SECRET] https://csrc.nist.gov/glossary/term/classified_information
+[SECRET] https://dornsife.usc.edu/news/stories/what-is-classified-information-and-who-gets-to-decide/
+[SECRET] https://research.washington.edu/research/glossary/classified-information/
+[DOCS] https://www.cdse.edu/Portals/124/Documents/student-guides/IF105-guide.pdf
+https://uscode.house.gov/us/usc/t18/s798/
+https://www.law.cornell.edu/uscode/text/18/798
+https://guides.libraries.indiana.edu/c.php?g=1345659&p=9926385
+[UPLOAD] https://nfsec.pl/media/4500_gdorks.txt
+https://gist.github.com/lifeeric/9963ac4b1737ea7ff609fa7458a23e9c
+https://www.exploit-db.com/ghdb/6762
+https://twitter.com/startpage
+https://mastodon.social/@StartpageSearch
+https://cwe.mitre.org/data/definitions/548.html
+https://www.acunetix.com/blog/articles/disabling-directory-listing-web-server/
+https://www.invicti.com/learn/directory-listing
+https://docs.guardrails.io/docs/vulnerability-classes/insecure-file-management/directory-listing
+https://github.com/vert-x3/vertx-web/security/advisories/GHSA-45p5-v273-3qqr
+https://scantitan.com/blog/directory-listing-vulnerability/
+https://blog.cyberadvisors.com/technical-blog/simple-security-fails-part-1-directory-listing
+https://portswigger.net/kb/issues/00600100_directory-listing
+https://docs.brightsec.com/docs/directory-listing
+[SECRET] https://library.lsbu.ac.uk/harvard/confidential
+[UPLOAD] https://www.archives.gov/files/research/jfk/releases/104-10150-10136.pdf
+https://www.exploit-db.com/ghdb/7045
+https://www.adobe.com/acrobat/hub/how-to-black-out-text-in-a-pdf-file.html
+[SECRET] https://higherlogicdownload.s3.amazonaws.com/AMSTAT/ea9d01bf-dbfe-46f6-a681-fd7890cf1357/UploadedImages/Documents/Confidentiality_and_Data_Security.pdf
+[SECRET] https://sdmx.org/wp-content/uploads/Guidelines_on_Confidentiality_and_Embargo.docx
+[DOCS] https://bowiestate.edu/about/administration-and-governance/division-of-administration-and-finance/department-of-information-technology/security-and-compliance/data-classification-rule.pdf
+https://www.fortlewis.edu/itpol-dataclassification
+https://kirkpatrickprice.com/blog/classifying-data/
+https://i.ntnu.no/wiki/-/wiki/English/Classification+of+files+and+documents/pop_up?_com_liferay_wiki_web_portlet_WikiPortlet_viewMode=print
+[SECRET] https://governmentcontractsnavigator.com/2019/07/08/the-supreme-court-expands-the-meaning-of-confidential-information-under-foia-exemption-4/
+[SECRET] https://www.ere.net/articles/searching-for-confidential-information
+https://depts.washington.edu/uwfso/sensitiveID.html
+https://www.oden.utexas.edu/sysdocs/_sources/policy/password.txt
+http://paper.vulsee.com/Dictionary-Of-Pentesting/BugBounty/Bug-Bounty-Wordlists/google.txt
+https://github.com/cmbaughman/GoogleDork/blob/master/assets/files_containing_passwords.txt
+https://www.exploit-db.com/ezines/kr5hou2zh4qtebqk.onion/G-line/G-line.4.txt
+https://github.com/Proviesec/google-dorks/blob/main/google-dorks-for-login.txt
+https://www.rfc-editor.org/rfc/rfc3875.txt
+https://www.ietf.org/ietf-ftp/rfc/rfc4210.txt
+https://git.cs.vt.edu/suchiths/cs5814-codegen/-/blob/97dffaa55281f6ae2fb0088927311e959bc29e6f/CodeBLEU/test_files/codet5_python/reference.txt
+[SECRET] https://msmessagecenter.com/AZconfidential-computing-using-always-encrypted-with-secure-enclaves-for-azure-sql-database-in-general-availability/
+https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-vm-create-confidential-vm-how-to?view=azuresql
+[SECRET] https://www.kuppingercole.com/blog/kuppinger/microsoft-azure-confidential-computing
+[SECRET] https://blog.zuehlke.cloud/2023/07/azure-confidential-computing-with-paas/
+[DOCS] https://www.cs.purdue.edu/homes/csjgwang/CloudNativeDB/EncrptedSQLSIGMOD20.pdf
+https://www.stigviewer.com/stigs/microsoft_sql_server_2022_database
+https://www.youtube.com/watch?v=DlIJThY-3KA
+https://www.azadvertizer.net/azpolicyadvertizer/17k78e20-9358-41c9-923c-fb736d382a12.html
+[DB] https://www.mizouzie.dev/articles/mysql-database-migration-to-remote-server-from-gz-file/
+https://serverfault.com/questions/137965/how-do-i-load-a-sql-gz-file-to-my-database-importing
+https://stackoverflow.com/questions/59113932/how-to-import-sql-gz-file-into-my-databases
+https://www.dell.com/support/kbdoc/en-us/000233928/live-optics-avamar-how-to-create-sql-gz-file-for-avamar-upload
+https://superuser.com/questions/1238246/methods-to-open-huge-sql-gz-file
+https://www.infyways.com/tools/gz-to-sql-converter/
+https://unix.stackexchange.com/questions/145708/how-do-you-view-a-sql-gz-file-as-plain-text-sql-from-the-command-line
+https://community.spiceworks.com/t/extracting-and-viewing-contents-of-gz-files/958535
+https://www.youtube.com/watch?v=3h88YIfVwH0
+[CONFIG] https://kubernetes.io/docs/tasks/inject-data-application/distribute-credentials-secure/
+https://docs.aws.amazon.com/AmazonECS/latest/developerguide/secrets-envvar-secrets-manager.html
+https://www.youtube.com/watch?v=z5N3zJuxv3M
+https://discuss.python.org/t/why-are-env-files-considered-secure-if-they-are-plain-text-files/50452
+https://stackoverflow.com/questions/60360298/is-it-secure-way-to-store-private-values-in-env-file
+https://hoop.dev/blog/aws-access-key-id-ext-env/
+https://dev.to/dangtony98/doing-much-better-than-your-env-file-46bg
+https://arcjet.com/learn/storing-secrets-env-vars
+https://envmanager.com/blog/what-is-env-file
+https://www.doppler.com/blog/environment-variable-secrets-2026
+[SCRIBD] https://www.scribd.com/document/1068725237/Proton-Docs-Editor-2
+[SCRIBD] https://www.scribd.com/document/1068725627/Proton-Docs-Editor-3
+[SCRIBD] https://www.scribd.com/document/1068725765/Proton-Docs-Editor-4
+[SCRIBD] https://www.scribd.com/document/1068726206/Proton-Docs-Editor-5
+[SCRIBD] https://www.scribd.com/document/862956967/A-RESEARCH
+[SCRIBD] https://www.scribd.com/document/1068724849/Proton-Docs-Editor-1
+[SCRIBD] https://www.scribd.com/document/980556882/Proton-Recovery-Kit
+[SCRIBD] https://de.scribd.com/document/985877856/Unbenanntes-Dokument-2026-01-23-09-09-41-Proton-Docs
+[SCRIBD] https://www.scribd.com/document/1016637993/Proton-Recovery-Kit
+[SCRIBD] https://www.scribd.com/document/261933739/Proton-Dealership-Expansion-Application
+[PASTE] https://pastebin.com/raw/eg4Cyi1L
+[PASTE] https://pastebin.com/raw/j5ajMeUu
+[PASTE] https://pastebin.com/raw/7L71NUyi
+[PASTE] https://pastebin.com/raw/5BCmwUFf
+[PASTE] https://pastebin.com/raw/5cgwRhZb
+[PASTE] https://pastebin.com/raw/FMkhsB6k
+[PASTE] https://pastebin.com/u/Mrdino134
+[PASTE] https://pastebin.com/raw/Bq9fxHjD
+[PASTE] https://pastebin.com/raw/LZ1tiicn
+[PASTE] https://pastebin.com/raw/FeypMBHh
+[WIKILEAKS] https://wikileaks.org/gifiles/docs/82/821539_rus-russia-former-soviet-union-.html
+[WIKILEAKS] https://cryptome.wikileaks.org/cryptome-2016-1996.htm
+[UPLOAD] https://www.griid.edu.in/sites/default/files/Google%20Form%20for%20Online.pdf
+[UPLOAD] https://www.iufro.org/media/fileadmin/who/iufro-structure-2402.pdf
+[PROTON_DOC] https://www.scribd.com/doc/7266325/index-of
+[PASTE] https://pastebin.com/
+[PASTE] https://pastebin.com/site/login
+[PASTE] https://pastebin.com/raw/iFrWyDs9
+[PASTE] https://www.semrush.com/website/pastebin.com/overview/
+[PASTE] https://pastebin.com/raw/ic45nvtC
+[PASTE] https://pastebin.com/raw/uBxBEN8f
+[PASTE] https://pastebin.com/raw/zrrG5EN6
+[PASTE] https://pastebin.com/raw/VyHedisW
+[PASTE] https://pastebin.com/raw/9FySf5su
+[PASTE] https://pastebin.com/archive/fsharp
+[PASTE] https://pastebin.com/raw/uKQs7ZJh
+[WIKILEAKS] https://wikileaks.org/
+[WIKILEAKS] https://wikileaks.org/+-Intelligence-+.html
+[WIKILEAKS] https://wikileaks.org/-Leaks-.html
+[WIKILEAKS] https://www.wikileaks.org/wiki/Wikileaks:About
+[WIKILEAKS] https://wikileaks.org/plusd/?q=&qfconcept=--+Not+Assigned+--
+[WIKILEAKS] https://wikileaks.org/clinton-emails/
+[WIKILEAKS] https://wikileaks.org/+-International-Politics-+.html
+[WIKILEAKS] https://wikileaks.org/vault7/
+[UPLOAD] https://www.isodarco.it/wp-content/uploads/2020/10/ISO12_ReppyWikiLeaks.pdf
+[WIKILEAKS] https://wikileaks.org/tisa/
+[DOCS] https://www.liftmaster.com.au/pdf/cable_install.pdf
+[UPLOAD] https://mamc.delhi.gov.in/sites/default/files/mamc/news_files/630dbf95-9ca6-4cfc-8c86-0f6b8d4185cdmamc_1.pdf
+[PROTON_DOC] https://confluence.atlassian.com/spaces/DOC/pages/139475/Export+Content+to+Word+PDF+HTML+and+XML
+[PROTON_DOC] https://www.scribd.com/doc/75909010/Scribd-PDF
+[PROTON_DOC] https://www.scribd.com/doc/224266522/Scribd-Sample-Document
+[PASTE] https://pastebin.com/raw/2STARAMa
+[PASTE] https://pastebin.com/raw/ZGNsmNpZ
+[PASTE] https://pastebin.com/raw/3Yk4R5xS
+[WIKILEAKS] https://wikileaks.org/podesta-emails/
+[WIKILEAKS] https://www.wikileaks.org/Cablegate-250-000-US-Embassy.html
+[WIKILEAKS] https://wikileaks.org/Wikileaks-Statement-on-the-9-Month.html
+[WIKILEAKS] https://wikileaks.org/plusd/cables/08STATE99672_a.html
+[WIKILEAKS] https://www.wikileaks.org/Guardian-journalist-negligently.html
+[WIKILEAKS] https://wikileaks.org/plusd/about/
+[CONFIG] https://csirt.divd.nl/credentials/
+[DOCS] https://svcognac.nl/documents/41
+[SECRET] https://board.fastcompany.com/fast-company-executive-board/why-a-file-marked-confidential-wont-stop-ai-leaks/91566139/
+[SCRIBD] https://www.scribd.com/document/849258193/New-Text-Document
+[PROTON_DOC] https://docs.getoutline.com/s/guide/doc/sharing-LG2sGOLIpl
+[SCRIBD] https://www.scribd.com/document/660251885/HYPERTEXT-AND-INTERTEXT
+[SCRIBD] https://www.scribd.com/document/710104695/IN-TEXT-CITATION
+[SCRIBD] https://www.scribd.com/document/1014772125/Life-Process-Intext-Question
+[SCRIBD] https://www.scribd.com/document/917995362/Solutions-Ncert-Intext-Questions
+[PASTE] https://pastebin.com/raw/Kdm85BCm
+[UPLOAD] https://media4.manhattan-institute.org/wp-content/uploads/sites/5/PUBLIC-Best-Practices-Guide-for-Neighborhood-or-Area-Patrol-Monitors_-612-MSP-Proton-Docs.pdf
+[UPLOAD] https://ikona.telesurtv.net/content/uploads/2026/12/gacetilla-exigitorio-2-12.pdf
+[DOCS] https://www.schoonoordtexel.nl/images/reserveren/Annuleringsvoorwaarden-NL.pdf
+[DOCS] https://bijlagen.nos.nl/artikel-24149757/wederhoorASML_Nieuwsuur2025.pdf
+[DOCS] https://sweet-daisies-orchestra.com/assets/repertoires/repertoire_ceremonies.pdf
+[DOCS] https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327157/br-external/McLeodHeather-e.pdf
+[DOCS] https://markoneill.org/archive/Phaedrus-Plato.pdf
+[DOCS] https://concordhillhoa.com/docs/minutes/April%202025%20HOA%20Meeting.pdf
+[DOCS] https://gurgel.io/Leonardo%20Gurgel%20-%20Desenvolvedor%20Full%20Stack.pdf
+[SCRIBD] https://www.scribd.com/document/1068725237/Proton-Docs-Editor-2
+[SCRIBD] https://www.scribd.com/document/1068725627/Proton-Docs-Editor-3
+[SCRIBD] https://www.scribd.com/document/1068725765/Proton-Docs-Editor-4
+[SCRIBD] https://www.scribd.com/document/1068726206/Proton-Docs-Editor-5
+[SCRIBD] https://www.scribd.com/document/862956967/A-RESEARCH
+[SCRIBD] https://www.scribd.com/document/1068724849/Proton-Docs-Editor-1
+[SCRIBD] https://www.scribd.com/document/980556882/Proton-Recovery-Kit
+[SCRIBD] https://de.scribd.com/document/985877856/Unbenanntes-Dokument-2026-01-23-09-09-41-Proton-Docs
+[SCRIBD] https://www.scribd.com/document/1016637993/Proton-Recovery-Kit
+[SCRIBD] https://www.scribd.com/document/261933739/Proton-Dealership-Expansion-Application
+[PASTE] https://pastebin.com/raw/eg4Cyi1L
+[PASTE] https://pastebin.com/raw/j5ajMeUu
+[PASTE] https://pastebin.com/raw/7L71NUyi
+[PASTE] https://pastebin.com/raw/5BCmwUFf
+[PASTE] https://pastebin.com/raw/5cgwRhZb
+[PASTE] https://pastebin.com/raw/FMkhsB6k
+[PASTE] https://pastebin.com/u/Mrdino134
+[PASTE] https://pastebin.com/raw/Bq9fxHjD
+[PASTE] https://pastebin.com/raw/LZ1tiicn
+[PASTE] https://pastebin.com/raw/FeypMBHh
+[WIKILEAKS] https://wikileaks.org/gifiles/docs/82/821539_rus-russia-former-soviet-union-.html
+[WIKILEAKS] https://cryptome.wikileaks.org/cryptome-2016-1996.htm
+[UPLOAD] https://www.griid.edu.in/sites/default/files/Google%20Form%20for%20Online.pdf
+[UPLOAD] https://www.iufro.org/media/fileadmin/who/iufro-structure-2402.pdf
+[PROTON_DOC] https://www.scribd.com/doc/7266325/index-of
+[PASTE] https://pastebin.com/
+[PASTE] https://pastebin.com/site/login
+[PASTE] https://pastebin.com/raw/iFrWyDs9
+[PASTE] https://www.semrush.com/website/pastebin.com/overview/
+[PASTE] https://pastebin.com/raw/ic45nvtC
+[PASTE] https://pastebin.com/raw/uBxBEN8f
+[PASTE] https://pastebin.com/raw/zrrG5EN6
+[PASTE] https://pastebin.com/raw/VyHedisW
+[PASTE] https://pastebin.com/raw/9FySf5su
+[PASTE] https://pastebin.com/archive/fsharp
+[PASTE] https://pastebin.com/raw/uKQs7ZJh
+[WIKILEAKS] https://wikileaks.org/
+[WIKILEAKS] https://wikileaks.org/+-Intelligence-+.html
+[WIKILEAKS] https://wikileaks.org/-Leaks-.html
+[WIKILEAKS] https://www.wikileaks.org/wiki/Wikileaks:About
+[WIKILEAKS] https://wikileaks.org/plusd/?q=&qfconcept=--+Not+Assigned+--
+[WIKILEAKS] https://wikileaks.org/clinton-emails/
+[WIKILEAKS] https://wikileaks.org/+-International-Politics-+.html
+[WIKILEAKS] https://wikileaks.org/vault7/
+[UPLOAD] https://www.isodarco.it/wp-content/uploads/2020/10/ISO12_ReppyWikiLeaks.pdf
+[WIKILEAKS] https://wikileaks.org/tisa/
+[DOCS] https://www.liftmaster.com.au/pdf/cable_install.pdf
+[UPLOAD] https://mamc.delhi.gov.in/sites/default/files/mamc/news_files/630dbf95-9ca6-4cfc-8c86-0f6b8d4185cdmamc_1.pdf
+[PROTON_DOC] https://confluence.atlassian.com/spaces/DOC/pages/139475/Export+Content+to+Word+PDF+HTML+and+XML
+[PROTON_DOC] https://www.scribd.com/doc/75909010/Scribd-PDF
+[PROTON_DOC] https://www.scribd.com/doc/224266522/Scribd-Sample-Document
+[PASTE] https://pastebin.com/raw/2STARAMa
+[PASTE] https://pastebin.com/raw/ZGNsmNpZ
+[PASTE] https://pastebin.com/raw/3Yk4R5xS
+[WIKILEAKS] https://wikileaks.org/podesta-emails/
+[WIKILEAKS] https://www.wikileaks.org/Cablegate-250-000-US-Embassy.html
+[WIKILEAKS] https://wikileaks.org/Wikileaks-Statement-on-the-9-Month.html
+[WIKILEAKS] https://wikileaks.org/plusd/cables/08STATE99672_a.html
+[WIKILEAKS] https://www.wikileaks.org/Guardian-journalist-negligently.html
+[WIKILEAKS] https://wikileaks.org/plusd/about/
+[CONFIG] https://csirt.divd.nl/credentials/
+[DOCS] https://svcognac.nl/documents/41
+[SECRET] https://board.fastcompany.com/fast-company-executive-board/why-a-file-marked-confidential-wont-stop-ai-leaks/91566139/
+[SCRIBD] https://www.scribd.com/document/849258193/New-Text-Document
+[PROTON_DOC] https://docs.getoutline.com/s/guide/doc/sharing-LG2sGOLIpl
+[SCRIBD] https://www.scribd.com/document/660251885/HYPERTEXT-AND-INTERTEXT
+[SCRIBD] https://www.scribd.com/document/710104695/IN-TEXT-CITATION
+[SCRIBD] https://www.scribd.com/document/1014772125/Life-Process-Intext-Question
+[SCRIBD] https://www.scribd.com/document/917995362/Solutions-Ncert-Intext-Questions
+[PASTE] https://pastebin.com/raw/Kdm85BCm
+[UPLOAD] https://media4.manhattan-institute.org/wp-content/uploads/sites/5/PUBLIC-Best-Practices-Guide-for-Neighborhood-or-Area-Patrol-Monitors_-612-MSP-Proton-Docs.pdf
+[UPLOAD] https://ikona.telesurtv.net/content/uploads/2026/12/gacetilla-exigitorio-2-12.pdf
+[DOCS] https://www.schoonoordtexel.nl/images/reserveren/Annuleringsvoorwaarden-NL.pdf
+[DOCS] https://bijlagen.nos.nl/artikel-24149757/wederhoorASML_Nieuwsuur2025.pdf
+[DOCS] https://sweet-daisies-orchestra.com/assets/repertoires/repertoire_ceremonies.pdf
+[DOCS] https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327157/br-external/McLeodHeather-e.pdf
+[DOCS] https://markoneill.org/archive/Phaedrus-Plato.pdf
+[DOCS] https://concordhillhoa.com/docs/minutes/April%202025%20HOA%20Meeting.pdf
+[DOCS] https://gurgel.io/Leonardo%20Gurgel%20-%20Desenvolvedor%20Full%20Stack.pdf
