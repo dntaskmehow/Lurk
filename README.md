@@ -1,7 +1,9 @@
 <div align="center">
-
-  <h1>🪳 Lurk</h1>
+  <img src="dntaskmehow/Lurk/blob/main/Screenshot 2026-12-16 070237.png" alt="Lurk Banner" width="100%">
+  <h1> 🪳 Lurk</h1>
 </div>
+
+<div align="center">
 
 When this repository reaches **500 GitHub stars**, the **full Lurk drop** ships (pinned release, preset bundle, v1 walkthrough). Until then, Read...
 
