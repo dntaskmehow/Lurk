@@ -5,7 +5,7 @@
 
 When this repository reaches **500 GitHub stars**, the **full Lurk drop** ships (pinned release, preset bundle, v1 walkthrough). Until then, Read...
 
-**Lurk** - it loads dorks from **combos/recipes.json** (plus wordlist combinator on corpus **10**), harvests SERPs via **HTTP first** (**Brave**/DuckDuckGo/Bing/Yahoo — avoids Playwright `ERR_CONNECTION_CLOSED` on Kali), falls back to **Chromium/Playwright** for Google (and optional fallback), prints URLs, exports with **`-o`**.
+**Lurk** - It loads dorks from **combos/recipes.json** (plus wordlist combinator on corpus **10**), harvests SERPs via **HTTP first** (**Brave**/DuckDuckGo/Bing/Yahoo — avoids Playwright `ERR_CONNECTION_CLOSED` on Kali), falls back to **Chromium/Playwright** for Google (and optional fallback), prints URLs, exports with **`-o`**.
 
 Lurk does **not** apply `rules/composition.json` — it substitutes `{TARGET}` verbatim. For OR-splitting, exclusions reorder, and URL encoding per **Rules.md**, run **`tools/dork_builder.py`** (or pipe its output) before scraping.
 
