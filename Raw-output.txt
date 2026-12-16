@@ -616,10 +616,6 @@ https://www.vimexx.nl/help/wordpress-url-wijzigen
 │ success weight  █▁██████████████████████                                                                                                                          
 ╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-                                                                                                                                                                    
-┌──(.venv)─(kali㉿kali)-[~/Dorking/tools/lurk]
-└─$ 
-
 ── HARVEST
 ── CORPUS 7  Code hosts & paste pivots
   keyword 'google docs'  scope (web-wide)
