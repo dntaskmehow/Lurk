@@ -1,6 +1,6 @@
 # Lurk — now vs after the 500-star drop
 
-## What works today (preview in this repo)
+## What works today 
 
 - Multi-engine SERP harvest: Brave, DuckDuckGo, Bing, Yahoo, Google (Brave first by default).
 - HTTP-first on the reliable tier (less Playwright, better on Linux VMs).
@@ -24,4 +24,4 @@
 - Pipeline one-flag presets (secrets pass, paste pass, discovery pass).
 - Public walkthrough (keyword → tagged JSON export).
 
-Star: https://github.com/dntaskmehow/Dorking
+Star: https://github.com/dntaskmehow/Lurk
