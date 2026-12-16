@@ -1,6 +1,5 @@
 <div align="center">
   <img src="Screenshot%202026-12-16%20070237.png" alt="Lurk Banner" width="100%">
-  <h1> Lurk</h1>
 </div>
 
 <div align="center">
