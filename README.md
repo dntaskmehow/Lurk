@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="dntaskmehow/Lurk/blob/main/Screenshot 2026-12-16 070237.png" alt="Lurk Banner" width="100%">
-  <h1> 🪳 Lurk</h1>
+  <img src="Screenshot%202026-12-16%20070237.png" alt="Lurk Banner" width="100%">
+  <h1> Lurk</h1>
 </div>
 
 <div align="center">
