@@ -1,6 +1,6 @@
-# Lurk — now vs after the 500-star drop
 
-## What works today 
+
+# What works today 
 
 - Multi-engine SERP harvest: Brave, DuckDuckGo, Bing, Yahoo, Google (Brave first by default).
 - HTTP-first on the reliable tier (less Playwright, better on Linux VMs).
